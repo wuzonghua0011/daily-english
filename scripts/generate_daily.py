@@ -388,7 +388,7 @@ def main() -> None:
     recent_titles = [a.get("title", "") for a in articles[:10]]
 
     client = genai.Client(api_key=api_key)
-tts_client = genai.Client(api_key=api_key, http_options=types.HttpOptions(api_version="v1beta"))
+    tts_client = genai.Client(api_key=api_key, http_options=types.HttpOptions(api_version="v1beta"))
 
     print(f"Generating Day {day_number} ({today_str}) | {next_category} | Voice: {voice_name}...")
     article = generate_article_json(client, day_number, today_str, next_category, recent_titles)
