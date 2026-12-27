@@ -1,1 +1,3300 @@
-
+[
+  {
+    "id": "2026-12-27-day-4",
+    "dayNumber": 4,
+    "date": "2026-12-27",
+    "category": "日常生活与美式社交文化",
+    "title": "The Unwritten Rules of American Small Talk",
+    "subtitle": "美式播客口吻 · 聊聊美国人见面爱寒暄的“潜规则”怎么接招",
+    "wordCount": 261,
+    "paragraphs": [
+      {
+        "en": "If you've ever visited the United States—or watched enough American sitcoms—you've probably noticed something a little baffling. Complete strangers will flash a big smile in an elevator or at a coffee counter and ask, \"Hey, how's it going?\" The first time this happens, it's totally normal to freeze up and wonder whether they actually want to hear your life story.",
+        "zh": "如果你去过美国——或者看过足够多美剧——你大概注意到过一件有点让人摸不着头脑的事：完全陌生的人会在电梯里或咖啡吧台前冲你灿烂一笑，然后问一句“嘿，近来怎么样？”。第一次遇到这种场面时，整个人僵住、心里犯嘀咕对方是不是真想听你讲人生故事，其实再正常不过了。"
+      },
+      {
+        "en": "Spoiler alert: they usually don't. In American culture, \"How's it going?\" or \"How are you doing?\" is rarely a literal question—it's just a friendly way of saying hello. The standard move is to keep it light and bounce it right back with something like, \"Pretty good, how about you?\" Even if you've had a rough morning, nobody expects you to spill your guts while waiting for an iced latte.",
+        "zh": "先剧透一下：他们通常并不是真想听。在美国文化里，“How's it going?”或“How are you doing?”很少是字面意义上的发问，而只是一种友善的打招呼方式。标准操作就是保持轻松，顺手把话抛回去，比如回一句“挺好的，你呢？”。就算你一早过得不太顺，也没人指望你在等冰拿铁的工夫掏心掏肺倒苦水。"
+      },
+      {
+        "en": "That doesn't mean small talk is fake, though. For a lot of Americans, trading a couple of breezy lines about the weather, a cool jacket, or a cute dog is simply a way to break the ice and make shared spaces feel warmer. You don't need to come up with anything clever—just nodding along, tossing out a quick compliment, or commenting on the long line is more than enough to fit right in.",
+        "zh": "不过这并不代表寒暄就是虚伪。对很多美国人来说，随口聊两句天气、一件很酷的外套或者一只可爱的小狗，只是为了打破冷场、让公共空间显得更有人情味。你完全没必要绞尽脑汁想什么机智的台词——点点头附和一下、随口夸一句，或者吐槽一下队伍好长，就足以自然融入其中了。"
+      },
+      {
+        "en": "The best part? Once you get the hang of these tiny exchanges, they actually turn into free, low-pressure speaking practice. You're not giving a formal speech; you're just chatting for ten seconds and moving on with your day. So next time a barista asks what you're up to this weekend, take a breath, play along, and enjoy the moment.",
+        "zh": "最棒的是什么？一旦你摸清了这种小寒暄的门道，它们就会变成免费又零压力的口语练习。你又不是在做正式演讲，只是轻松聊上十秒钟，然后继续过自己的一天。所以下次咖啡师问你周末有什么安排时，深吸一口气，顺着聊两句，好好享受那一刻吧。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "how's it going",
+        "ipa": "/haʊz ɪt ˈɡoʊɪŋ/",
+        "pos": "日常问候",
+        "meaning": "近来怎么样、你好呀",
+        "tip": "美语高频连读成 how-zit goin'，重音落在 go- 上，语调轻松上扬。",
+        "example": "Hey, how's it going at your new job?"
+      },
+      {
+        "text": "freeze up",
+        "ipa": "/friːz ʌp/",
+        "pos": "短语动词",
+        "meaning": "僵住、脑子一片空白、说不出话",
+        "tip": "连读为 free-zup，重音落在 up 上，形容紧张卡壳特别地道。",
+        "example": "I used to freeze up whenever a native speaker asked me an unexpected question."
+      },
+      {
+        "text": "Spoiler alert",
+        "ipa": "/ˈspɔɪlər əˈlɜːrt/",
+        "pos": "口语感叹",
+        "meaning": "剧透警告、先说结论",
+        "tip": "美剧与播客里极爱用的幽默过渡词，重音在 spoi- 和 -lert。",
+        "example": "Spoiler alert: the cheapest hotel near the airport isn't always the best deal."
+      },
+      {
+        "text": "keep it light",
+        "ipa": "/kiːp ɪt laɪt/",
+        "pos": "动词短语",
+        "meaning": "保持轻松、别聊得太沉重",
+        "tip": "keep it 连读成 kee-pit，it 尾音 t 在 l 前不完全爆破。",
+        "example": "Let's keep it light tonight and avoid talking about work."
+      },
+      {
+        "text": "bounce it right back",
+        "ipa": "/baʊns ɪt raɪt bæk/",
+        "pos": "动词短语",
+        "meaning": "顺手把话/问题抛回去",
+        "tip": "bounce it 连读成 boun-sit，right 尾音 t 轻收。",
+        "example": null
+      },
+      {
+        "text": "Pretty good",
+        "ipa": "/ˈprɪti ɡʊd/",
+        "pos": "常用回应",
+        "meaning": "挺好的、不错",
+        "tip": "美语中 pretty 的 tt 闪音化，听起来像 pri-dy good。",
+        "example": null
+      },
+      {
+        "text": "spill your guts",
+        "ipa": "/spɪl jʊr ɡʌts/",
+        "pos": "习语",
+        "meaning": "掏心掏肺全盘托出、一股脑倒苦水",
+        "tip": "your 弱读为 /jər/，形象又带点幽默感的美剧常用表达。",
+        "example": "You don't have to spill your guts to a stranger on the plane."
+      },
+      {
+        "text": "small talk",
+        "ipa": "/smɔːl tɑːk/",
+        "pos": "名词短语",
+        "meaning": "寒暄、闲聊（拉家常）",
+        "tip": "搭配动词 make：make small talk（闲聊寒暄）。",
+        "example": "I'm actually getting much better at making small talk with coworkers."
+      },
+      {
+        "text": "break the ice",
+        "ipa": "/breɪk ði aɪs/",
+        "pos": "习语",
+        "meaning": "打破僵局、破冰、活跃气氛",
+        "tip": "the 在元音 ice 前读 /ði/，流畅连成 the-yice。",
+        "example": "Telling a quick joke is an easy way to break the ice at a party."
+      },
+      {
+        "text": "come up with",
+        "ipa": "/kʌm ʌp wɪð/",
+        "pos": "短语动词",
+        "meaning": "想出、提出（主意/点子/回答）",
+        "tip": "come up 连读成 cu-mup，重音落在 up 上。",
+        "example": "Give me a second to come up with a better example."
+      },
+      {
+        "text": "nodding along",
+        "ipa": "/ˈnɑːdɪŋ əˈlɔːŋ/",
+        "pos": "短语动词",
+        "meaning": "跟着点头、点头附和",
+        "tip": "nodding 中间 dd 在美音里发闪音 /ɾ/，听起来很轻快。",
+        "example": null
+      },
+      {
+        "text": "tossing out",
+        "ipa": "/ˈtɔːsɪŋ aʊt/",
+        "pos": "短语动词",
+        "meaning": "随口抛出（夸奖/建议/想法）",
+        "tip": "随性口语里 -ing 常轻读，重音落在 toss 和 out。",
+        "example": null
+      },
+      {
+        "text": "more than enough",
+        "ipa": "/mɔːr ðən ɪˈnʌf/",
+        "pos": "固定搭配",
+        "meaning": "绰绰有余、完全足够",
+        "tip": "than 弱读为 /ðən/，与 enough 连读成 thə-nə-nough。",
+        "example": null
+      },
+      {
+        "text": "fit right in",
+        "ipa": "/fɪt raɪt ɪn/",
+        "pos": "短语动词",
+        "meaning": "自然融入、合群",
+        "tip": "right in 连读成 righ-din（t 闪音化），非常地道。",
+        "example": "With your relaxed vibe, you'll fit right in at the new office."
+      },
+      {
+        "text": "get the hang of",
+        "ipa": "/ɡet ðə hæŋ əv/",
+        "pos": "习语",
+        "meaning": "掌握窍门、摸到门道、上手",
+        "tip": "of 弱读为 /əv/ 或 /ə/，重音在 hang 上。",
+        "example": "Once you get the hang of subway transfers, traveling around Tokyo is a breeze."
+      },
+      {
+        "text": "turn into",
+        "ipa": "/tɜːrn ˈɪntuː/",
+        "pos": "短语动词",
+        "meaning": "变成、转化为",
+        "tip": "连读成 tur-ninto，美音 r 卷舌饱满。",
+        "example": null
+      },
+      {
+        "text": "moving on with",
+        "ipa": "/ˈmuːvɪŋ ɑːn wɪð/",
+        "pos": "短语动词",
+        "meaning": "继续进行、接着过……",
+        "tip": "重音落在 on 上，表示不纠结、继续往前走。",
+        "example": null
+      },
+      {
+        "text": "up to",
+        "ipa": "/ʌp tuː/",
+        "pos": "口语搭配",
+        "meaning": "打算做、正在忙……",
+        "tip": "What are you up to? 是美剧里问“你周末/今晚干嘛”的头号句型。",
+        "example": "What are you up to this weekend?"
+      },
+      {
+        "text": "play along",
+        "ipa": "/pleɪ əˈlɔːŋ/",
+        "pos": "短语动词",
+        "meaning": "配合一下、顺着聊/顺着演",
+        "tip": "play 与 along 之间自然带出滑音 /j/，读作 play-yalong。",
+        "example": "Even if the joke was corny, everyone smiled and played along."
+      }
+    ],
+    "vocab": {
+      "unwritten": {
+        "ipa": "/ʌnˈrɪtn/",
+        "pos": "adj.",
+        "meaning": "不成文的、约定俗成的"
+      },
+      "visited": {
+        "ipa": "/ˈvɪzɪtɪd/",
+        "pos": "v.",
+        "meaning": "游览、访问"
+      },
+      "sitcoms": {
+        "ipa": "/ˈsɪtkɑːmz/",
+        "pos": "n.",
+        "meaning": "情景喜剧"
+      },
+      "probably": {
+        "ipa": "/ˈprɑːbəbli/",
+        "pos": "adv.",
+        "meaning": "大概、很可能"
+      },
+      "noticed": {
+        "ipa": "/ˈnoʊtɪst/",
+        "pos": "v.",
+        "meaning": "注意到"
+      },
+      "baffling": {
+        "ipa": "/ˈbæflɪŋ/",
+        "pos": "adj.",
+        "meaning": "令人困惑的、摸不着头脑的"
+      },
+      "complete": {
+        "ipa": "/kəmˈpliːt/",
+        "pos": "adj.",
+        "meaning": "完全的、彻底的"
+      },
+      "strangers": {
+        "ipa": "/ˈstreɪndʒərz/",
+        "pos": "n.",
+        "meaning": "陌生人"
+      },
+      "flash": {
+        "ipa": "/flæʃ/",
+        "pos": "v.",
+        "meaning": "（瞬间）露出（微笑等）"
+      },
+      "elevator": {
+        "ipa": "/ˈelɪveɪtər/",
+        "pos": "n.",
+        "meaning": "电梯（美式常用词）"
+      },
+      "counter": {
+        "ipa": "/ˈkaʊntər/",
+        "pos": "n.",
+        "meaning": "柜台、吧台"
+      },
+      "totally": {
+        "ipa": "/ˈtoʊtəli/",
+        "pos": "adv.",
+        "meaning": "完全地、绝对地"
+      },
+      "normal": {
+        "ipa": "/ˈnɔːrml/",
+        "pos": "adj.",
+        "meaning": "正常的"
+      },
+      "wonder": {
+        "ipa": "/ˈwʌndər/",
+        "pos": "v.",
+        "meaning": "想知道、犯嘀咕"
+      },
+      "whether": {
+        "ipa": "/ˈweðər/",
+        "pos": "conj.",
+        "meaning": "是否"
+      },
+      "actually": {
+        "ipa": "/ˈæktʃuəli/",
+        "pos": "adv.",
+        "meaning": "实际上、真的"
+      },
+      "culture": {
+        "ipa": "/ˈkʌltʃər/",
+        "pos": "n.",
+        "meaning": "文化"
+      },
+      "rarely": {
+        "ipa": "/ˈrerli/",
+        "pos": "adv.",
+        "meaning": "很少、难得"
+      },
+      "literal": {
+        "ipa": "/ˈlɪtərəl/",
+        "pos": "adj.",
+        "meaning": "字面上的"
+      },
+      "friendly": {
+        "ipa": "/ˈfrendli/",
+        "pos": "adj.",
+        "meaning": "友好的、友善的"
+      },
+      "standard": {
+        "ipa": "/ˈstændərd/",
+        "pos": "adj.",
+        "meaning": "标准的、常规的"
+      },
+      "move": {
+        "ipa": "/muːv/",
+        "pos": "n.",
+        "meaning": "做法、招数"
+      },
+      "rough": {
+        "ipa": "/rʌf/",
+        "pos": "adj.",
+        "meaning": "不顺的、难熬的"
+      },
+      "expects": {
+        "ipa": "/ɪkˈspekts/",
+        "pos": "v.",
+        "meaning": "指望、期待"
+      },
+      "waiting": {
+        "ipa": "/ˈweɪtɪŋ/",
+        "pos": "v.",
+        "meaning": "等待"
+      },
+      "iced": {
+        "ipa": "/aɪst/",
+        "pos": "adj.",
+        "meaning": "冰镇的、加冰的"
+      },
+      "latte": {
+        "ipa": "/ˈlɑːteɪ/",
+        "pos": "n.",
+        "meaning": "拿铁咖啡"
+      },
+      "fake": {
+        "ipa": "/feɪk/",
+        "pos": "adj.",
+        "meaning": "虚伪的、假的"
+      },
+      "though": {
+        "ipa": "/ðoʊ/",
+        "pos": "adv.",
+        "meaning": "不过、可是（放句尾）"
+      },
+      "trading": {
+        "ipa": "/ˈtreɪdɪŋ/",
+        "pos": "v.",
+        "meaning": "互相交换、你来我往地聊"
+      },
+      "breezy": {
+        "ipa": "/ˈbriːzi/",
+        "pos": "adj.",
+        "meaning": "轻松愉快的、随性的"
+      },
+      "lines": {
+        "ipa": "/laɪnz/",
+        "pos": "n.",
+        "meaning": "几句话、台词"
+      },
+      "weather": {
+        "ipa": "/ˈweðər/",
+        "pos": "n.",
+        "meaning": "天气"
+      },
+      "jacket": {
+        "ipa": "/ˈdʒækɪt/",
+        "pos": "n.",
+        "meaning": "夹克、外套"
+      },
+      "simply": {
+        "ipa": "/ˈsɪmpli/",
+        "pos": "adv.",
+        "meaning": "仅仅、只是"
+      },
+      "shared": {
+        "ipa": "/ʃerd/",
+        "pos": "adj.",
+        "meaning": "共享的、公共的"
+      },
+      "spaces": {
+        "ipa": "/ˈspeɪsɪz/",
+        "pos": "n.",
+        "meaning": "空间、场所"
+      },
+      "warmer": {
+        "ipa": "/ˈwɔːrmər/",
+        "pos": "adj.",
+        "meaning": "更温暖的、更有人情味的"
+      },
+      "clever": {
+        "ipa": "/ˈklevər/",
+        "pos": "adj.",
+        "meaning": "机智的、巧妙的"
+      },
+      "compliment": {
+        "ipa": "/ˈkɑːmplɪmənt/",
+        "pos": "n.",
+        "meaning": "夸奖、赞美"
+      },
+      "commenting": {
+        "ipa": "/ˈkɑːmentɪŋ/",
+        "pos": "v.",
+        "meaning": "评论、随口说说"
+      },
+      "tiny": {
+        "ipa": "/ˈtaɪni/",
+        "pos": "adj.",
+        "meaning": "简短的、微小的"
+      },
+      "exchanges": {
+        "ipa": "/ɪksˈtʃeɪndʒɪz/",
+        "pos": "n.",
+        "meaning": "简短对话、交流"
+      },
+      "low-pressure": {
+        "ipa": "/ˌloʊ ˈpreʃər/",
+        "pos": "adj.",
+        "meaning": "低压力的、轻松无负担的"
+      },
+      "practice": {
+        "ipa": "/ˈpræktɪs/",
+        "pos": "n.",
+        "meaning": "练习"
+      },
+      "formal": {
+        "ipa": "/ˈfɔːrml/",
+        "pos": "adj.",
+        "meaning": "正式的"
+      },
+      "speech": {
+        "ipa": "/spiːtʃ/",
+        "pos": "n.",
+        "meaning": "演讲"
+      },
+      "chatting": {
+        "ipa": "/ˈtʃætɪŋ/",
+        "pos": "v.",
+        "meaning": "闲聊、聊天"
+      },
+      "barista": {
+        "ipa": "/bəˈriːstə/",
+        "pos": "n.",
+        "meaning": "咖啡师"
+      },
+      "weekend": {
+        "ipa": "/ˈwiːkend/",
+        "pos": "n.",
+        "meaning": "周末"
+      },
+      "breath": {
+        "ipa": "/breθ/",
+        "pos": "n.",
+        "meaning": "呼吸、一口气"
+      },
+      "enjoy": {
+        "ipa": "/ɪnˈdʒɔɪ/",
+        "pos": "v.",
+        "meaning": "享受"
+      },
+      "moment": {
+        "ipa": "/ˈmoʊmənt/",
+        "pos": "n.",
+        "meaning": "时刻、当下"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "freeze up",
+        "ipa": "/friːz ʌp/",
+        "meaning": "僵住、脑子一片空白、说不出话",
+        "tip": "连读为 free-zup；出国开口紧张突然忘词，或者电脑卡死都可以用 freeze up。",
+        "exampleEn": "I used to freeze up whenever a native speaker asked me an unexpected question.",
+        "exampleZh": "以前只要母语者冷不丁问我一个问题，我就会一下子卡壳僵住。"
+      },
+      {
+        "term": "spoiler alert",
+        "ipa": "/ˈspɔɪlər əˈlɜːrt/",
+        "meaning": "剧透警告、先说结论",
+        "tip": "原本指看剧防剧透，现在美式播客里常用来幽默地提前揭晓答案。",
+        "exampleEn": "Spoiler alert: the cheapest hotel near the airport isn't always the best deal.",
+        "exampleZh": "先说结论：机场附近最便宜的酒店未必是最划算的。"
+      },
+      {
+        "term": "spill your guts",
+        "ipa": "/spɪl jʊr ɡʌts/",
+        "meaning": "掏心掏肺全盘托出、把心里话一股脑倒出来",
+        "tip": "your 弱读为 /jər/，画面感极强，美剧里吐槽某人倾诉欲太强时经常出现。",
+        "exampleEn": "You don't have to spill your guts to a stranger on the plane.",
+        "exampleZh": "你没必要在飞机上跟陌生人掏心掏肺全盘托出。"
+      },
+      {
+        "term": "break the ice",
+        "ipa": "/breɪk ði aɪs/",
+        "meaning": "打破僵局、活跃气氛、破冰",
+        "tip": "the 在元音前读 /ði/，连读为 break the-yice；初次见面或聚会开场必用表达。",
+        "exampleEn": "Telling a quick joke is an easy way to break the ice at a party.",
+        "exampleZh": "讲个小笑话是在派对上破冰的简单办法。"
+      },
+      {
+        "term": "come up with",
+        "ipa": "/kʌm ʌp wɪð/",
+        "meaning": "想出、提出（主意/回答/办法）",
+        "tip": "come up 连读成 cu-mup，比 think of 更强调“现想出来、憋出个点子”。",
+        "exampleEn": "Give me a second to come up with a better example.",
+        "exampleZh": "给我一秒钟，我想个更好的例子。"
+      },
+      {
+        "term": "get the hang of",
+        "ipa": "/ɡet ðə hæŋ əv/",
+        "meaning": "掌握窍门、摸到门道、上手",
+        "tip": "of 弱读为 /əv/，聊学开车、用新软件、适应国外交通都非常自然。",
+        "exampleEn": "Once you get the hang of subway transfers, traveling around Tokyo is a breeze.",
+        "exampleZh": "一旦摸清了地铁换乘的门道，在东京出行就轻松极了。"
+      },
+      {
+        "term": "play along",
+        "ipa": "/pleɪ əˈlɔːŋ/",
+        "meaning": "配合一下、顺着聊/顺着演",
+        "tip": "play 和 along 之间带滑音 /j/；遇到玩笑、寒暄或善意互动时顺势配合就用它。",
+        "exampleEn": "Even if the joke was corny, everyone smiled and played along.",
+        "exampleZh": "就算那个笑话有点老土，大家还是笑着配合了一下。"
+      }
+    ],
+    "shadowing": [
+      {
+        "plain": "The first time this happens, it's totally normal to freeze up and wonder whether they actually want to hear your life story.",
+        "marked": "The <strong>first</strong> time this <strong>hap</strong>pens, <span class='text-amber-700 font-bold'>/</span> it's <strong>to</strong>tally <strong>nor</strong>mal to <strong>freeze</strong> up <span class='text-amber-700 font-bold'>/</span> and <strong>won</strong>der whether they <strong>ac</strong>tually want <span class='text-amber-700 font-bold'>/</span> to hear your <strong>life</strong> story."
+      },
+      {
+        "plain": "Even if you've had a rough morning, nobody expects you to spill your guts while waiting for an iced latte.",
+        "marked": "<strong>E</strong>ven if you've had a <strong>rough</strong> morning, <span class='text-amber-700 font-bold'>/</span> <strong>no</strong>body ex<strong>pects</strong> you to <strong>spill</strong> your <strong>guts</strong> <span class='text-amber-700 font-bold'>/</span> while <strong>wai</strong>ting for an <strong>iced</strong> latte."
+      },
+      {
+        "plain": "Once you get the hang of these tiny exchanges, they actually turn into free, low-pressure speaking practice.",
+        "marked": "Once you get the <strong>hang</strong> of these <strong>ti</strong>ny ex<strong>chan</strong>ges, <span class='text-amber-700 font-bold'>/</span> they <strong>ac</strong>tually turn <strong>in</strong>to <strong>free</strong>, <span class='text-amber-700 font-bold'>/</span> low-<strong>pres</strong>sure <strong>spea</strong>king practice."
+      }
+    ],
+    "speakingPrompts": [
+      "How do you usually feel about small talk with strangers—like a barista, a taxi driver, or someone in line? Does it feel friendly or a little awkward?",
+      "If you were traveling abroad and a friendly barista asked, 'Hey, how's it going? What are you up to today?' how would you play along in two or three natural sentences?"
+    ],
+    "voiceLabel": "美式播客女声 · Aoede",
+    "sentenceSpriteMap": {
+      "i used to freeze up whenever a native speaker asked me an unexpected question.": [
+        0.0,
+        4.06
+      ],
+      "spoiler alert: the cheapest hotel near the airport isn't always the best deal.": [
+        5.76,
+        10.19
+      ],
+      "you don't have to spill your guts to a stranger on the plane.": [
+        11.71,
+        14.33
+      ],
+      "telling a quick joke is an easy way to break the ice at a party.": [
+        15.46,
+        18.25
+      ],
+      "give me a second to come up with a better example.": [
+        19.41,
+        21.55
+      ],
+      "once you get the hang of subway transfers, traveling around tokyo is a breeze.": [
+        22.87,
+        27.31
+      ],
+      "even if the joke was corny, everyone smiled and played along.": [
+        28.34,
+        31.39
+      ],
+      "the first time this happens, it's totally normal to freeze up and wonder whether they actually want to hear your life story.": [
+        32.51,
+        38.18
+      ],
+      "even if you've had a rough morning, nobody expects you to spill your guts while waiting for an iced latte.": [
+        39.13,
+        43.99
+      ],
+      "once you get the hang of these tiny exchanges, they actually turn into free, low-pressure speaking practice.": [
+        44.92,
+        50.32
+      ],
+      "hey, how's it going at your new job?": [
+        51.01,
+        52.73
+      ],
+      "let's keep it light tonight and avoid talking about work.": [
+        53.58,
+        56.09
+      ],
+      "i'm actually getting much better at making small talk with coworkers.": [
+        56.91,
+        59.87
+      ],
+      "with your relaxed vibe, you'll fit right in at the new office.": [
+        60.69,
+        63.49
+      ],
+      "what are you up to this weekend?": [
+        64.35,
+        65.57
+      ]
+    },
+    "phraseSpriteMap": {
+      "freeze up": [
+        0.0,
+        0.78
+      ],
+      "spoiler alert": [
+        1.74,
+        2.76
+      ],
+      "spill your guts": [
+        3.98,
+        5.35
+      ],
+      "break the ice": [
+        6.58,
+        7.47
+      ],
+      "come up with": [
+        8.7,
+        9.56
+      ],
+      "get the hang of": [
+        10.78,
+        11.78
+      ],
+      "play along": [
+        12.93,
+        13.65
+      ],
+      "how's it going": [
+        14.73,
+        15.5
+      ],
+      "keep it light": [
+        16.61,
+        17.33
+      ],
+      "bounce it right back": [
+        18.54,
+        19.55
+      ],
+      "pretty good": [
+        20.77,
+        21.37
+      ],
+      "small talk": [
+        22.39,
+        23.2
+      ],
+      "nodding along": [
+        24.18,
+        25.12
+      ],
+      "tossing out": [
+        26.29,
+        27.17
+      ],
+      "more than enough": [
+        28.34,
+        29.37
+      ],
+      "fit right in": [
+        30.47,
+        31.41
+      ],
+      "turn into": [
+        32.69,
+        33.46
+      ],
+      "moving on with": [
+        34.71,
+        35.65
+      ],
+      "up to": [
+        36.69,
+        37.3
+      ]
+    },
+    "audioUrl": "audio/day-4-article.mp3",
+    "sentenceSpriteUrl": "audio/day-4-sentences.mp3",
+    "phraseSpriteUrl": "audio/day-4-phrases.mp3"
+  },
+  {
+    "id": "2026-12-26-day-3",
+    "dayNumber": 3,
+    "date": "2026-12-26",
+    "category": "科技趣闻与日常生活",
+    "title": "Why Your Phone Seems to Read Your Mind",
+    "subtitle": "美式播客口吻 · 聊聊手机推送为什么总像在“偷听”你说话",
+    "wordCount": 246,
+    "paragraphs": [
+      {
+        "en": "Have you ever mentioned a random product out loud—say, a waterproof backpack or a fancy espresso machine—and then, ten minutes later, an ad for that exact thing pops up on your phone? Most of us immediately freak out and assume our devices are secretly listening in on every word we say. It definitely creeps people out, and honestly, it's easy to see why.",
+        "zh": "你有没有过这样的经历：随口大声提起某个东西——比如一款防水背包或一台精致的意式咖啡机——结果十分钟后，手机上就弹出了同款广告？我们大多数人会立刻吓一跳，以为手机正在偷偷监听我们说的每一句话。这确实让人毛骨悚然，说实话，也完全能理解大家为什么会这么想。"
+      },
+      {
+        "en": "Here's the surprising twist, though: tech researchers have tested this rumor over and over again, and they haven't found solid proof that apps are constantly recording your casual chats. So what's actually going on? It usually comes down to two things: scary-good data tracking and a quirk of the human brain.",
+        "zh": "但令人意外的反转在于：科技研究人员一遍又一遍地测试过这个传闻，却始终没找到确凿证据表明应用在全天候录音窃听你的日常闲聊。那到底是怎么回事呢？归根结底通常只有两个原因：精准到吓人的数据追踪，以及人类大脑的一个小习惯。"
+      },
+      {
+        "en": "Even if you never type a single word about that espresso machine, your digital footprint tells a pretty detailed story. Apps keep an eye on your location, your browsing habits, and even what your friends are searching for when you share the same Wi-Fi. Put all those tiny clues together, and an algorithm can connect the dots so accurately that its guesses feel spot on.",
+        "zh": "就算你从来没打字搜过那台咖啡机，你的数字足迹也早已勾勒出相当详细的画像。应用会留意你的位置、浏览习惯，甚至在你和朋友连着同一个 Wi-Fi 时，参考他们正在搜什么。把这些细小的线索拼在一起，算法就能把前因后果串联得极准，让它的猜测显得一针见血。"
+      },
+      {
+        "en": "On top of that, our brains love noticing coincidences. You scroll past hundreds of irrelevant ads every day without paying attention to them. The moment one actually matches something you brought up at lunch, it stands out—and you chalk it up to a sneaky microphone. At the end of the day, your phone probably isn't eavesdropping on you; it just knows your habits better than you think.",
+        "zh": "除此之外，我们的大脑天生爱捕捉巧合。你每天都会划过成百上千条毫不相干的广告，压根没留意过它们；可一旦某条广告正好撞上了你午饭时聊起的话题，它就会格外显眼——于是你顺理成章地把它归咎于“偷偷录音的麦克风”。说到底，你的手机多半并没有在偷听，它只是比你想象的更了解你的习惯。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "out loud",
+        "ipa": "/aʊt laʊd/",
+        "pos": "副词短语",
+        "meaning": "大声地、说出口地",
+        "tip": "out 尾音 /t/ 在辅音 /l/ 前常做不完全爆破，流畅过渡到 loud。",
+        "example": "Reading English out loud for ten minutes a day really helps your fluency."
+      },
+      {
+        "text": "pops up",
+        "ipa": "/pɑːps ʌp/",
+        "pos": "短语动词",
+        "meaning": "突然弹出、冒出来",
+        "tip": "pops 与 up 连读为 pop-sup，重音落在 up 上。",
+        "example": "A weird notification kept popping up on my screen during the meeting."
+      },
+      {
+        "text": "freak out",
+        "ipa": "/friːk aʊt/",
+        "pos": "短语动词",
+        "meaning": "吓坏、抓狂、大惊小怪",
+        "tip": "美剧超高频词！连读为 free-kout，out 尾音 /t/ 轻收。",
+        "example": "Don't freak out if your luggage is delayed—just head to the baggage counter."
+      },
+      {
+        "text": "listening in on",
+        "ipa": "/ˈlɪsnɪŋ ɪn ɑːn/",
+        "pos": "短语动词",
+        "meaning": "偷听、窃听（谈话）",
+        "tip": "in on 连读成 i-non，注意 listening 中间的 t 不发音。",
+        "example": "I hate feeling like someone is listening in on my phone calls."
+      },
+      {
+        "text": "creeps people out",
+        "ipa": "/kriːps ˈpiːpl aʊt/",
+        "pos": "动词短语",
+        "meaning": "让人觉得毛骨悚然、瘆得慌",
+        "tip": "口语常用 It creeps me out，重音在 creeps 和 out。",
+        "example": "It really creeps me out when an app knows where I ate lunch."
+      },
+      {
+        "text": "over and over again",
+        "ipa": "/ˈoʊvər ən ˈoʊvər əˈɡen/",
+        "pos": "副词短语",
+        "meaning": "一遍又一遍地、反复地",
+        "tip": "and 在美语口语中几乎都弱读为 /ən/，连成 over-n-over again。",
+        "example": "I had to replay that line over and over again to catch the slang."
+      },
+      {
+        "text": "going on",
+        "ipa": "/ˈɡoʊɪŋ ɑːn/",
+        "pos": "短语动词",
+        "meaning": "发生、正在进行",
+        "tip": "What's going on? 随性口语常连成 What's goin' on。",
+        "example": null
+      },
+      {
+        "text": "comes down to",
+        "ipa": "/kʌmz daʊn tuː/",
+        "pos": "短语动词",
+        "meaning": "归根结底在于、说到底就是",
+        "tip": "to 弱读为 /tə/，重音放在 down 上。",
+        "example": "Learning to speak fluently really comes down to daily practice."
+      },
+      {
+        "text": "digital footprint",
+        "ipa": "/ˈdɪdʒɪtl ˈfʊtprɪnt/",
+        "pos": "名词短语",
+        "meaning": "数字足迹（上网留下的行为记录）",
+        "tip": "footprint 中间的 t 轻读或不完全爆破。",
+        "example": null
+      },
+      {
+        "text": "keep an eye on",
+        "ipa": "/kiːp ən aɪ ɑːn/",
+        "pos": "动词短语",
+        "meaning": "留意、照看、盯着",
+        "tip": "keep an eye on 连读成 kee-pə-nye-yon，非常丝滑。",
+        "example": "Could you keep an eye on my suitcase while I grab a coffee?"
+      },
+      {
+        "text": "connect the dots",
+        "ipa": "/kəˈnekt ðə dɑːts/",
+        "pos": "动词短语",
+        "meaning": "把线索串联起来、看出关联",
+        "tip": "connect 尾音 t 在 the 前常略读，直接过渡到 ðə。",
+        "example": "Once I heard the second clue in the podcast, I finally connected the dots."
+      },
+      {
+        "text": "spot on",
+        "ipa": "/spɑːt ɑːn/",
+        "pos": "形容词短语",
+        "meaning": "非常准确、一针见血、正中靶心",
+        "tip": "美语中 t 夹在两个元音之间常闪音化，听起来像 spo-don。",
+        "example": "Her American accent in that scene was completely spot on."
+      },
+      {
+        "text": "On top of that",
+        "ipa": "/ɑːn tɑːp əv ðæt/",
+        "pos": "过渡短语",
+        "meaning": "除此之外、更有甚者",
+        "tip": "of 弱读为 /əv/ 或 /ə/，播客里极常用的递进衔接词。",
+        "example": "The hotel was super clean, and on top of that, breakfast was free."
+      },
+      {
+        "text": "scroll past",
+        "ipa": "/skroʊl pæst/",
+        "pos": "短语动词",
+        "meaning": "划过、略过（屏幕内容）",
+        "tip": "重音在 scroll 和 past，注意 past 美音发 /pæst/。",
+        "example": null
+      },
+      {
+        "text": "paying attention to",
+        "ipa": "/ˈpeɪɪŋ əˈtenʃn tuː/",
+        "pos": "动词短语",
+        "meaning": "注意、留意",
+        "tip": "to 弱读为 /tə/，重音在 attention 的第二个音节 -ten-。",
+        "example": null
+      },
+      {
+        "text": "brought up",
+        "ipa": "/brɔːt ʌp/",
+        "pos": "短语动词",
+        "meaning": "提起、谈及（某话题）",
+        "tip": "t 在元音前闪音化，连读成 bro-dup。",
+        "example": "She brought up a great restaurant recommendation during dinner."
+      },
+      {
+        "text": "stands out",
+        "ipa": "/stændz aʊt/",
+        "pos": "短语动词",
+        "meaning": "显眼、脱颖而出",
+        "tip": "stands 与 out 连读为 stand-zout，重音在 out。",
+        "example": "One scene in the movie really stands out in my memory."
+      },
+      {
+        "text": "chalk it up to",
+        "ipa": "/tʃɔːk ɪt ʌp tuː/",
+        "pos": "动词短语",
+        "meaning": "把……归因于、算作是……",
+        "tip": "chalk it up 连读成 chaw-ki-dup，t 闪音化，地道美式表达。",
+        "example": "I forgot my hotel room number, so I just chalked it up to jet lag."
+      },
+      {
+        "text": "At the end of the day",
+        "ipa": "/æt ði end əv ðə deɪ/",
+        "pos": "过渡短语",
+        "meaning": "说到底、归根结底",
+        "tip": "of 弱读，整句快速连读为 at-thee-en-də-the-day，美剧播客高频金句。",
+        "example": "At the end of the day, getting your message across matters more than perfect grammar."
+      },
+      {
+        "text": "eavesdropping on",
+        "ipa": "/ˈiːvzdrɑːpɪŋ ɑːn/",
+        "pos": "短语动词",
+        "meaning": "偷听、窃听",
+        "tip": "重音在第一音节 eaves- /iːvz/，注意不是 /iːv/。",
+        "example": null
+      }
+    ],
+    "vocab": {
+      "mentioned": {
+        "ipa": "/ˈmenʃnd/",
+        "pos": "v.",
+        "meaning": "提到、提及"
+      },
+      "random": {
+        "ipa": "/ˈrændəm/",
+        "pos": "adj.",
+        "meaning": "随机的、随口的"
+      },
+      "product": {
+        "ipa": "/ˈprɑːdʌkt/",
+        "pos": "n.",
+        "meaning": "产品、商品"
+      },
+      "waterproof": {
+        "ipa": "/ˈwɔːtərpruːf/",
+        "pos": "adj.",
+        "meaning": "防水的"
+      },
+      "backpack": {
+        "ipa": "/ˈbækpæk/",
+        "pos": "n.",
+        "meaning": "双肩背包"
+      },
+      "fancy": {
+        "ipa": "/ˈfænsi/",
+        "pos": "adj.",
+        "meaning": "精致的、高档的"
+      },
+      "espresso": {
+        "ipa": "/eˈspres.oʊ/",
+        "pos": "n.",
+        "meaning": "意式浓缩咖啡"
+      },
+      "machine": {
+        "ipa": "/məˈʃiːn/",
+        "pos": "n.",
+        "meaning": "机器"
+      },
+      "exact": {
+        "ipa": "/ɪɡˈzækt/",
+        "pos": "adj.",
+        "meaning": "确切的、一模一样的"
+      },
+      "immediately": {
+        "ipa": "/ɪˈmiːdiətli/",
+        "pos": "adv.",
+        "meaning": "立刻、马上"
+      },
+      "assume": {
+        "ipa": "/əˈsuːm/",
+        "pos": "v.",
+        "meaning": "假定、以为"
+      },
+      "devices": {
+        "ipa": "/dɪˈvaɪsɪz/",
+        "pos": "n.",
+        "meaning": "设备、电子装置"
+      },
+      "secretly": {
+        "ipa": "/ˈsiːkrətli/",
+        "pos": "adv.",
+        "meaning": "偷偷地、秘密地"
+      },
+      "definitely": {
+        "ipa": "/ˈdefɪnətli/",
+        "pos": "adv.",
+        "meaning": "肯定地、绝对地"
+      },
+      "honestly": {
+        "ipa": "/ˈɑːnɪstli/",
+        "pos": "adv.",
+        "meaning": "老实说、说实话"
+      },
+      "surprising": {
+        "ipa": "/sərˈpraɪzɪŋ/",
+        "pos": "adj.",
+        "meaning": "令人惊讶的"
+      },
+      "twist": {
+        "ipa": "/twɪst/",
+        "pos": "n.",
+        "meaning": "反转、意想不到的转折"
+      },
+      "though": {
+        "ipa": "/ðoʊ/",
+        "pos": "adv.",
+        "meaning": "不过、可是（常放句尾缓和语气）"
+      },
+      "researchers": {
+        "ipa": "/rɪˈsɜːrtʃərz/",
+        "pos": "n.",
+        "meaning": "研究人员"
+      },
+      "tested": {
+        "ipa": "/ˈtestɪd/",
+        "pos": "v.",
+        "meaning": "测试、检验"
+      },
+      "rumor": {
+        "ipa": "/ˈruːmər/",
+        "pos": "n.",
+        "meaning": "传闻、谣言"
+      },
+      "solid": {
+        "ipa": "/ˈsɑːlɪd/",
+        "pos": "adj.",
+        "meaning": "确凿的、可靠的"
+      },
+      "proof": {
+        "ipa": "/pruːf/",
+        "pos": "n.",
+        "meaning": "证据、证明"
+      },
+      "constantly": {
+        "ipa": "/ˈkɑːnstəntli/",
+        "pos": "adv.",
+        "meaning": "不断地、一直"
+      },
+      "recording": {
+        "ipa": "/rɪˈkɔːrdɪŋ/",
+        "pos": "v.",
+        "meaning": "录音、记录"
+      },
+      "casual": {
+        "ipa": "/ˈkæʒuəl/",
+        "pos": "adj.",
+        "meaning": "随意的、日常的"
+      },
+      "chats": {
+        "ipa": "/tʃæts/",
+        "pos": "n.",
+        "meaning": "闲聊、聊天"
+      },
+      "actually": {
+        "ipa": "/ˈæktʃuəli/",
+        "pos": "adv.",
+        "meaning": "实际上、其实"
+      },
+      "scary-good": {
+        "ipa": "/ˈskeri ɡʊd/",
+        "pos": "adj.",
+        "meaning": "厉害到吓人的、极其精准的"
+      },
+      "tracking": {
+        "ipa": "/ˈtrækɪŋ/",
+        "pos": "n.",
+        "meaning": "追踪、跟踪"
+      },
+      "quirk": {
+        "ipa": "/kwɜːrk/",
+        "pos": "n.",
+        "meaning": "奇特习惯、小怪癖"
+      },
+      "human": {
+        "ipa": "/ˈhjuːmən/",
+        "pos": "adj.",
+        "meaning": "人类的"
+      },
+      "brain": {
+        "ipa": "/breɪn/",
+        "pos": "n.",
+        "meaning": "大脑"
+      },
+      "type": {
+        "ipa": "/taɪp/",
+        "pos": "v.",
+        "meaning": "打字、输入"
+      },
+      "single": {
+        "ipa": "/ˈsɪŋɡl/",
+        "pos": "adj.",
+        "meaning": "单个的、哪怕一个"
+      },
+      "detailed": {
+        "ipa": "/ˈdiːteɪld/",
+        "pos": "adj.",
+        "meaning": "详细的、细致的"
+      },
+      "location": {
+        "ipa": "/loʊˈkeɪʃn/",
+        "pos": "n.",
+        "meaning": "位置、定位"
+      },
+      "browsing": {
+        "ipa": "/ˈbraʊzɪŋ/",
+        "pos": "n.",
+        "meaning": "浏览（网页/内容）"
+      },
+      "habits": {
+        "ipa": "/ˈhæbɪts/",
+        "pos": "n.",
+        "meaning": "习惯"
+      },
+      "searching": {
+        "ipa": "/ˈsɜːrtʃɪŋ/",
+        "pos": "v.",
+        "meaning": "搜索"
+      },
+      "share": {
+        "ipa": "/ʃer/",
+        "pos": "v.",
+        "meaning": "共享、分享"
+      },
+      "tiny": {
+        "ipa": "/ˈtaɪni/",
+        "pos": "adj.",
+        "meaning": "微小的、细碎的"
+      },
+      "clues": {
+        "ipa": "/kluːz/",
+        "pos": "n.",
+        "meaning": "线索"
+      },
+      "algorithm": {
+        "ipa": "/ˈælɡərɪðəm/",
+        "pos": "n.",
+        "meaning": "算法"
+      },
+      "accurately": {
+        "ipa": "/ˈækjərətli/",
+        "pos": "adv.",
+        "meaning": "准确地、精确地"
+      },
+      "guesses": {
+        "ipa": "/ˈɡesɪz/",
+        "pos": "n.",
+        "meaning": "猜测、推测"
+      },
+      "noticing": {
+        "ipa": "/ˈnoʊtɪsɪŋ/",
+        "pos": "v.",
+        "meaning": "注意到、察觉"
+      },
+      "coincidences": {
+        "ipa": "/koʊˈɪnsɪdənsɪz/",
+        "pos": "n.",
+        "meaning": "巧合"
+      },
+      "hundreds": {
+        "ipa": "/ˈhʌndrədz/",
+        "pos": "n.",
+        "meaning": "数百计的"
+      },
+      "irrelevant": {
+        "ipa": "/ɪˈreləvənt/",
+        "pos": "adj.",
+        "meaning": "无关的、不相干的"
+      },
+      "ads": {
+        "ipa": "/ædz/",
+        "pos": "n.",
+        "meaning": "广告（advertisements 缩写）"
+      },
+      "moment": {
+        "ipa": "/ˈmoʊmənt/",
+        "pos": "n.",
+        "meaning": "瞬间、那一刻"
+      },
+      "matches": {
+        "ipa": "/ˈmætʃɪz/",
+        "pos": "v.",
+        "meaning": "匹配、吻合"
+      },
+      "sneaky": {
+        "ipa": "/ˈsniːki/",
+        "pos": "adj.",
+        "meaning": "偷偷摸摸的、鬼祟的"
+      },
+      "microphone": {
+        "ipa": "/ˈmaɪkrəfoʊn/",
+        "pos": "n.",
+        "meaning": "麦克风、话筒"
+      },
+      "probably": {
+        "ipa": "/ˈprɑːbəbli/",
+        "pos": "adv.",
+        "meaning": "很可能、大概"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "pop up",
+        "ipa": "/pɑːp ʌp/",
+        "meaning": "突然出现、弹出（广告/通知/想法等）",
+        "tip": "pop 和 up 连读成 po-pup，重音落在 up；日常聊手机弹窗、快闪店（pop-up shop）都常用。",
+        "exampleEn": "A weird notification kept popping up on my screen during the meeting.",
+        "exampleZh": "开会时我屏幕上一直弹出一条奇怪的通知。"
+      },
+      {
+        "term": "freak out",
+        "ipa": "/friːk aʊt/",
+        "meaning": "吓坏、抓狂、情绪激动",
+        "tip": "连读成 free-kout，既可以形容吓坏/崩溃，也可以形容开心到尖叫（freak out with excitement）。",
+        "exampleEn": "Don't freak out if your luggage is delayed—just head to the baggage counter.",
+        "exampleZh": "如果行李延误了别慌，直接去行李查询柜台就行。"
+      },
+      {
+        "term": "creep someone out",
+        "ipa": "/kriːp ˈsʌmwʌn aʊt/",
+        "meaning": "让某人觉得毛骨悚然、瘆得慌",
+        "tip": "比 scary 更偏向“诡异、让人起鸡皮疙瘩”的感觉，美剧里吐槽诡异事件必用。",
+        "exampleEn": "It really creeps me out when an app knows where I ate lunch.",
+        "exampleZh": "当一个应用知道我午饭在哪儿吃的时候，我真觉得有点瘆人。"
+      },
+      {
+        "term": "come down to",
+        "ipa": "/kʌm daʊn tuː/",
+        "meaning": "归根结底在于、说到底就是",
+        "tip": "to 弱读为 /tə/，播客主持人总结观点时非常爱用 It all comes down to...。",
+        "exampleEn": "Learning to speak fluently really comes down to daily practice.",
+        "exampleZh": "想把口语练流利，归根结底还是靠每天开口练习。"
+      },
+      {
+        "term": "connect the dots",
+        "ipa": "/kəˈnekt ðə dɑːts/",
+        "meaning": "把线索串联起来、融会贯通、看出关联",
+        "tip": "connect 尾音 t 在 the 前常略读；看悬疑美剧或听深度播客时几乎每集都能听到。",
+        "exampleEn": "Once I heard the second clue in the podcast, I finally connected the dots.",
+        "exampleZh": "听到播客里的第二条线索后，我终于把整件事串联起来了。"
+      },
+      {
+        "term": "spot on",
+        "ipa": "/spɑːt ɑːn/",
+        "meaning": "非常准确、一针见血、正中靶心",
+        "tip": "美语中 t 闪音化，听起来像 spo-don；夸别人猜得准、模仿得像、评价到位都很地道。",
+        "exampleEn": "Her American accent in that scene was completely spot on.",
+        "exampleZh": "她在那场戏里的美式口音简直准得没话说。"
+      },
+      {
+        "term": "chalk it up to",
+        "ipa": "/tʃɔːk ɪt ʌp tuː/",
+        "meaning": "把……归因于、算作是……",
+        "tip": "连读成 chaw-ki-dup-tə，常用来轻松解释某个小失误或巧合，口语感极强。",
+        "exampleEn": "I forgot my hotel room number, so I just chalked it up to jet lag.",
+        "exampleZh": "我忘了自己的酒店房间号，干脆就归咎于倒时差了。"
+      }
+    ],
+    "shadowing": [
+      {
+        "plain": "Most of us immediately freak out and assume our devices are secretly listening in on every word we say.",
+        "marked": "Most of us im<strong>me</strong>diately <strong>freak</strong> out <span class='text-amber-700 font-bold'>/</span> and as<strong>sume</strong> our de<strong>vi</strong>ces <span class='text-amber-700 font-bold'>/</span> are <strong>se</strong>cretly listening <strong>in</strong> on <span class='text-amber-700 font-bold'>/</span> <strong>ev</strong>ery word we <strong>say</strong>."
+      },
+      {
+        "plain": "Put all those tiny clues together, and an algorithm can connect the dots so accurately that its guesses feel spot on.",
+        "marked": "Put all those <strong>ti</strong>ny clues to<strong>ge</strong>ther, <span class='text-amber-700 font-bold'>/</span> and an <strong>al</strong>gorithm can con<strong>nect</strong> the <strong>dots</strong> <span class='text-amber-700 font-bold'>/</span> so <strong>ac</strong>curately <span class='text-amber-700 font-bold'>/</span> that its <strong>gues</strong>ses feel <strong>spot on</strong>."
+      },
+      {
+        "plain": "At the end of the day, your phone probably isn't eavesdropping on you; it just knows your habits better than you think.",
+        "marked": "At the <strong>end</strong> of the day, <span class='text-amber-700 font-bold'>/</span> your phone <strong>pro</strong>bably isn't <strong>eaves</strong>dropping on you; <span class='text-amber-700 font-bold'>/</span> it just <strong>knows</strong> your <strong>ha</strong>bits <span class='text-amber-700 font-bold'>/</span> <strong>bet</strong>ter than you <strong>think</strong>."
+      }
+    ],
+    "speakingPrompts": [
+      "Have you ever seen an ad or video recommendation that felt creepily spot on? What happened, and did it freak you out?",
+      "At the end of the day, do you prefer super-personalized recommendations (like on shopping apps or playlists), or would you rather keep your digital footprint private?"
+    ],
+    "voiceLabel": "美式播客男声 · Puck",
+    "sentenceSpriteMap": {
+      "a weird notification kept popping up on my screen during the meeting.": [
+        0.0,
+        3.71
+      ],
+      "don't freak out if your luggage is delayed—just head to the baggage counter.": [
+        4.42,
+        7.69
+      ],
+      "it really creeps me out when an app knows where i ate lunch.": [
+        8.43,
+        11.66
+      ],
+      "learning to speak fluently really comes down to daily practice.": [
+        12.3,
+        15.71
+      ],
+      "once i heard the second clue in the podcast, i finally connected the dots.": [
+        16.31,
+        19.72
+      ],
+      "her american accent in that scene was completely spot on.": [
+        20.2,
+        23.37
+      ],
+      "i forgot my hotel room number, so i just chalked it up to jet lag.": [
+        23.8,
+        27.4
+      ],
+      "most of us immediately freak out and assume our devices are secretly listening in on every word we say.": [
+        27.92,
+        33.6
+      ],
+      "put all those tiny clues together, and an algorithm can connect the dots so accurately that its guesses feel spot on.": [
+        34.12,
+        41.13
+      ],
+      "at the end of the day, your phone probably isn't eavesdropping on you; it just knows your habits better than you think.": [
+        41.77,
+        47.15
+      ],
+      "reading english out loud for ten minutes a day really helps your fluency.": [
+        47.74,
+        51.34
+      ],
+      "i hate feeling like someone is listening in on my phone calls.": [
+        51.83,
+        54.82
+      ],
+      "i had to replay that line over and over again to catch the slang.": [
+        55.19,
+        58.35
+      ],
+      "could you keep an eye on my suitcase while i grab a coffee?": [
+        58.95,
+        61.37
+      ],
+      "the hotel was super clean, and on top of that, breakfast was free.": [
+        61.85,
+        65.7
+      ],
+      "she brought up a great restaurant recommendation during dinner.": [
+        66.18,
+        68.64
+      ],
+      "one scene in the movie really stands out in my memory.": [
+        69.11,
+        71.86
+      ],
+      "at the end of the day, getting your message across matters more than perfect grammar.": [
+        72.42,
+        75.94
+      ]
+    },
+    "phraseSpriteMap": {
+      "pop up": [
+        0.0,
+        0.56
+      ],
+      "freak out": [
+        1.09,
+        1.78
+      ],
+      "creep someone out": [
+        2.38,
+        3.42
+      ],
+      "come down to": [
+        3.98,
+        4.83
+      ],
+      "connect the dots": [
+        5.38,
+        6.5
+      ],
+      "spot on": [
+        7.06,
+        7.85
+      ],
+      "chalk it up to": [
+        8.45,
+        9.45
+      ],
+      "out loud": [
+        9.84,
+        10.54
+      ],
+      "pops up": [
+        11.09,
+        11.64
+      ],
+      "listening in on": [
+        12.1,
+        13.12
+      ],
+      "creeps people out": [
+        13.58,
+        14.61
+      ],
+      "over and over again": [
+        15.1,
+        16.31
+      ],
+      "going on": [
+        16.83,
+        17.42
+      ],
+      "comes down to": [
+        17.95,
+        18.74
+      ],
+      "digital footprint": [
+        19.29,
+        20.2
+      ],
+      "keep an eye on": [
+        20.69,
+        21.6
+      ],
+      "on top of that": [
+        22.09,
+        22.83
+      ],
+      "scroll past": [
+        23.45,
+        24.34
+      ],
+      "paying attention to": [
+        24.85,
+        25.9
+      ],
+      "brought up": [
+        26.43,
+        27.0
+      ],
+      "stands out": [
+        27.56,
+        28.24
+      ],
+      "at the end of the day": [
+        28.83,
+        29.75
+      ],
+      "eavesdropping on": [
+        30.3,
+        31.24
+      ]
+    },
+    "audioUrl": "audio/day-3-article.mp3",
+    "sentenceSpriteUrl": "audio/day-3-sentences.mp3",
+    "phraseSpriteUrl": "audio/day-3-phrases.mp3"
+  },
+  {
+    "id": "2026-12-25-day-2",
+    "dayNumber": 2,
+    "date": "2026-12-25",
+    "category": "流行文化与日常心理",
+    "title": "Why We Keep Rewatching the Same Comfort Shows",
+    "subtitle": "美式播客口吻 · 聊聊为什么大家总爱反复二刷老剧",
+    "wordCount": 255,
+    "paragraphs": [
+      {
+        "en": "Have you ever spent twenty minutes scrolling through a streaming app, surrounded by hundreds of brand-new shows, only to give up and put on an episode of Friends or The Office you've already seen ten times? If that sounds familiar, you're definitely not alone. Psychologists actually have a name for this habit—and it makes a lot of sense.",
+        "zh": "你有没有过这样的经历：在流媒体软件里刷了整整二十分钟，满屏都是上百部新剧，结果还是果断放弃，点开了一集你早就看过十遍的《老友记》或《办公室》？如果这听起来特别眼熟，你绝对不是一个人。心理学家甚至专门给这个习惯起了名字——而且背后非常有道理。"
+      },
+      {
+        "en": "Starting a brand-new series takes more mental energy than we realize. You have to keep track of unfamiliar characters, figure out the plot, and brace yourself for cliffhangers or stressful plot twists. After a long, draining day at work or school, your brain isn't always up for a roller coaster. What you really crave is a safe space where you already know how things will play out.",
+        "zh": "追一部全新剧集消耗的脑力，其实比我们以为的要多得多。你得记住一堆陌生角色、理清剧情脉络，还得随时做好准备迎接吊胃口的悬念和让人紧绷的反转。在工作或学习累了一整天之后，大脑并不总是吃得消这种过山车般的刺激。你真正渴望的，其实是一个早已知道结局走向的安全角落。"
+      },
+      {
+        "en": "That's where comfort shows come in. Because you already know the punchlines and how the conflicts wrap up, your mind gets a break from guessing what happens next. Even better, rewatching a favorite show works like hanging out with old friends. You can leave it playing in the background while folding laundry or making dinner, tune in whenever your favorite scene comes on, and instantly wind down.",
+        "zh": "这正是“电子榨菜”式治愈老剧派上用场的时候。因为你早就知道笑点在哪、矛盾会怎么收尾，大脑终于可以歇一歇，不用再去猜接下来会发生什么。更棒的是，重温最爱的剧就像和老朋友待在一起：叠衣服或做晚饭时可以把它当背景音放着，播到最喜欢的名场面时再瞄上几眼，瞬间就能彻底放松下来。"
+      },
+      {
+        "en": "Plus, catching a show a second or third time lets you pick up on subtle jokes and little details you completely missed during your first watch. So the next time you feel guilty about skipping the latest hyped-up thriller and hitting replay on your go-to sitcom, don't sweat it. Sometimes, pressing play on something familiar is the easiest way to recharge your batteries.",
+        "zh": "而且，二刷、三刷一部剧还能让你发现第一遍完全漏掉的巧妙笑点和细节彩蛋。所以下次你跳过最新热播的悬疑大片、转头重播自己最爱的常看情景喜剧时，千万别有负罪感。有时候，点开一部熟悉的老剧，就是给自己充电最轻松的方式。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "scrolling through",
+        "ipa": "/ˈskroʊlɪŋ θruː/",
+        "pos": "短语动词",
+        "meaning": "（在手机/应用里）上下滑动浏览、刷……",
+        "tip": "美语中 scrolling 尾音 -ing 在随性口语里常轻读为 -in'。",
+        "example": "I spent way too much time scrolling through my phone before bed."
+      },
+      {
+        "text": "give up",
+        "ipa": "/ɡɪv ʌp/",
+        "pos": "短语动词",
+        "meaning": "放弃、认输",
+        "tip": "连读为 gi-vup。",
+        "example": "Don't give up on speaking English just because you get stuck sometimes."
+      },
+      {
+        "text": "put on",
+        "ipa": "/pʊt ɑːn/",
+        "pos": "短语动词",
+        "meaning": "播放（剧集/音乐/播客）；穿上",
+        "tip": "t 夹在两个元音之间浊化为轻快的闪音 /d/，听起来像 pu-don。",
+        "example": "Let's put on a light sitcom while we eat dinner."
+      },
+      {
+        "text": "makes a lot of sense",
+        "ipa": "/meɪks ə ˈlɑːt əv sens/",
+        "pos": "高频口语表达",
+        "meaning": "非常有道理、完全说得通",
+        "tip": "a lot of 在美式口语中几乎都连读弱化为 a lotta /ə ˈlɑːtə/。",
+        "example": "Now that you explain it that way, it makes a lot of sense."
+      },
+      {
+        "text": "keep track of",
+        "ipa": "/kiːp træk əv/",
+        "pos": "短语动词",
+        "meaning": "记住、理清、持续跟进（信息/人物/开销）",
+        "tip": "of 弱读为 /əv/ 或 /ə/，track of 连读为 tra-kəv。",
+        "example": "There are so many characters in that drama—I can't keep track of them all."
+      },
+      {
+        "text": "figure out",
+        "ipa": "/ˈfɪɡjər aʊt/",
+        "pos": "短语动词",
+        "meaning": "弄明白、想清楚、搞懂",
+        "tip": "figure 的尾音 r 直接连上 out，读作 fi-gyə-rout。",
+        "example": "It took me two episodes to figure out what was going on."
+      },
+      {
+        "text": "brace yourself",
+        "ipa": "/breɪs jərˈself/",
+        "pos": "动词短语",
+        "meaning": "做好心理准备（迎接冲击/反转/坏消息）",
+        "tip": "your 弱读为 /jər/，重音落在 SELF 上。",
+        "example": "Brace yourself—the season finale has a huge twist."
+      },
+      {
+        "text": "plot twists",
+        "ipa": "/plɑːt twɪsts/",
+        "pos": "名词短语",
+        "meaning": "剧情反转、神转折",
+        "tip": "plot 的尾音 t 与 twists 的首音 t 合并成一个停顿再爆破。"
+      },
+      {
+        "text": "up for",
+        "ipa": "/ʌp fər/",
+        "pos": "口语短语",
+        "meaning": "有精力/有兴致做某事、想参加",
+        "tip": "for 弱读为 /fər/；美剧约饭常问 Are you up for pizza tonight?。",
+        "example": "I'm exhausted today—I'm not really up for a heavy movie."
+      },
+      {
+        "text": "roller coaster",
+        "ipa": "/ˈroʊlər ˌkoʊstər/",
+        "pos": "名词",
+        "meaning": "过山车；（比喻）情绪大起大落",
+        "tip": "重音在第一词 RO-ller 上。"
+      },
+      {
+        "text": "play out",
+        "ipa": "/pleɪ aʊt/",
+        "pos": "短语动词",
+        "meaning": "（事情/剧情）发展、展开、收场",
+        "tip": "play 和 out 之间自然带出轻微 /j/ 滑音。",
+        "example": "Let's wait and see how things play out."
+      },
+      {
+        "text": "comfort shows",
+        "ipa": "/ˈkʌmfərt ʃoʊz/",
+        "pos": "流行文化词汇",
+        "meaning": "治愈系老剧、“电子榨菜”（看了让人安心解压的剧）",
+        "tip": "欧美播客和社交媒体极高频词，对应还有 comfort food（治愈系美食）。"
+      },
+      {
+        "text": "come in",
+        "ipa": "/kʌm ɪn/",
+        "pos": "短语动词",
+        "meaning": "派上用场、发挥作用",
+        "tip": "连读为 cu-min。"
+      },
+      {
+        "text": "wrap up",
+        "ipa": "/ræp ʌp/",
+        "pos": "短语动词",
+        "meaning": "收尾、结束、圆满解决",
+        "tip": "连读为 ra-pup，日常开会、聊剧情收尾都极常用。",
+        "example": "Let's wrap up this meeting before noon."
+      },
+      {
+        "text": "hanging out",
+        "ipa": "/ˈhæŋɪŋ aʊt/",
+        "pos": "短语动词",
+        "meaning": "一起消磨时间、闲逛、待在一起",
+        "tip": "口语常连读成 hangin' out。"
+      },
+      {
+        "text": "in the background",
+        "ipa": "/ɪn ðə ˈbækɡraʊnd/",
+        "pos": "介词短语",
+        "meaning": "在后台、作为背景音",
+        "tip": "leave it playing in the background 是“当背景音放着”的地道说法。"
+      },
+      {
+        "text": "tune in",
+        "ipa": "/tuːn ɪn/",
+        "pos": "短语动词",
+        "meaning": "集中注意力听/看、收听（播客/节目）",
+        "tip": "连读为 too-nin；播客片头常说 Thanks for tuning in!。"
+      },
+      {
+        "text": "wind down",
+        "ipa": "/waɪnd daʊn/",
+        "pos": "短语动词",
+        "meaning": "（忙碌后）放松下来、卸下疲惫",
+        "tip": "注意这里 wind 读 /waɪnd/（不是风 /wɪnd/），且两个 d 合并成一个停顿。",
+        "example": "I usually listen to a chill podcast to wind down at night."
+      },
+      {
+        "text": "pick up on",
+        "ipa": "/pɪk ʌp ɑːn/",
+        "pos": "短语动词",
+        "meaning": "察觉到、捕捉到（细微线索/笑点/情绪）",
+        "tip": "三词流畅连读为 pi-ku-pɑn。",
+        "example": "When you rewatch without subtitles, you pick up on so many casual expressions."
+      },
+      {
+        "text": "hyped-up",
+        "ipa": "/haɪpt ʌp/",
+        "pos": "形容词",
+        "meaning": "被大肆炒作的、热度极高的",
+        "tip": "连读为 hype-tup。"
+      },
+      {
+        "text": "go-to",
+        "ipa": "/ˈɡoʊ tuː/",
+        "pos": "形容词",
+        "meaning": "首选的、常去的、拿手的",
+        "tip": "口语万能词：my go-to café（我常去的咖啡馆）、my go-to sitcom（我最常刷的情景喜剧）。"
+      },
+      {
+        "text": "don't sweat it",
+        "ipa": "/doʊnt ˈswet ɪt/",
+        "pos": "美式俚语",
+        "meaning": "别担心、别放在心上、小事一桩",
+        "tip": "sweat it 中的 t 浊化为闪音 /d/，读作 swe-dit，非常地道的美式回应。",
+        "example": "Forgot to bring your umbrella? Don't sweat it—you can share mine."
+      },
+      {
+        "text": "recharge your batteries",
+        "ipa": "/ˌriːˈtʃɑːrdʒ jər ˈbætəriz/",
+        "pos": "习语",
+        "meaning": "给自己充电、恢复精力",
+        "tip": "your 弱读为 /jər/，美语 batteries 中的 t 常浊化成轻微 /d/。"
+      },
+      {
+        "text": "brand-new",
+        "ipa": "/ˌbrænd ˈnjuː/",
+        "pos": "形容词",
+        "meaning": "全新的",
+        "tip": "brand 的尾音 d 在快速口语中常不完全爆破。"
+      }
+    ],
+    "vocab": {
+      "spent": {
+        "ipa": "/spent/",
+        "pos": "v.",
+        "meaning": "花费（时间）"
+      },
+      "twenty": {
+        "ipa": "/ˈtwenti/",
+        "pos": "num.",
+        "meaning": "二十"
+      },
+      "minutes": {
+        "ipa": "/ˈmɪnɪts/",
+        "pos": "n.",
+        "meaning": "分钟"
+      },
+      "streaming": {
+        "ipa": "/ˈstriːmɪŋ/",
+        "pos": "n./adj.",
+        "meaning": "流媒体的（如 Netflix、Disney+）"
+      },
+      "app": {
+        "ipa": "/æp/",
+        "pos": "n.",
+        "meaning": "应用软件"
+      },
+      "surrounded": {
+        "ipa": "/səˈraʊndɪd/",
+        "pos": "v.",
+        "meaning": "被……包围"
+      },
+      "hundreds": {
+        "ipa": "/ˈhʌndrədz/",
+        "pos": "n.",
+        "meaning": "成百上千的"
+      },
+      "shows": {
+        "ipa": "/ʃoʊz/",
+        "pos": "n.",
+        "meaning": "剧集、节目"
+      },
+      "only": {
+        "ipa": "/ˈoʊnli/",
+        "pos": "adv.",
+        "meaning": "（only to）结果却、反而"
+      },
+      "episode": {
+        "ipa": "/ˈepɪsoʊd/",
+        "pos": "n.",
+        "meaning": "（电视剧/播客的）一集"
+      },
+      "already": {
+        "ipa": "/ɔːlˈredi/",
+        "pos": "adv.",
+        "meaning": "已经"
+      },
+      "seen": {
+        "ipa": "/siːn/",
+        "pos": "v.",
+        "meaning": "看过"
+      },
+      "ten": {
+        "ipa": "/ten/",
+        "pos": "num.",
+        "meaning": "十"
+      },
+      "times": {
+        "ipa": "/taɪmz/",
+        "pos": "n.",
+        "meaning": "次、遍"
+      },
+      "sounds": {
+        "ipa": "/saʊndz/",
+        "pos": "v.",
+        "meaning": "听起来"
+      },
+      "familiar": {
+        "ipa": "/fəˈmɪljər/",
+        "pos": "adj.",
+        "meaning": "熟悉的、眼熟的"
+      },
+      "definitely": {
+        "ipa": "/ˈdefɪnətli/",
+        "pos": "adv.",
+        "meaning": "绝对、肯定"
+      },
+      "alone": {
+        "ipa": "/əˈloʊn/",
+        "pos": "adj.",
+        "meaning": "孤单的、独自一人"
+      },
+      "psychologists": {
+        "ipa": "/saɪˈkɑːlədʒɪsts/",
+        "pos": "n.",
+        "meaning": "心理学家"
+      },
+      "actually": {
+        "ipa": "/ˈæktʃuəli/",
+        "pos": "adv.",
+        "meaning": "实际上、其实"
+      },
+      "name": {
+        "ipa": "/neɪm/",
+        "pos": "n.",
+        "meaning": "名称、叫法"
+      },
+      "habit": {
+        "ipa": "/ˈhæbɪt/",
+        "pos": "n.",
+        "meaning": "习惯"
+      },
+      "starting": {
+        "ipa": "/ˈstɑːrtɪŋ/",
+        "pos": "v.",
+        "meaning": "开始（追剧/做某事）"
+      },
+      "series": {
+        "ipa": "/ˈsɪriːz/",
+        "pos": "n.",
+        "meaning": "系列剧、连续剧"
+      },
+      "takes": {
+        "ipa": "/teɪks/",
+        "pos": "v.",
+        "meaning": "需要、消耗"
+      },
+      "mental": {
+        "ipa": "/ˈmentəl/",
+        "pos": "adj.",
+        "meaning": "脑力的、精神上的"
+      },
+      "energy": {
+        "ipa": "/ˈenərdʒi/",
+        "pos": "n.",
+        "meaning": "精力、能量"
+      },
+      "realize": {
+        "ipa": "/ˈriːəlaɪz/",
+        "pos": "v.",
+        "meaning": "意识到"
+      },
+      "unfamiliar": {
+        "ipa": "/ˌʌnfəˈmɪljər/",
+        "pos": "adj.",
+        "meaning": "陌生的、不熟悉的"
+      },
+      "characters": {
+        "ipa": "/ˈkærəktərz/",
+        "pos": "n.",
+        "meaning": "角色、人物"
+      },
+      "plot": {
+        "ipa": "/plɑːt/",
+        "pos": "n.",
+        "meaning": "剧情、情节"
+      },
+      "cliffhangers": {
+        "ipa": "/ˈklɪfhæŋərz/",
+        "pos": "n.",
+        "meaning": "吊胃口的悬念结局"
+      },
+      "stressful": {
+        "ipa": "/ˈstresfəl/",
+        "pos": "adj.",
+        "meaning": "让人紧张有压力的"
+      },
+      "draining": {
+        "ipa": "/ˈdreɪnɪŋ/",
+        "pos": "adj.",
+        "meaning": "耗尽精力的、让人精疲力竭的"
+      },
+      "brain": {
+        "ipa": "/breɪn/",
+        "pos": "n.",
+        "meaning": "大脑"
+      },
+      "always": {
+        "ipa": "/ˈɔːlweɪz/",
+        "pos": "adv.",
+        "meaning": "总是"
+      },
+      "really": {
+        "ipa": "/ˈriːəli/",
+        "pos": "adv.",
+        "meaning": "真正地"
+      },
+      "crave": {
+        "ipa": "/kreɪv/",
+        "pos": "v.",
+        "meaning": "渴望、特别想要"
+      },
+      "safe": {
+        "ipa": "/seɪf/",
+        "pos": "adj.",
+        "meaning": "安全的、令人安心的"
+      },
+      "space": {
+        "ipa": "/speɪs/",
+        "pos": "n.",
+        "meaning": "空间、角落"
+      },
+      "punchlines": {
+        "ipa": "/ˈpʌntʃlaɪnz/",
+        "pos": "n.",
+        "meaning": "笑点、包袱（抖出来的那句）"
+      },
+      "conflicts": {
+        "ipa": "/ˈkɑːnflɪkts/",
+        "pos": "n.",
+        "meaning": "冲突、矛盾"
+      },
+      "mind": {
+        "ipa": "/maɪnd/",
+        "pos": "n.",
+        "meaning": "头脑、思绪"
+      },
+      "break": {
+        "ipa": "/breɪk/",
+        "pos": "n.",
+        "meaning": "休息、喘息机会"
+      },
+      "guessing": {
+        "ipa": "/ˈɡesɪŋ/",
+        "pos": "v.",
+        "meaning": "猜测"
+      },
+      "happens": {
+        "ipa": "/ˈhæpənz/",
+        "pos": "v.",
+        "meaning": "发生"
+      },
+      "rewatching": {
+        "ipa": "/ˌriːˈwɑːtʃɪŋ/",
+        "pos": "v.",
+        "meaning": "重看、二刷"
+      },
+      "favorite": {
+        "ipa": "/ˈfeɪvərɪt/",
+        "pos": "adj.",
+        "meaning": "最喜欢的"
+      },
+      "works": {
+        "ipa": "/wɜːrks/",
+        "pos": "v.",
+        "meaning": "起作用、感觉就像……"
+      },
+      "friends": {
+        "ipa": "/frendz/",
+        "pos": "n.",
+        "meaning": "朋友"
+      },
+      "leave": {
+        "ipa": "/liːv/",
+        "pos": "v.",
+        "meaning": "让……一直处于某状态"
+      },
+      "playing": {
+        "ipa": "/ˈpleɪɪŋ/",
+        "pos": "v.",
+        "meaning": "播放着"
+      },
+      "folding": {
+        "ipa": "/ˈfoʊldɪŋ/",
+        "pos": "v.",
+        "meaning": "叠（衣服）"
+      },
+      "laundry": {
+        "ipa": "/ˈlɔːndri/",
+        "pos": "n.",
+        "meaning": "洗好的衣服、待洗衣物"
+      },
+      "dinner": {
+        "ipa": "/ˈdɪnər/",
+        "pos": "n.",
+        "meaning": "晚饭"
+      },
+      "scene": {
+        "ipa": "/siːn/",
+        "pos": "n.",
+        "meaning": "场景、名场面"
+      },
+      "instantly": {
+        "ipa": "/ˈɪnstəntli/",
+        "pos": "adv.",
+        "meaning": "立刻、瞬间"
+      },
+      "plus": {
+        "ipa": "/plʌs/",
+        "pos": "conj.",
+        "meaning": "而且、再说（口语高频连接词）"
+      },
+      "catching": {
+        "ipa": "/ˈkætʃɪŋ/",
+        "pos": "v.",
+        "meaning": "看（剧/电影）"
+      },
+      "subtle": {
+        "ipa": "/ˈsʌtəl/",
+        "pos": "adj.",
+        "meaning": "微妙的、不易察觉的（注意 b 不发音）"
+      },
+      "jokes": {
+        "ipa": "/dʒoʊks/",
+        "pos": "n.",
+        "meaning": "笑话、梗"
+      },
+      "details": {
+        "ipa": "/ˈdiːteɪlz/",
+        "pos": "n.",
+        "meaning": "细节"
+      },
+      "missed": {
+        "ipa": "/mɪst/",
+        "pos": "v.",
+        "meaning": "错过、漏掉"
+      },
+      "guilty": {
+        "ipa": "/ˈɡɪlti/",
+        "pos": "adj.",
+        "meaning": "有负罪感的、内疚的"
+      },
+      "skipping": {
+        "ipa": "/ˈskɪpɪŋ/",
+        "pos": "v.",
+        "meaning": "跳过、不看"
+      },
+      "latest": {
+        "ipa": "/ˈleɪtɪst/",
+        "pos": "adj.",
+        "meaning": "最新的"
+      },
+      "thriller": {
+        "ipa": "/ˈθrɪlər/",
+        "pos": "n.",
+        "meaning": "悬疑惊悚片/剧"
+      },
+      "hitting": {
+        "ipa": "/ˈhɪtɪŋ/",
+        "pos": "v.",
+        "meaning": "按下、点击"
+      },
+      "replay": {
+        "ipa": "/ˈriːpleɪ/",
+        "pos": "n.",
+        "meaning": "重播、重放"
+      },
+      "sitcom": {
+        "ipa": "/ˈsɪtkɑːm/",
+        "pos": "n.",
+        "meaning": "情景喜剧（situation comedy 的缩写）"
+      },
+      "pressing": {
+        "ipa": "/ˈpresɪŋ/",
+        "pos": "v.",
+        "meaning": "按下"
+      },
+      "easiest": {
+        "ipa": "/ˈiːziəst/",
+        "pos": "adj.",
+        "meaning": "最容易的、最轻松的"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "make a lot of sense",
+        "ipa": "/meɪk ə ˈlɑːt əv sens/",
+        "meaning": "非常有道理、完全说得通",
+        "tip": "a lot of 在美语口语中几乎都弱读连成 a lotta /ə ˈlɑːtə/，节奏非常轻快。",
+        "exampleEn": "Now that you explain it that way, it makes a lot of sense.",
+        "exampleZh": "听你这么一解释，就完全说得通了。"
+      },
+      {
+        "term": "keep track of",
+        "ipa": "/kiːp træk əv/",
+        "meaning": "记住、理清、跟进（人物/日程/开销）",
+        "tip": "of 弱读为 /əv/，track of 连读为 tra-kəv，日常和旅行管理行程都超实用。",
+        "exampleEn": "I use an app to keep track of my travel expenses.",
+        "exampleZh": "我用一个软件来记录旅行开销。"
+      },
+      {
+        "term": "be up for sth.",
+        "ipa": "/biː ʌp fər/",
+        "meaning": "有精力/有兴致做某事",
+        "tip": "for 弱读为 /fər/；美剧里约人出去玩、吃饭时极高频的表达。",
+        "exampleEn": "Are you up for grabbing a late-night snack after the movie?",
+        "exampleZh": "看完电影有兴致去吃点夜宵吗？"
+      },
+      {
+        "term": "wrap up",
+        "ipa": "/ræp ʌp/",
+        "meaning": "收尾、结束、解决",
+        "tip": "连读为 ra-pup，既可以指剧情收尾，也可以指结束工作、会议或通话。",
+        "exampleEn": "Let's wrap up this episode and head to bed.",
+        "exampleZh": "咱们把这一集看完就去睡吧。"
+      },
+      {
+        "term": "wind down",
+        "ipa": "/waɪnd daʊn/",
+        "meaning": "（忙碌后）放松下来、卸下疲惫",
+        "tip": "注意 wind 在这里读 /waɪnd/（发“外”的音，不是风 /wɪnd/），两个 d 合并停顿。",
+        "exampleEn": "I like putting on a chill podcast to wind down before sleep.",
+        "exampleZh": "睡前我喜欢放个轻松的播客让自己放松下来。"
+      },
+      {
+        "term": "pick up on",
+        "ipa": "/pɪk ʌp ɑːn/",
+        "meaning": "察觉到、捕捉到（细微线索/笑点/语气）",
+        "tip": "三词连读为 pi-ku-pɑn，看无字幕美剧听懂弦外之音时经常用到。",
+        "exampleEn": "Rewatching without subtitles helps you pick up on subtle jokes.",
+        "exampleZh": "不带字幕二刷能帮你听出很多巧妙的小笑点。"
+      },
+      {
+        "term": "don't sweat it",
+        "ipa": "/doʊnt ˈswet ɪt/",
+        "meaning": "别担心、别放在心上、没事儿",
+        "tip": "sweat it 中的 t 浊化为轻快的闪音 /d/，听起来像 swe-dit，美剧日常安抚神句。",
+        "exampleEn": "Sorry I'm five minutes late! — Don't sweat it, I just got here too.",
+        "exampleZh": "不好意思我迟到了五分钟！——没事儿，我也刚到。"
+      }
+    ],
+    "shadowing": [
+      {
+        "plain": "After a long, draining day at work or school, your brain isn't always up for a roller coaster.",
+        "marked": "After a <strong>long</strong>, <strong>draining</strong> day <span class='text-amber-700 font-bold'>/</span> at work or school, <span class='text-amber-700 font-bold'>/</span> your <strong>brain</strong> isn't always <strong>up</strong> for <span class='text-amber-700 font-bold'>/</span> a <strong>roller</strong> coaster."
+      },
+      {
+        "plain": "You can leave it playing in the background while folding laundry or making dinner, tune in whenever your favorite scene comes on, and instantly wind down.",
+        "marked": "You can leave it <strong>playing</strong> in the background <span class='text-amber-700 font-bold'>/</span> while folding <strong>laundry</strong> or making <strong>dinner</strong>, <span class='text-amber-700 font-bold'>/</span> <strong>tune in</strong> whenever your favorite scene comes on, <span class='text-amber-700 font-bold'>/</span> and <strong>instantly</strong> wind <strong>down</strong>."
+      },
+      {
+        "plain": "Sometimes, pressing play on something familiar is the easiest way to recharge your batteries.",
+        "marked": "<strong>Sometimes</strong>, <span class='text-amber-700 font-bold'>/</span> pressing <strong>play</strong> on something <strong>familiar</strong> <span class='text-amber-700 font-bold'>/</span> is the <strong>easiest</strong> way <span class='text-amber-700 font-bold'>/</span> to re<strong>charge</strong> your <strong>batteries</strong>."
+      }
+    ],
+    "speakingPrompts": [
+      "What is your ultimate comfort show, movie, or podcast that you can rewatch or relisten to anytime? What makes it so relaxing?",
+      "After a draining day, how do you usually wind down and recharge your batteries? Try answering in 3–5 sentences!"
+    ],
+    "voiceLabel": "美式播客女声 · Aoede",
+    "sentenceSpriteMap": {
+      "now that you explain it that way, it makes a lot of sense.": [
+        0.0,
+        2.99
+      ],
+      "i use an app to keep track of my travel expenses.": [
+        4.52,
+        7.07
+      ],
+      "are you up for grabbing a late-night snack after the movie?": [
+        8.51,
+        10.88
+      ],
+      "let's wrap up this episode and head to bed.": [
+        12.26,
+        14.42
+      ],
+      "i like putting on a chill podcast to wind down before sleep.": [
+        15.63,
+        18.49
+      ],
+      "rewatching without subtitles helps you pick up on subtle jokes.": [
+        19.83,
+        23.02
+      ],
+      "sorry i'm five minutes late! — don't sweat it, i just got here too.": [
+        24.14,
+        27.37
+      ],
+      "after a long, draining day at work or school, your brain isn't always up for a roller coaster.": [
+        28.64,
+        33.49
+      ],
+      "you can leave it playing in the background while folding laundry or making dinner, tune in whenever your favorite scene comes on, and instantly wind down.": [
+        34.52,
+        41.25
+      ],
+      "sometimes, pressing play on something familiar is the easiest way to recharge your batteries.": [
+        42.18,
+        46.22
+      ],
+      "i spent way too much time scrolling through my phone before bed.": [
+        47.13,
+        49.77
+      ],
+      "don't give up on speaking english just because you get stuck sometimes.": [
+        50.84,
+        54.07
+      ],
+      "let's put on a light sitcom while we eat dinner.": [
+        55.03,
+        57.04
+      ],
+      "there are so many characters in that drama—i can't keep track of them all.": [
+        57.92,
+        60.93
+      ],
+      "it took me two episodes to figure out what was going on.": [
+        61.65,
+        64.23
+      ],
+      "brace yourself—the season finale has a huge twist.": [
+        64.96,
+        67.83
+      ],
+      "i'm exhausted today—i'm not really up for a heavy movie.": [
+        68.51,
+        71.25
+      ],
+      "let's wait and see how things play out.": [
+        72.08,
+        73.62
+      ],
+      "let's wrap up this meeting before noon.": [
+        74.48,
+        75.91
+      ],
+      "i usually listen to a chill podcast to wind down at night.": [
+        76.68,
+        79.21
+      ],
+      "when you rewatch without subtitles, you pick up on so many casual expressions.": [
+        79.99,
+        83.89
+      ],
+      "forgot to bring your umbrella? don't sweat it—you can share mine.": [
+        85.07,
+        88.51
+      ]
+    },
+    "phraseSpriteMap": {
+      "make a lot of sense": [
+        0.12,
+        1.18
+      ],
+      "keep track of": [
+        2.0,
+        3.04
+      ],
+      "be up for sth.": [
+        3.85,
+        4.82
+      ],
+      "wrap up": [
+        5.66,
+        6.31
+      ],
+      "wind down": [
+        7.24,
+        8.08
+      ],
+      "pick up on": [
+        9.01,
+        9.78
+      ],
+      "don't sweat it": [
+        10.61,
+        11.38
+      ],
+      "scrolling through": [
+        12.18,
+        13.18
+      ],
+      "give up": [
+        13.95,
+        14.57
+      ],
+      "put on": [
+        15.43,
+        16.03
+      ],
+      "makes a lot of sense": [
+        16.86,
+        18.14
+      ],
+      "figure out": [
+        18.91,
+        19.82
+      ],
+      "brace yourself": [
+        20.6,
+        21.41
+      ],
+      "plot twists": [
+        22.12,
+        23.07
+      ],
+      "up for": [
+        23.69,
+        24.4
+      ],
+      "roller coaster": [
+        25.14,
+        25.98
+      ],
+      "play out": [
+        26.75,
+        27.27
+      ],
+      "comfort shows": [
+        28.14,
+        29.05
+      ],
+      "come in": [
+        29.82,
+        30.42
+      ],
+      "hanging out": [
+        31.19,
+        31.94
+      ],
+      "in the background": [
+        32.71,
+        33.62
+      ],
+      "tune in": [
+        34.38,
+        35.0
+      ],
+      "hyped-up": [
+        35.73,
+        36.4
+      ],
+      "go-to": [
+        37.16,
+        37.81
+      ],
+      "recharge your batteries": [
+        38.49,
+        39.73
+      ],
+      "brand-new": [
+        40.33,
+        41.01
+      ]
+    },
+    "audioUrl": "audio/day-2-article.mp3",
+    "sentenceSpriteUrl": "audio/day-2-sentences.mp3",
+    "phraseSpriteUrl": "audio/day-2-phrases.mp3"
+  },
+  {
+    "id": "2026-12-24-day-1",
+    "dayNumber": 1,
+    "date": "2026-12-24",
+    "category": "旅行见闻与日常体验",
+    "title": "Why Getting Lost Is Sometimes the Best Part of Traveling",
+    "subtitle": "美式口语短文 · 贴近生活旅行与播客自然表达",
+    "wordCount": 269,
+    "paragraphs": [
+      {
+        "en": "Whenever people plan a trip abroad, they usually try to pack every single hour with famous landmarks, trending restaurants, and must-see museums. I used to be the exact same way. Before every flight, I would spend weeks putting together a color-coded itinerary, terrified that I might miss out on something amazing.",
+        "zh": "每当人们计划出国旅行时，通常都会想把每一小时都塞满著名地标、网红餐厅和必去博物馆。我以前也一模一样。每次坐飞机前，我都会花好几周做一份分色标注的详细行程表，生怕错过什么精彩体验。"
+      },
+      {
+        "en": "Then, during a weekend trip a couple of years ago, my phone completely died right after lunch. I had no map, no backup battery, and zero idea how to get back to my hotel. At first, I kind of panicked. But since I couldn't look up directions anyway, I decided to just go with the flow and wander down a quiet side street.",
+        "zh": "直到几年前的一次周末旅行，我的手机在午饭后彻底没电了。我既没有地图，也没带充电宝，完全不知道怎么回酒店。一开始我有点慌，但既然怎么都查不了路线，我干脆决定顺其自然，沿着一条安静的小巷随便逛逛。"
+      },
+      {
+        "en": "That turned out to be the highlight of my entire trip. Just two blocks away from the crowded tourist spots, I stumbled upon a tiny neighborhood bakery that wasn't even on any travel app. The smell of fresh cinnamon rolls practically pulled me through the door. The owner didn't speak much English, and my local language skills were pretty rusty, yet we somehow managed to chat using hand gestures and laughs. I ended up sitting by the window for over an hour, sipping warm coffee and watching locals go about their afternoon.",
+        "zh": "结果那竟成了整趟旅行最难忘的片段。离拥挤的景点不过两个街区，我无意间撞见一家连旅游软件上都搜不到的社区小面包店。新鲜肉桂卷的香气简直把我直接勾进了门。店主不太会说英语，我那点当地语言也生疏得很，但我们靠着手势和笑声居然聊了起来。最后我在窗边坐了一个多小时，一边喝着热咖啡，一边看当地人悠闲地度过午后时光。"
+      },
+      {
+        "en": "Of course, having a rough plan is still helpful—especially when you need to catch a train or book popular tickets in advance. Still, leaving a little wiggle room in your schedule can completely change how you experience a place. Sometimes, the stories you remember years later aren't the ones you carefully scheduled; they're the unexpected detours you bumped into along the way.",
+        "zh": "当然，有个大致计划依然很有用——尤其是需要赶火车或提前订热门门票的时候。不过，在行程里留一点弹性空间，真的能彻底改变你感受一座城市的方式。很多年后你依然记得的故事，往往不是那些精挑细选排进日程的打卡点，而是路上偶然拐进去的意外风景。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "miss out on",
+        "ipa": "/mɪs aʊt ɑːn/",
+        "pos": "短语动词",
+        "meaning": "错过（好机会或精彩体验）",
+        "tip": "美语常连读为 mi-sou-don，out 的 /t/ 浊化为轻快的闪音 /d/。",
+        "example": "Book the night tour early so you don't miss out on the best views."
+      },
+      {
+        "text": "go with the flow",
+        "ipa": "/ɡoʊ wɪð ðə floʊ/",
+        "pos": "习语",
+        "meaning": "顺其自然、随遇而安",
+        "tip": "with the 两个 th 音合并成一个流畅的 /ð/，读作 wi-the。",
+        "example": "We didn't book anything for Sunday—we'll just go with the flow."
+      },
+      {
+        "text": "turned out to be",
+        "ipa": "/tɜːrnd aʊt tə biː/",
+        "pos": "短语动词",
+        "meaning": "结果是、原来是",
+        "tip": "to 弱读为 /tə/，out to 的两个 t 合并为一次轻微停顿。",
+        "example": "That little noodle shop we walked past turned out to be amazing."
+      },
+      {
+        "text": "stumbled upon",
+        "ipa": "/ˈstʌmbəld əˈpɑːn/",
+        "pos": "短语动词",
+        "meaning": "偶然发现、无意间撞见",
+        "tip": "stumbled 尾音直接连读 upon 的元音 /ə/。",
+        "example": "I stumbled upon a great English podcast while commuting."
+      },
+      {
+        "text": "ended up",
+        "ipa": "/ˈendɪd ʌp/",
+        "pos": "短语动词",
+        "meaning": "结果（出乎意料地）最终……",
+        "tip": "ended up 连读顺滑，常接动词 -ing 形式。",
+        "example": "It started pouring, so we ended up staying at the café all afternoon."
+      },
+      {
+        "text": "wiggle room",
+        "ipa": "/ˈwɪɡəl ruːm/",
+        "pos": "名词短语",
+        "meaning": "弹性空间、回旋余地",
+        "tip": "复合名词前重后轻，重音落在 WIG-gle 上。",
+        "example": "Always leave a little wiggle room before your flight."
+      },
+      {
+        "text": "kind of",
+        "ipa": "/ˈkaɪnd əv/",
+        "pos": "口语短语",
+        "meaning": "有点儿、算是（美剧高频缓冲词）",
+        "tip": "口语几乎都弱读连成 kinda /ˈkaɪndə/，尾音 f 省略。",
+        "example": "I'm kinda tired after the flight."
+      },
+      {
+        "text": "putting together",
+        "ipa": "/ˈpʊtɪŋ təˈɡeðər/",
+        "pos": "短语动词",
+        "meaning": "整理、拼凑出、制定（计划/方案）",
+        "tip": "putting 中的 t 在美语中常浊化为闪音 /d/。",
+        "example": "I spent an hour putting together a packing list."
+      },
+      {
+        "text": "a couple of",
+        "ipa": "/ə ˈkʌpəl əv/",
+        "pos": "短语",
+        "meaning": "几个、两三个",
+        "tip": "口语中常弱读成 a coupla /ə ˈkʌplə/。"
+      },
+      {
+        "text": "look up",
+        "ipa": "/lʊk ʌp/",
+        "pos": "短语动词",
+        "meaning": "查阅、查询（路线/词典/信息）",
+        "tip": "连读作 loo-kup。"
+      },
+      {
+        "text": "go about",
+        "ipa": "/ɡoʊ əˈbaʊt/",
+        "pos": "短语动词",
+        "meaning": "照常进行、忙于（日常事务）",
+        "tip": "go 与 about 之间自然带出轻微 /w/ 滑音。"
+      },
+      {
+        "text": "in advance",
+        "ipa": "/ɪn ədˈvæns/",
+        "pos": "介词短语",
+        "meaning": "提前、预先",
+        "tip": "连读为 i-nəd-vance。"
+      },
+      {
+        "text": "bumped into",
+        "ipa": "/bʌmpt ˈɪntuː/",
+        "pos": "短语动词",
+        "meaning": "偶遇、偶然撞见",
+        "tip": "bumped 的 t 与 into 连读为 bump-tinto。"
+      },
+      {
+        "text": "along the way",
+        "ipa": "/əˈlɔːŋ ðə weɪ/",
+        "pos": "短语",
+        "meaning": "一路上、在过程中",
+        "tip": "常放在句尾，自然降调收尾。"
+      },
+      {
+        "text": "used to",
+        "ipa": "/ˈjuːst tə/",
+        "pos": "短语",
+        "meaning": "过去常常、曾经",
+        "tip": "日常读作 /ˈjuːstə/，不发 /d/ 音。"
+      },
+      {
+        "text": "side street",
+        "ipa": "/saɪd striːt/",
+        "pos": "名词短语",
+        "meaning": "小巷、支路、侧街",
+        "tip": "重音在 SIDE 上。"
+      },
+      {
+        "text": "backup battery",
+        "ipa": "/ˈbækʌp ˈbætəri/",
+        "pos": "名词短语",
+        "meaning": "充电宝、备用电池",
+        "tip": "也可说 power bank。"
+      },
+      {
+        "text": "cinnamon rolls",
+        "ipa": "/ˈsɪnəmən roʊlz/",
+        "pos": "名词短语",
+        "meaning": "肉桂卷",
+        "tip": "欧美咖啡馆与面包店极常见的甜点。"
+      },
+      {
+        "text": "color-coded",
+        "ipa": "/ˈkʌlər ˌkoʊdɪd/",
+        "pos": "形容词",
+        "meaning": "用不同颜色分类标注的",
+        "tip": "做笔记或排行程时非常地道的表达。"
+      },
+      {
+        "text": "must-see",
+        "ipa": "/ˌmʌst ˈsiː/",
+        "pos": "形容词",
+        "meaning": "必看的、不容错过的",
+        "tip": "旅行攻略高频词。"
+      },
+      {
+        "text": "tourist spots",
+        "ipa": "/ˈtʊrɪst spɑːts/",
+        "pos": "名词短语",
+        "meaning": "旅游景点",
+        "tip": "口语里比 tourist attractions 更轻松自然。"
+      },
+      {
+        "text": "get back",
+        "ipa": "/ɡet bæk/",
+        "pos": "短语动词",
+        "meaning": "返回、回到",
+        "tip": "get 的尾音 t 常不完全爆破。"
+      }
+    ],
+    "vocab": {
+      "whenever": {
+        "ipa": "/wenˈevər/",
+        "pos": "conj.",
+        "meaning": "每当、无论何时"
+      },
+      "people": {
+        "ipa": "/ˈpiːpəl/",
+        "pos": "n.",
+        "meaning": "人们"
+      },
+      "plan": {
+        "ipa": "/plæn/",
+        "pos": "v./n.",
+        "meaning": "计划、规划"
+      },
+      "trip": {
+        "ipa": "/trɪp/",
+        "pos": "n.",
+        "meaning": "旅行、出行"
+      },
+      "abroad": {
+        "ipa": "/əˈbrɔːd/",
+        "pos": "adv.",
+        "meaning": "在国外、出国"
+      },
+      "usually": {
+        "ipa": "/ˈjuːʒuəli/",
+        "pos": "adv.",
+        "meaning": "通常、一般"
+      },
+      "try": {
+        "ipa": "/traɪ/",
+        "pos": "v.",
+        "meaning": "尝试、试图"
+      },
+      "pack": {
+        "ipa": "/pæk/",
+        "pos": "v.",
+        "meaning": "塞满、排满（行程）；打包"
+      },
+      "every": {
+        "ipa": "/ˈevri/",
+        "pos": "det.",
+        "meaning": "每一个"
+      },
+      "single": {
+        "ipa": "/ˈsɪŋɡəl/",
+        "pos": "adj.",
+        "meaning": "单一的；（加强语气）每一个"
+      },
+      "hour": {
+        "ipa": "/ˈaʊər/",
+        "pos": "n.",
+        "meaning": "小时"
+      },
+      "famous": {
+        "ipa": "/ˈfeɪməs/",
+        "pos": "adj.",
+        "meaning": "著名的"
+      },
+      "landmarks": {
+        "ipa": "/ˈlændmɑːrks/",
+        "pos": "n.",
+        "meaning": "地标建筑、著名景点"
+      },
+      "trending": {
+        "ipa": "/ˈtrendɪŋ/",
+        "pos": "adj.",
+        "meaning": "网红的、正在流行的"
+      },
+      "restaurants": {
+        "ipa": "/ˈrestərɑːnts/",
+        "pos": "n.",
+        "meaning": "餐厅、饭馆"
+      },
+      "museums": {
+        "ipa": "/mjuːˈziːəmz/",
+        "pos": "n.",
+        "meaning": "博物馆"
+      },
+      "exact": {
+        "ipa": "/ɪɡˈzækt/",
+        "pos": "adj.",
+        "meaning": "完全相同的、确切的"
+      },
+      "same": {
+        "ipa": "/seɪm/",
+        "pos": "adj.",
+        "meaning": "相同的"
+      },
+      "way": {
+        "ipa": "/weɪ/",
+        "pos": "n.",
+        "meaning": "方式、样子"
+      },
+      "before": {
+        "ipa": "/bɪˈfɔːr/",
+        "pos": "prep.",
+        "meaning": "在……之前"
+      },
+      "flight": {
+        "ipa": "/flaɪt/",
+        "pos": "n.",
+        "meaning": "航班、飞行"
+      },
+      "spend": {
+        "ipa": "/spend/",
+        "pos": "v.",
+        "meaning": "花费（时间/金钱）"
+      },
+      "weeks": {
+        "ipa": "/wiːks/",
+        "pos": "n.",
+        "meaning": "几周、数星期"
+      },
+      "itinerary": {
+        "ipa": "/aɪˈtɪnəreri/",
+        "pos": "n.",
+        "meaning": "旅行行程表、路线安排"
+      },
+      "terrified": {
+        "ipa": "/ˈterəfaɪd/",
+        "pos": "adj.",
+        "meaning": "非常害怕的、生怕……"
+      },
+      "might": {
+        "ipa": "/maɪt/",
+        "pos": "modal",
+        "meaning": "可能、也许"
+      },
+      "something": {
+        "ipa": "/ˈsʌmθɪŋ/",
+        "pos": "pron.",
+        "meaning": "某事、某物"
+      },
+      "amazing": {
+        "ipa": "/əˈmeɪzɪŋ/",
+        "pos": "adj.",
+        "meaning": "精彩的、令人惊叹的"
+      },
+      "during": {
+        "ipa": "/ˈdʊrɪŋ/",
+        "pos": "prep.",
+        "meaning": "在……期间"
+      },
+      "weekend": {
+        "ipa": "/ˈwiːkend/",
+        "pos": "n.",
+        "meaning": "周末"
+      },
+      "years": {
+        "ipa": "/jɪrz/",
+        "pos": "n.",
+        "meaning": "年"
+      },
+      "ago": {
+        "ipa": "/əˈɡoʊ/",
+        "pos": "adv.",
+        "meaning": "以前"
+      },
+      "phone": {
+        "ipa": "/foʊn/",
+        "pos": "n.",
+        "meaning": "手机"
+      },
+      "completely": {
+        "ipa": "/kəmˈpliːtli/",
+        "pos": "adv.",
+        "meaning": "彻底地、完全地"
+      },
+      "died": {
+        "ipa": "/daɪd/",
+        "pos": "v.",
+        "meaning": "（手机/电池）没电关机了"
+      },
+      "right": {
+        "ipa": "/raɪt/",
+        "pos": "adv.",
+        "meaning": "正好、就在（……之后）"
+      },
+      "after": {
+        "ipa": "/ˈæftər/",
+        "pos": "prep.",
+        "meaning": "在……之后"
+      },
+      "lunch": {
+        "ipa": "/lʌntʃ/",
+        "pos": "n.",
+        "meaning": "午饭"
+      },
+      "map": {
+        "ipa": "/mæp/",
+        "pos": "n.",
+        "meaning": "地图"
+      },
+      "zero": {
+        "ipa": "/ˈzɪroʊ/",
+        "pos": "num.",
+        "meaning": "零、完全没有"
+      },
+      "idea": {
+        "ipa": "/aɪˈdiːə/",
+        "pos": "n.",
+        "meaning": "头绪、主意"
+      },
+      "hotel": {
+        "ipa": "/hoʊˈtel/",
+        "pos": "n.",
+        "meaning": "酒店、旅馆"
+      },
+      "first": {
+        "ipa": "/fɜːrst/",
+        "pos": "adv.",
+        "meaning": "起初、首先"
+      },
+      "panicked": {
+        "ipa": "/ˈpænɪkt/",
+        "pos": "v.",
+        "meaning": "惊慌失措、慌了神"
+      },
+      "since": {
+        "ipa": "/sɪns/",
+        "pos": "conj.",
+        "meaning": "既然、因为"
+      },
+      "couldn't": {
+        "ipa": "/ˈkʊdənt/",
+        "pos": "modal",
+        "meaning": "不能、无法"
+      },
+      "directions": {
+        "ipa": "/dəˈrekʃənz/",
+        "pos": "n.",
+        "meaning": "路线、方向指引"
+      },
+      "anyway": {
+        "ipa": "/ˈeniweɪ/",
+        "pos": "adv.",
+        "meaning": "反正、无论如何"
+      },
+      "decided": {
+        "ipa": "/dɪˈsaɪdɪd/",
+        "pos": "v.",
+        "meaning": "决定"
+      },
+      "just": {
+        "ipa": "/dʒʌst/",
+        "pos": "adv.",
+        "meaning": "干脆、就、仅仅"
+      },
+      "wander": {
+        "ipa": "/ˈwɑːndər/",
+        "pos": "v.",
+        "meaning": "漫步、闲逛"
+      },
+      "down": {
+        "ipa": "/daʊn/",
+        "pos": "prep.",
+        "meaning": "沿着（街道）"
+      },
+      "quiet": {
+        "ipa": "/ˈkwaɪət/",
+        "pos": "adj.",
+        "meaning": "安静的"
+      },
+      "highlight": {
+        "ipa": "/ˈhaɪlaɪt/",
+        "pos": "n.",
+        "meaning": "最精彩的部分、高光时刻"
+      },
+      "entire": {
+        "ipa": "/ɪnˈtaɪər/",
+        "pos": "adj.",
+        "meaning": "整个的、全部的"
+      },
+      "blocks": {
+        "ipa": "/blɑːks/",
+        "pos": "n.",
+        "meaning": "街区"
+      },
+      "away": {
+        "ipa": "/əˈweɪ/",
+        "pos": "adv.",
+        "meaning": "相距、离开"
+      },
+      "crowded": {
+        "ipa": "/ˈkraʊdɪd/",
+        "pos": "adj.",
+        "meaning": "拥挤的"
+      },
+      "tiny": {
+        "ipa": "/ˈtaɪni/",
+        "pos": "adj.",
+        "meaning": "极小的、迷你的"
+      },
+      "neighborhood": {
+        "ipa": "/ˈneɪbərhʊd/",
+        "pos": "n.",
+        "meaning": "社区的、街坊邻里的"
+      },
+      "bakery": {
+        "ipa": "/ˈbeɪkəri/",
+        "pos": "n.",
+        "meaning": "面包店、烘焙店"
+      },
+      "wasn't": {
+        "ipa": "/ˈwɑːzənt/",
+        "pos": "v.",
+        "meaning": "不是、不在"
+      },
+      "even": {
+        "ipa": "/ˈiːvən/",
+        "pos": "adv.",
+        "meaning": "甚至、连……都"
+      },
+      "travel": {
+        "ipa": "/ˈtrævəl/",
+        "pos": "n.",
+        "meaning": "旅游、旅行"
+      },
+      "app": {
+        "ipa": "/æp/",
+        "pos": "n.",
+        "meaning": "手机应用、软件"
+      },
+      "smell": {
+        "ipa": "/smel/",
+        "pos": "n.",
+        "meaning": "气味、香气"
+      },
+      "fresh": {
+        "ipa": "/freʃ/",
+        "pos": "adj.",
+        "meaning": "新鲜出炉的"
+      },
+      "practically": {
+        "ipa": "/ˈpræktɪkli/",
+        "pos": "adv.",
+        "meaning": "简直、几乎"
+      },
+      "pulled": {
+        "ipa": "/pʊld/",
+        "pos": "v.",
+        "meaning": "拉、吸引进去"
+      },
+      "through": {
+        "ipa": "/θruː/",
+        "pos": "prep.",
+        "meaning": "穿过"
+      },
+      "door": {
+        "ipa": "/dɔːr/",
+        "pos": "n.",
+        "meaning": "门"
+      },
+      "owner": {
+        "ipa": "/ˈoʊnər/",
+        "pos": "n.",
+        "meaning": "店主、老板"
+      },
+      "didn't": {
+        "ipa": "/ˈdɪdənt/",
+        "pos": "v.",
+        "meaning": "没有、不"
+      },
+      "speak": {
+        "ipa": "/spiːk/",
+        "pos": "v.",
+        "meaning": "说、讲（语言）"
+      },
+      "much": {
+        "ipa": "/mʌtʃ/",
+        "pos": "det.",
+        "meaning": "很多"
+      },
+      "local": {
+        "ipa": "/ˈloʊkəl/",
+        "pos": "adj.",
+        "meaning": "当地的"
+      },
+      "language": {
+        "ipa": "/ˈlæŋɡwɪdʒ/",
+        "pos": "n.",
+        "meaning": "语言"
+      },
+      "skills": {
+        "ipa": "/skɪlz/",
+        "pos": "n.",
+        "meaning": "技能、水平"
+      },
+      "pretty": {
+        "ipa": "/ˈprɪti/",
+        "pos": "adv.",
+        "meaning": "相当、挺（口语高频）"
+      },
+      "rusty": {
+        "ipa": "/ˈrʌsti/",
+        "pos": "adj.",
+        "meaning": "生疏的、荒废的（原意：生锈的）"
+      },
+      "yet": {
+        "ipa": "/jet/",
+        "pos": "conj.",
+        "meaning": "然而、但是"
+      },
+      "somehow": {
+        "ipa": "/ˈsʌmhaʊ/",
+        "pos": "adv.",
+        "meaning": "不知怎么地、设法"
+      },
+      "managed": {
+        "ipa": "/ˈmænɪdʒd/",
+        "pos": "v.",
+        "meaning": "设法做到、居然成功了"
+      },
+      "chat": {
+        "ipa": "/tʃæt/",
+        "pos": "v.",
+        "meaning": "闲聊、聊天"
+      },
+      "using": {
+        "ipa": "/ˈjuːzɪŋ/",
+        "pos": "v.",
+        "meaning": "使用、借助"
+      },
+      "hand": {
+        "ipa": "/hænd/",
+        "pos": "n.",
+        "meaning": "手"
+      },
+      "gestures": {
+        "ipa": "/ˈdʒestʃərz/",
+        "pos": "n.",
+        "meaning": "手势、比划"
+      },
+      "laughs": {
+        "ipa": "/læfs/",
+        "pos": "n.",
+        "meaning": "笑声"
+      },
+      "sitting": {
+        "ipa": "/ˈsɪtɪŋ/",
+        "pos": "v.",
+        "meaning": "坐着"
+      },
+      "window": {
+        "ipa": "/ˈwɪndoʊ/",
+        "pos": "n.",
+        "meaning": "窗户"
+      },
+      "over": {
+        "ipa": "/ˈoʊvər/",
+        "pos": "prep.",
+        "meaning": "超过"
+      },
+      "sipping": {
+        "ipa": "/ˈsɪpɪŋ/",
+        "pos": "v.",
+        "meaning": "小口啜饮、慢慢喝"
+      },
+      "warm": {
+        "ipa": "/wɔːrm/",
+        "pos": "adj.",
+        "meaning": "温热的"
+      },
+      "coffee": {
+        "ipa": "/ˈkɔːfi/",
+        "pos": "n.",
+        "meaning": "咖啡"
+      },
+      "watching": {
+        "ipa": "/ˈwɑːtʃɪŋ/",
+        "pos": "v.",
+        "meaning": "看着、观察"
+      },
+      "locals": {
+        "ipa": "/ˈloʊkəlz/",
+        "pos": "n.",
+        "meaning": "当地人"
+      },
+      "afternoon": {
+        "ipa": "/ˌæftərˈnuːn/",
+        "pos": "n.",
+        "meaning": "下午、午后"
+      },
+      "course": {
+        "ipa": "/kɔːrs/",
+        "pos": "n.",
+        "meaning": "（of course）当然"
+      },
+      "having": {
+        "ipa": "/ˈhævɪŋ/",
+        "pos": "v.",
+        "meaning": "拥有、有一个"
+      },
+      "rough": {
+        "ipa": "/rʌf/",
+        "pos": "adj.",
+        "meaning": "大致的、粗略的"
+      },
+      "still": {
+        "ipa": "/stɪl/",
+        "pos": "adv.",
+        "meaning": "仍然；不过、话虽如此"
+      },
+      "helpful": {
+        "ipa": "/ˈhelpfəl/",
+        "pos": "adj.",
+        "meaning": "有帮助的、有用的"
+      },
+      "especially": {
+        "ipa": "/ɪˈspeʃəli/",
+        "pos": "adv.",
+        "meaning": "尤其是、特别是"
+      },
+      "need": {
+        "ipa": "/niːd/",
+        "pos": "v.",
+        "meaning": "需要"
+      },
+      "catch": {
+        "ipa": "/kætʃ/",
+        "pos": "v.",
+        "meaning": "赶（火车/飞机）"
+      },
+      "train": {
+        "ipa": "/treɪn/",
+        "pos": "n.",
+        "meaning": "火车"
+      },
+      "book": {
+        "ipa": "/bʊk/",
+        "pos": "v.",
+        "meaning": "预订（门票/酒店）"
+      },
+      "popular": {
+        "ipa": "/ˈpɑːpjələr/",
+        "pos": "adj.",
+        "meaning": "热门的、受欢迎的"
+      },
+      "tickets": {
+        "ipa": "/ˈtɪkɪts/",
+        "pos": "n.",
+        "meaning": "票、门票"
+      },
+      "leaving": {
+        "ipa": "/ˈliːvɪŋ/",
+        "pos": "v.",
+        "meaning": "留出、预留"
+      },
+      "little": {
+        "ipa": "/ˈlɪtəl/",
+        "pos": "adj.",
+        "meaning": "一点儿"
+      },
+      "schedule": {
+        "ipa": "/ˈskedʒuːl/",
+        "pos": "n.",
+        "meaning": "日程表、时间安排"
+      },
+      "change": {
+        "ipa": "/tʃeɪndʒ/",
+        "pos": "v.",
+        "meaning": "改变"
+      },
+      "experience": {
+        "ipa": "/ɪkˈspɪriəns/",
+        "pos": "v.",
+        "meaning": "体验、感受"
+      },
+      "place": {
+        "ipa": "/pleɪs/",
+        "pos": "n.",
+        "meaning": "地方、城市"
+      },
+      "sometimes": {
+        "ipa": "/ˈsʌmtaɪmz/",
+        "pos": "adv.",
+        "meaning": "有时候"
+      },
+      "stories": {
+        "ipa": "/ˈstɔːriz/",
+        "pos": "n.",
+        "meaning": "故事、经历"
+      },
+      "remember": {
+        "ipa": "/rɪˈmembər/",
+        "pos": "v.",
+        "meaning": "记得、记住"
+      },
+      "later": {
+        "ipa": "/ˈleɪtər/",
+        "pos": "adv.",
+        "meaning": "之后、以后"
+      },
+      "aren't": {
+        "ipa": "/ɑːrnt/",
+        "pos": "v.",
+        "meaning": "不是"
+      },
+      "ones": {
+        "ipa": "/wʌnz/",
+        "pos": "pron.",
+        "meaning": "那些（指代前文名词）"
+      },
+      "carefully": {
+        "ipa": "/ˈkerfəli/",
+        "pos": "adv.",
+        "meaning": "仔细地、精心地"
+      },
+      "scheduled": {
+        "ipa": "/ˈskedʒuːld/",
+        "pos": "v.",
+        "meaning": "安排进日程"
+      },
+      "they're": {
+        "ipa": "/ðer/",
+        "pos": "pron.+v.",
+        "meaning": "它们是"
+      },
+      "unexpected": {
+        "ipa": "/ˌʌnɪkˈspektɪd/",
+        "pos": "adj.",
+        "meaning": "意想不到的、意外的"
+      },
+      "detours": {
+        "ipa": "/ˈdiːtʊrz/",
+        "pos": "n.",
+        "meaning": "绕路、意外拐进的岔路"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "miss out on",
+        "ipa": "/mɪs aʊt ɑːn/",
+        "meaning": "错过（好机会或好体验）",
+        "tip": "美语常连读为 mi-sou-don，out 的 /t/ 浊化为轻快的闪音 /d/。",
+        "exampleEn": "Book the night tour early so you don't miss out on the best views.",
+        "exampleZh": "早点订夜游团，免得错过最棒的风景。"
+      },
+      {
+        "term": "kind of",
+        "ipa": "/ˈkaɪnd əv/",
+        "meaning": "有点儿、算是（美剧高频缓冲词）",
+        "tip": "日常口语几乎都弱读连成 kinda /ˈkaɪndə/，尾音 f 基本省略。",
+        "exampleEn": "I'm kinda tired after the flight, so let's grab something quick nearby.",
+        "exampleZh": "坐完飞机我有点累，咱们就在附近随便吃点吧。"
+      },
+      {
+        "term": "go with the flow",
+        "ipa": "/ɡoʊ wɪð ðə floʊ/",
+        "meaning": "顺其自然、随遇而安",
+        "tip": "with the 两个 th 音自然合并成一个 /ð/，读作 wi-the。",
+        "exampleEn": "We didn't book anything for Sunday—we'll just go with the flow.",
+        "exampleZh": "周日我们什么都没订，到时候随缘逛吧。"
+      },
+      {
+        "term": "turn out to be",
+        "ipa": "/tɜːrn aʊt tə biː/",
+        "meaning": "结果是、原来是",
+        "tip": "turn out 连读为 tur-nout；to 弱读为 /tə/，out to 的两个 t 合并成一次轻微停顿。",
+        "exampleEn": "That little noodle shop we walked past turned out to be amazing.",
+        "exampleZh": "我们路过的那家小面馆结果好吃得不得了。"
+      },
+      {
+        "term": "stumble upon",
+        "ipa": "/ˈstʌmbəl əˈpɑːn/",
+        "meaning": "偶然发现、无意间撞见",
+        "tip": "stumble 尾音 /l/ 直接滑向 upon 的元音 /ə/，连读成 stum-bə-lə-pɑn。",
+        "exampleEn": "I stumbled upon a great English podcast while commuting this morning.",
+        "exampleZh": "今天早上通勤时我偶然发现了一个很棒的英文播客。"
+      },
+      {
+        "term": "end up doing sth.",
+        "ipa": "/end ʌp/",
+        "meaning": "结果（出乎意料地）做了某事",
+        "tip": "end up 连读为 en-dup，聊“本来没打算，结果却……”时极高频。",
+        "exampleEn": "It started pouring, so we ended up staying at the café all afternoon.",
+        "exampleZh": "突然下起瓢泼大雨，结果我们在咖啡馆待了一整个下午。"
+      },
+      {
+        "term": "wiggle room",
+        "ipa": "/ˈwɪɡəl ruːm/",
+        "meaning": "弹性空间、回旋余地",
+        "tip": "复合名词前重后轻，重音落在 WIG-gle 上。",
+        "exampleEn": "Always leave a little wiggle room before your flight in case of traffic.",
+        "exampleZh": "赶飞机前一定多留点缓冲时间，以防堵车。"
+      }
+    ],
+    "shadowing": [
+      {
+        "plain": "Before every flight, I would spend weeks putting together a color-coded itinerary, terrified that I might miss out on something amazing.",
+        "marked": "Before every flight, <span class='text-amber-700 font-bold'>/</span> I would spend <strong>weeks</strong> <span class='text-amber-700 font-bold'>/</span> putting together a <strong>color-coded</strong> itinerary, <span class='text-amber-700 font-bold'>/</span> <strong>terrified</strong> <span class='text-amber-700 font-bold'>/</span> that I might <strong>miss out</strong> on <span class='text-amber-700 font-bold'>/</span> something <strong>amazing</strong>."
+      },
+      {
+        "plain": "At first, I kind of panicked. But since I couldn't look up directions anyway, I decided to just go with the flow and wander down a quiet side street.",
+        "marked": "At <strong>first</strong>, <span class='text-amber-700 font-bold'>/</span> I kinda <strong>panicked</strong>. <span class='text-amber-700 font-bold'>/</span> But since I couldn't look up <strong>directions</strong> anyway, <span class='text-amber-700 font-bold'>/</span> I decided to just <strong>go</strong> with the <strong>flow</strong> <span class='text-amber-700 font-bold'>/</span> and <strong>wander</strong> down a quiet <strong>side</strong> street."
+      },
+      {
+        "plain": "Still, leaving a little wiggle room in your schedule can completely change how you experience a place.",
+        "marked": "<strong>Still</strong>, <span class='text-amber-700 font-bold'>/</span> leaving a little <strong>wiggle</strong> room in your schedule <span class='text-amber-700 font-bold'>/</span> can completely <strong>change</strong> <span class='text-amber-700 font-bold'>/</span> how you <strong>experience</strong> a place."
+      }
+    ],
+    "speakingPrompts": [
+      "When you travel, are you more of a strict planner, or do you prefer to go with the flow? Why?",
+      "Have you ever stumbled upon a great restaurant, café, or hidden spot by accident? Tell me about it in 3–5 sentences!"
+    ],
+    "voiceLabel": "美式播客男声 · Puck",
+    "sentenceSpriteMap": {
+      "book the night tour early so you don't miss out on the best views.": [
+        0.11,
+        3.04
+      ],
+      "i'm kinda tired after the flight, so let's grab something quick nearby.": [
+        3.57,
+        7.57
+      ],
+      "we didn't book anything for sunday—we'll just go with the flow.": [
+        8.22,
+        10.96
+      ],
+      "that little noodle shop we walked past turned out to be amazing.": [
+        11.63,
+        14.85
+      ],
+      "i stumbled upon a great english podcast while commuting this morning.": [
+        15.47,
+        18.3
+      ],
+      "it started pouring, so we ended up staying at the café all afternoon.": [
+        18.86,
+        22.23
+      ],
+      "always leave a little wiggle room before your flight in case of traffic.": [
+        22.6,
+        25.72
+      ],
+      "before every flight, i would spend weeks putting together a color-coded itinerary, terrified that i might miss out on something amazing.": [
+        26.51,
+        34.26
+      ],
+      "at first, i kind of panicked. but since i couldn't look up directions anyway, i decided to just go with the flow and wander down a quiet side street.": [
+        34.48,
+        41.92
+      ],
+      "still, leaving a little wiggle room in your schedule can completely change how you experience a place.": [
+        42.44,
+        47.16
+      ],
+      "i stumbled upon a great english podcast while commuting.": [
+        47.39,
+        50.0
+      ],
+      "always leave a little wiggle room before your flight.": [
+        50.42,
+        52.63
+      ],
+      "i'm kinda tired after the flight.": [
+        53.0,
+        54.56
+      ],
+      "i spent an hour putting together a packing list.": [
+        55.27,
+        57.54
+      ]
+    },
+    "phraseSpriteMap": {
+      "miss out on": [
+        0.0,
+        0.9
+      ],
+      "kind of": [
+        1.8,
+        2.56
+      ],
+      "go with the flow": [
+        3.59,
+        4.65
+      ],
+      "turn out to be": [
+        5.52,
+        6.51
+      ],
+      "stumble upon": [
+        7.35,
+        8.18
+      ],
+      "end up doing sth.": [
+        9.15,
+        10.35
+      ],
+      "wiggle room": [
+        11.25,
+        11.96
+      ],
+      "turned out to be": [
+        12.78,
+        13.61
+      ],
+      "stumbled upon": [
+        14.48,
+        15.36
+      ],
+      "ended up": [
+        16.38,
+        17.24
+      ],
+      "putting together": [
+        18.06,
+        18.82
+      ],
+      "a couple of": [
+        19.62,
+        20.28
+      ],
+      "look up": [
+        21.32,
+        21.97
+      ],
+      "go about": [
+        22.88,
+        23.4
+      ],
+      "in advance": [
+        24.28,
+        25.14
+      ],
+      "bumped into": [
+        25.93,
+        26.64
+      ],
+      "along the way": [
+        27.47,
+        28.3
+      ],
+      "used to": [
+        29.16,
+        29.77
+      ],
+      "side street": [
+        30.72,
+        31.42
+      ],
+      "backup battery": [
+        32.33,
+        33.17
+      ],
+      "cinnamon rolls": [
+        33.98,
+        34.88
+      ],
+      "color-coded": [
+        35.61,
+        36.38
+      ],
+      "must-see": [
+        37.23,
+        37.88
+      ],
+      "tourist spots": [
+        38.69,
+        39.61
+      ],
+      "get back": [
+        40.33,
+        40.91
+      ]
+    },
+    "audioUrl": "audio/day-1-article.mp3",
+    "sentenceSpriteUrl": "audio/day-1-sentences.mp3",
+    "phraseSpriteUrl": "audio/day-1-phrases.mp3"
+  }
+]
