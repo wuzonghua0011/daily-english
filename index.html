@@ -164,6 +164,20 @@
       <div id="article-content" class="article-body highlight-phrases space-y-5"></div>
     </article>
 
+    <!-- Full Paragraph-by-Paragraph Translation Section -->
+    <section class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 sm:p-8">
+      <div class="flex items-center justify-between gap-2 flex-wrap mb-5">
+        <div>
+          <h3 class="text-lg font-bold text-[#1e4035]">全文逐段翻译（中英对照）</h3>
+          <p class="text-xs text-gray-500 mt-0.5">对照核对整篇文章的段落大意与地道表达，顶部「译文」按钮也可在正文内直接开关</p>
+        </div>
+        <button id="toggle-bilingual-mode-btn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-gray-200 bg-white text-gray-700 hover:bg-gray-50 transition">
+          模式：中英对照
+        </button>
+      </div>
+      <div id="full-translation-list" class="space-y-4"></div>
+    </section>
+
     <!-- Key Words & Phrases Section Below Article -->
     <section class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 sm:p-8">
       <div class="flex items-center justify-between gap-2 mb-5">
@@ -894,6 +908,32 @@
             </div>
           `;
         }).join('');
+
+        // Full paragraph-by-paragraph translation below article
+        const fullTransList = document.getElementById('full-translation-list');
+        if (fullTransList) {
+          fullTransList.innerHTML = art.paragraphs.map((p, idx) => `
+            <div class="p-4 rounded-xl bg-[#fafaf8] border border-gray-100 space-y-2">
+              <div class="text-xs font-bold text-[#1e4035]">第 ${idx + 1} 段</div>
+              <p class="bilingual-en text-sm leading-relaxed text-gray-600">${escapeHtml(p.en)}</p>
+              <p class="text-sm leading-relaxed text-gray-800">${escapeHtml(p.zh)}</p>
+            </div>
+          `).join('');
+          const bilingualBtn = document.getElementById('toggle-bilingual-mode-btn');
+          if (bilingualBtn && !bilingualBtn.dataset.bound) {
+            bilingualBtn.dataset.bound = '1';
+            bilingualBtn.addEventListener('click', () => {
+              const zhOnly = bilingualBtn.dataset.zhOnly !== '1';
+              bilingualBtn.dataset.zhOnly = zhOnly ? '1' : '0';
+              bilingualBtn.textContent = zhOnly ? '模式：仅看中文' : '模式：中英对照';
+              document.querySelectorAll('#full-translation-list .bilingual-en').forEach(el => {
+                el.classList.toggle('hidden', zhOnly);
+              });
+            });
+          } else if (bilingualBtn && bilingualBtn.dataset.zhOnly === '1') {
+            fullTransList.querySelectorAll('.bilingual-en').forEach(el => el.classList.add('hidden'));
+          }
+        }
 
         // Key expressions below article
         keyExpressionsList.innerHTML = (art.keyExpressions || []).map((ex, i) => `
