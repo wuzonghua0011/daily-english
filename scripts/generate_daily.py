@@ -135,11 +135,22 @@ def detect_speech_segments(audio_path: Path, noise_db: str = "-35dB", min_silenc
     return segments
 
 
+_LAST_TTS_TS = 0.0
+TTS_MIN_INTERVAL = float(os.environ.get("TTS_MIN_INTERVAL", "22"))
+
+
 def synthesize_tts_wav(client: genai.Client, prompt: str, voice_name: str, wav_path: Path) -> None:
-    """Call Gemini TTS with retry logic (handles occasional transient 500s)."""
+    """Call Gemini TTS with Free-Tier pacing (<=3 RPM) and smart 429/503 retry."""
+    global _LAST_TTS_TS
     last_err = None
-    for attempt in range(1, 5):
+    for attempt in range(1, 9):
+        elapsed = time.monotonic() - _LAST_TTS_TS
+        if _LAST_TTS_TS > 0 and elapsed < TTS_MIN_INTERVAL:
+            sleep_pad = TTS_MIN_INTERVAL - elapsed
+            print(f"[TTS pace] sleeping {sleep_pad:.1f}s to respect Free Tier RPM...", file=sys.stderr)
+            time.sleep(sleep_pad)
         try:
+            _LAST_TTS_TS = time.monotonic()
             response = client.models.generate_content(
                 model=TTS_MODEL,
                 contents=prompt,
@@ -166,10 +177,17 @@ def synthesize_tts_wav(client: genai.Client, prompt: str, voice_name: str, wav_p
             return
         except Exception as exc:
             last_err = exc
-            wait_s = attempt * 4
-            print(f"[TTS retry {attempt}/4] {exc} — sleeping {wait_s}s...", file=sys.stderr)
+            err_str = str(exc)
+            m = re.search(r"retry in\s+([0-9.]+)s", err_str, re.I)
+            if m:
+                wait_s = float(m.group(1)) + 3.0
+            elif "429" in err_str or "RESOURCE_EXHAUSTED" in err_str:
+                wait_s = 65.0
+            else:
+                wait_s = attempt * 6
+            print(f"[TTS retry {attempt}/8] {exc} — sleeping {wait_s:.1f}s...", file=sys.stderr)
             time.sleep(wait_s)
-    raise RuntimeError(f"TTS failed after 4 attempts: {last_err}")
+    raise RuntimeError(f"TTS failed after 8 attempts: {last_err}")
 
 
 def build_sprite_mp3(
@@ -209,13 +227,14 @@ def build_sprite_mp3(
         wav_to_mp3(batch_wav, mp3_path, bitrate="48k")
 
         # Try several silence thresholds on the final MP3 so timestamps match decoded MP3 exactly
-        for min_sil in (0.55, 0.45, 0.38, 0.30, 0.65):
-            segs = detect_speech_segments(mp3_path, noise_db="-35dB", min_silence=min_sil)
-            if len(segs) == len(unique_items):
-                return {
-                    normalize_key(text): [round(st, 2), round(en, 2)]
-                    for text, (st, en) in zip(unique_items, segs)
-                }
+        for noise_db in ("-35dB", "-30dB", "-40dB"):
+            for min_sil in (0.55, 0.45, 0.38, 0.30, 0.65, 0.80, 0.25):
+                segs = detect_speech_segments(mp3_path, noise_db=noise_db, min_silence=min_sil)
+                if len(segs) == len(unique_items):
+                    return {
+                        normalize_key(text): [round(st, 2), round(en, 2)]
+                        for text, (st, en) in zip(unique_items, segs)
+                    }
 
         # Fallback: split into smaller chunks of 5 items, synthesize each chunk, and concat with 0.6s silence
         print(
@@ -339,14 +358,26 @@ Requirements:
 - Include 2 items in "speakingPrompts".
 - Set "wordCount" to the actual word count of the English paragraphs.
 """
-    response = client.models.generate_content(
-        model=TEXT_MODEL,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.85,
-        ),
-    )
+    response = None
+    last_err = None
+    for attempt in range(1, 6):
+        try:
+            response = client.models.generate_content(
+                model=TEXT_MODEL,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=0.85,
+                ),
+            )
+            break
+        except Exception as exc:
+            last_err = exc
+            wait_s = attempt * 10
+            print(f"[Text retry {attempt}/5] {exc} — sleeping {wait_s}s...", file=sys.stderr)
+            time.sleep(wait_s)
+    if response is None:
+        raise RuntimeError(f"Article generation failed after 5 attempts: {last_err}")
     raw = response.text.strip()
     if raw.startswith("```"):
         raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.S)
