@@ -1,5 +1,607 @@
 [
   {
+    "id": "2026-12-27-day-5",
+    "dayNumber": 5,
+    "date": "2026-12-27",
+    "category": "社会热点与习惯 · Modern Habits",
+    "title": "The Rise of Silent Walking and Digital Detox",
+    "subtitle": "探索现代都市中流行的无声散步与数字排毒新风尚",
+    "wordCount": 188,
+    "paragraphs": [
+      {
+        "en": "Have you ever tried walking outside without plugging in your headphones? In a world where we are constantly tethered to podcasts, work emails, and streaming services, a new habit is quietly taking over city streets: silent walking.",
+        "zh": "你曾试过不戴耳机去户外散步吗？在一个我们时刻被播客、工作邮件和流媒体服务束缚的世界里，一种新习惯正悄然占领城市街道：无声散步。"
+      },
+      {
+        "en": "Instead of filling every single minute with audio, people are stepping out into the fresh air completely unplugged. At first, the sheer quiet can feel a bit awkward, almost like something is missing. But before long, your brain starts to unwind as the endless stream of notifications finally fades away.",
+        "zh": "人们不再用音频填满每一分钟，而是完全断开连接，走到新鲜空气中。起初，这种纯粹的安静可能会让人觉得有点尴尬，好像缺了点什么。但不久之后，随着无休止的通知声终于渐渐消退，你的大脑开始放松下来。"
+      },
+      {
+        "en": "This trend is more than just a passing phase; it is a conscious pushback against burnout. When you ditch the noise, you begin to notice the small details of daily life—the crunch of autumn leaves beneath your sneakers, the rhythm of your breath, and the unique architecture of your own neighborhood.",
+        "zh": "这种趋势不仅仅是流于形式的短暂阶段；它是对精疲力竭的有意识反击。当你抛开噪音时，你开始注意到日常生活的微小细节——运动鞋下秋叶的脆响、呼吸的节奏以及你自己社区独特的建筑风格。"
+      },
+      {
+        "en": "Whether you are traveling abroad and navigating a brand-new city or just trying to survive a chaotic workweek, taking twenty minutes to walk in total silence is a game-changer. Give it a shot on your next break and see how refreshing it feels to simply be alone with your thoughts.",
+        "zh": "无论你是在海外旅游并探索一座全新的城市，还是仅仅想挺过混乱的工作周，花二十分钟在完全安静中散步都能带来彻底的改变。在你的下一次休息时试一试吧，看看仅仅与自己的思绪独处是多么令人神清气爽。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "plugging in your headphones",
+        "ipa": "/ˈplʌɡɪŋ ɪn jʊər ˈhɛdˌfoʊnz/",
+        "pos": "动词短语",
+        "meaning": "戴上耳机",
+        "tip": "连读 plugging in, headphones 重音在 head",
+        "example": "I always forget plugging in your headphones before the flight."
+      },
+      {
+        "text": "tethered to",
+        "ipa": "/ˈtɛðərd tu/",
+        "pos": "形容词短语",
+        "meaning": "被束缚于，系在",
+        "tip": "tethered 弱读 /tɛðərd/",
+        "example": "We are tethered to our smartphones all day long."
+      },
+      {
+        "text": "taking over",
+        "ipa": "/ˈteɪkɪŋ ˈoʊvər/",
+        "pos": "动词短语",
+        "meaning": "接管，流行起来",
+        "tip": "taking over 连读为 taking-nover",
+        "example": "New coffee shops are taking over the downtown area."
+      },
+      {
+        "text": "silent walking",
+        "ipa": "/ˈsaɪlənt ˈwɔkɪŋ/",
+        "pos": "名词短语",
+        "meaning": "无声散步",
+        "tip": "silent 的 t 弱化，walking 重音在前",
+        "example": "Silent walking helps me clear my mind after work."
+      },
+      {
+        "text": "stepping out",
+        "ipa": "/ˈstɛpɪŋ aʊt/",
+        "pos": "动词短语",
+        "meaning": "走出去",
+        "tip": "stepping out 连读为 step-pingout",
+        "example": "She is stepping out for some fresh air."
+      },
+      {
+        "text": "fresh air",
+        "ipa": "/frɛʃ ɛr/",
+        "pos": "名词短语",
+        "meaning": "新鲜空气",
+        "tip": "fresh 和 air 之间自然过渡",
+        "example": "Let's step outside to get some fresh air."
+      },
+      {
+        "text": "completely unplugged",
+        "ipa": "/kəmˈpliːtli ʌnˈplʌɡd/",
+        "pos": "形容词短语",
+        "meaning": "完全断开电子设备",
+        "tip": "unplugged 的 ed 发 /t/ 的音",
+        "example": "He spent the weekend completely unplugged in the mountains."
+      },
+      {
+        "text": "feel a bit awkward",
+        "ipa": "/fiːl ə bɪt ˈɔkwərd/",
+        "pos": "动词短语",
+        "meaning": "感觉有点尴尬",
+        "tip": "bit awkward 连读",
+        "example": "The first day at the new job can feel a bit awkward."
+      },
+      {
+        "text": "unwind",
+        "ipa": "/ʌnˈwaɪnd/",
+        "pos": "动词",
+        "meaning": "放松，松弛",
+        "tip": "un- 重音在 wind",
+        "example": "Reading a book helps me unwind."
+      },
+      {
+        "text": "fades away",
+        "ipa": "/feɪdz əˈweɪ/",
+        "pos": "动词短语",
+        "meaning": "逐渐消失",
+        "tip": "fades 和 away 连读",
+        "example": "The memory slowly fades away."
+      },
+      {
+        "text": "passing phase",
+        "ipa": "/ˈpæsɪŋ feɪz/",
+        "pos": "名词短语",
+        "meaning": "暂时的阶段，一阵风",
+        "tip": "passing 重音在前",
+        "example": "Don't worry, this difficult time is just a passing phase."
+      },
+      {
+        "text": "burnout",
+        "ipa": "/ˈbɜrnˌaʊt/",
+        "pos": "名词",
+        "meaning": "精疲力竭，职业倦怠",
+        "tip": "burn 重音，out 次之",
+        "example": "Many young professionals suffer from burnout."
+      },
+      {
+        "text": "ditch the noise",
+        "ipa": "/dɪtʃ ðə nɔɪz/",
+        "pos": "动词短语",
+        "meaning": "抛弃噪音",
+        "tip": "ditch the 连读",
+        "example": "You need to ditch the noise and focus."
+      },
+      {
+        "text": "game-changer",
+        "ipa": "/ˈɡeɪm ˌtʃeɪndʒər/",
+        "pos": "名词",
+        "meaning": "彻底改变局面的事物",
+        "tip": "game 和 changer 都要清晰发音",
+        "example": "This app is a game-changer for learning English."
+      }
+    ],
+    "vocab": {
+      "tethered": {
+        "ipa": "/ˈtɛðərd/",
+        "pos": "adj.",
+        "meaning": "受栓制的，系着的"
+      },
+      "podcast": {
+        "ipa": "/ˈpɑdˌkæst/",
+        "pos": "n.",
+        "meaning": "播客"
+      },
+      "streaming": {
+        "ipa": "/ˈstriːmɪŋ/",
+        "pos": "adj.",
+        "meaning": "流媒体的"
+      },
+      "habit": {
+        "ipa": "/ˈhæbɪt/",
+        "pos": "n.",
+        "meaning": "习惯"
+      },
+      "quiet": {
+        "ipa": "/ˈkwaɪət/",
+        "pos": "n.",
+        "meaning": "安静"
+      },
+      "awkward": {
+        "ipa": "/ˈɔkwərd/",
+        "pos": "adj.",
+        "meaning": "尴尬的"
+      },
+      "stream": {
+        "ipa": "/striːm/",
+        "pos": "n.",
+        "meaning": "流，一连串"
+      },
+      "notification": {
+        "ipa": "/ˌnoʊtɪfɪˈkeɪʃən/",
+        "pos": "n.",
+        "meaning": "通知"
+      },
+      "unwind": {
+        "ipa": "/ʌnˈwaɪnd/",
+        "pos": "v.",
+        "meaning": "放松"
+      },
+      "trend": {
+        "ipa": "/trɛnd/",
+        "pos": "n.",
+        "meaning": "趋势"
+      },
+      "conscious": {
+        "ipa": "/ˈkɑnʃəs/",
+        "pos": "adj.",
+        "meaning": "有意识的"
+      },
+      "pushback": {
+        "ipa": "/ˈpʊʃˌbæk/",
+        "pos": "n.",
+        "meaning": "抵制，反对"
+      },
+      "burnout": {
+        "ipa": "/ˈbɜrnˌaʊt/",
+        "pos": "n.",
+        "meaning": "倦怠，心力交瘁"
+      },
+      "ditch": {
+        "ipa": "/dɪtʃ/",
+        "pos": "v.",
+        "meaning": "抛弃，丢弃"
+      },
+      "crunch": {
+        "ipa": "/krʌntʃ/",
+        "pos": "n.",
+        "meaning": "嘎吱嘎吱声"
+      },
+      "sneaker": {
+        "ipa": "/ˈsniːkər/",
+        "pos": "n.",
+        "meaning": "运动鞋"
+      },
+      "architecture": {
+        "ipa": "/ˈɑrkəˌtɛktʃər/",
+        "pos": "n.",
+        "meaning": "建筑风格"
+      },
+      "neighborhood": {
+        "ipa": "/ˈneɪbərˌhʊd/",
+        "pos": "n.",
+        "meaning": "社区，街区"
+      },
+      "navigating": {
+        "ipa": "/ˈnævəˌɡeɪtɪŋ/",
+        "pos": "v.",
+        "meaning": "导航，摸索"
+      },
+      "chaotic": {
+        "ipa": "/keɪˈɑtɪk/",
+        "pos": "adj.",
+        "meaning": "混乱的"
+      },
+      "refreshing": {
+        "ipa": "/rɪˈfrɛʃɪŋ/",
+        "pos": "adj.",
+        "meaning": "令人耳目一新的"
+      },
+      "headphones": {
+        "ipa": "/ˈhɛdˌfoʊnz/",
+        "pos": "n.",
+        "meaning": "耳机"
+      },
+      "audio": {
+        "ipa": "/ˈɔdiˌoʊ/",
+        "pos": "n.",
+        "meaning": "音频"
+      },
+      "streets": {
+        "ipa": "/striːts/",
+        "pos": "n.",
+        "meaning": "街道"
+      },
+      "air": {
+        "ipa": "/ɛr/",
+        "pos": "n.",
+        "meaning": "空气"
+      },
+      "brain": {
+        "ipa": "/breɪn/",
+        "pos": "n.",
+        "meaning": "大脑"
+      },
+      "phase": {
+        "ipa": "/feɪz/",
+        "pos": "n.",
+        "meaning": "阶段"
+      },
+      "noise": {
+        "ipa": "/nɔɪz/",
+        "pos": "n.",
+        "meaning": "噪音"
+      },
+      "details": {
+        "ipa": "/ˈdiːteɪlz/",
+        "pos": "n.",
+        "meaning": "细节"
+      },
+      "leaves": {
+        "ipa": "/liːvz/",
+        "pos": "n.",
+        "meaning": "叶子"
+      },
+      "breath": {
+        "ipa": "/brɛθ/",
+        "pos": "n.",
+        "meaning": "呼吸"
+      },
+      "traveling": {
+        "ipa": "/ˈtrævəlɪŋ/",
+        "pos": "v.",
+        "meaning": "旅行"
+      },
+      "silence": {
+        "ipa": "/ˈsaɪləns/",
+        "pos": "n.",
+        "meaning": "寂静，无声"
+      },
+      "thoughts": {
+        "ipa": "/θɔts/",
+        "pos": "n.",
+        "meaning": "想法，思绪"
+      },
+      "world": {
+        "ipa": "/wɜrld/",
+        "pos": "n.",
+        "meaning": "世界"
+      },
+      "workweek": {
+        "ipa": "/ˈwɜrkˌwiːk/",
+        "pos": "n.",
+        "meaning": "工作周"
+      },
+      "break": {
+        "ipa": "/breɪk/",
+        "pos": "n.",
+        "meaning": "休息"
+      },
+      "alone": {
+        "ipa": "/əˈloʊn/",
+        "pos": "adj.",
+        "meaning": "独自"
+      },
+      "city": {
+        "ipa": "/ˈsɪti/",
+        "pos": "n.",
+        "meaning": "城市"
+      },
+      "minute": {
+        "ipa": "/ˈmɪnɪt/",
+        "pos": "n.",
+        "meaning": "分钟"
+      },
+      "fresh": {
+        "ipa": "/frɛʃ/",
+        "pos": "adj.",
+        "meaning": "新鲜的"
+      },
+      "autumn": {
+        "ipa": "/ˈɔtəm/",
+        "pos": "adj.",
+        "meaning": "秋天的"
+      },
+      "shoes": {
+        "ipa": "/ʃuːz/",
+        "pos": "n.",
+        "meaning": "鞋子"
+      },
+      "rhythm": {
+        "ipa": "/ˈrɪðəm/",
+        "pos": "n.",
+        "meaning": "节奏"
+      },
+      "game": {
+        "ipa": "/ɡeɪm/",
+        "pos": "n.",
+        "meaning": "游戏，比赛"
+      },
+      "changer": {
+        "ipa": "/ˈtʃeɪndʒər/",
+        "pos": "n.",
+        "meaning": "改变者"
+      },
+      "shot": {
+        "ipa": "/ʃɑt/",
+        "pos": "n.",
+        "meaning": "尝试"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "tethered to",
+        "ipa": "/ˈtɛðərd tu/",
+        "meaning": "被...束缚，与...紧密相连",
+        "tip": "tethered 词尾的 ed 发 /d/，to 弱读为 /tə/",
+        "exampleEn": "Modern workers feel tethered to their computers.",
+        "exampleZh": "现代上班族感觉自己被绑在电脑上。"
+      },
+      {
+        "term": "taking over",
+        "ipa": "/ˈteɪkɪŋ ˈoʊvər/",
+        "meaning": "正在接管，正在流行",
+        "tip": "taking 和 over 连读，g 与 o 相连",
+        "exampleEn": "Remote work is taking over traditional office culture.",
+        "exampleZh": "远程办公正在接管传统的办公室文化。"
+      },
+      {
+        "term": "completely unplugged",
+        "ipa": "/kəmˈpliːtli ʌnˈplʌɡd/",
+        "meaning": "完全断网，彻底远离电子设备",
+        "tip": "completely 重音在 pliːt，unplugged 重音在 plug",
+        "exampleEn": "I love going camping to stay completely unplugged.",
+        "exampleZh": "我喜欢去露营，好彻底远离电子设备。"
+      },
+      {
+        "term": "feel a bit awkward",
+        "ipa": "/fiːl ə bɪt ˈɔkwərd/",
+        "meaning": "感觉有点不自在",
+        "tip": "bit awkward 连读为 bi-tawkward",
+        "exampleEn": "Speaking a new language can feel a bit awkward at first.",
+        "exampleZh": "一开始说一门新语言可能会觉得有点不自在。"
+      },
+      {
+        "term": "fades away",
+        "ipa": "/feɪdz əˈweɪ/",
+        "meaning": "逐渐消失",
+        "tip": "fades 的 z 音与 away 连读",
+        "exampleEn": "The stress of the week fades away on Friday evening.",
+        "exampleZh": "一周的压力在周五晚上渐渐消散。"
+      },
+      {
+        "term": "game-changer",
+        "ipa": "/ˈɡeɪm ˌtʃeɪndʒər/",
+        "meaning": "改变游戏规则的事物，重大转折点",
+        "tip": "game 和 changer 之间有轻微的停顿与重音转换",
+        "exampleEn": "Finding the right podcast app was a game-changer for my listening skills.",
+        "exampleZh": "找到合适的播客应用对我的听力能力来说是个重大转折点。"
+      }
+    ],
+    "shadowing": [
+      {
+        "marked": "In a world <span class=\"slash\">/</span> where we are constantly tethered to podcasts, <span class=\"slash\">/</span> a new habit is quietly taking over city streets: <span class=\"slash\">/</span> silent walking.",
+        "plain": "In a world where we are constantly tethered to podcasts, a new habit is quietly taking over city streets: silent walking."
+      },
+      {
+        "marked": "When you ditch the noise, <span class=\"slash\">/</span> you begin to notice the small details of daily life—<span class=\"slash\">/</span> the crunch of autumn leaves beneath your sneakers.",
+        "plain": "When you ditch the noise, you begin to notice the small details of daily life—the crunch of autumn leaves beneath your sneakers."
+      },
+      {
+        "marked": "Give it a shot <span class=\"slash\">/</span> on your next break <span class=\"slash\">/</span> and see how refreshing it feels <span class=\"slash\">/</span> to simply be alone with your thoughts.",
+        "plain": "Give it a shot on your next break and see how refreshing it feels to simply be alone with your thoughts."
+      }
+    ],
+    "speakingPrompts": [
+      "Have you ever tried walking without listening to music or podcasts? How did it feel? (你曾试过散步时不听音乐或播客吗？感觉怎么样？)",
+      "What is your favorite way to unwind after a chaotic and stressful workday? (在经历混乱且压力大的工作日后，你最喜欢的放松方式是什么？)"
+    ],
+    "voiceLabel": "美式播客男声 · Puck",
+    "audioUrl": "audio/day-5-article.mp3",
+    "sentenceSpriteUrl": "audio/day-5-sentences.mp3",
+    "sentenceSpriteMap": {
+      "modern workers feel tethered to their computers.": [
+        0.0,
+        2.83
+      ],
+      "remote work is taking over traditional office culture.": [
+        4.97,
+        7.8
+      ],
+      "i love going camping to stay completely unplugged.": [
+        9.9,
+        12.74
+      ],
+      "speaking a new language can feel a bit awkward at first.": [
+        14.88,
+        18.0
+      ],
+      "the stress of the week fades away on friday evening.": [
+        20.0,
+        22.97
+      ],
+      "finding the right podcast app was a game-changer for my listening skills.": [
+        24.93,
+        28.88
+      ],
+      "in a world where we are constantly tethered to podcasts, a new habit is quietly taking over city streets: silent walking.": [
+        30.76,
+        38.39
+      ],
+      "when you ditch the noise, you begin to notice the small details of daily life—the crunch of autumn leaves beneath your sneakers.": [
+        40.23,
+        47.09
+      ],
+      "give it a shot on your next break and see how refreshing it feels to simply be alone with your thoughts.": [
+        48.73,
+        53.72
+      ],
+      "i always forget plugging in your headphones before the flight.": [
+        55.54,
+        58.23
+      ],
+      "we are tethered to our smartphones all day long.": [
+        59.96,
+        62.61
+      ],
+      "new coffee shops are taking over the downtown area.": [
+        64.45,
+        67.28
+      ],
+      "silent walking helps me clear my mind after work.": [
+        69.09,
+        71.74
+      ],
+      "she is stepping out for some fresh air.": [
+        73.54,
+        75.32
+      ],
+      "let's step outside to get some fresh air.": [
+        77.01,
+        79.01
+      ],
+      "he spent the weekend completely unplugged in the mountains.": [
+        80.67,
+        83.55
+      ],
+      "the first day at the new job can feel a bit awkward.": [
+        85.35,
+        87.98
+      ],
+      "reading a book helps me unwind.": [
+        89.66,
+        91.46
+      ],
+      "the memory slowly fades away.": [
+        93.15,
+        94.99
+      ],
+      "don't worry, this difficult time is just a passing phase.": [
+        96.69,
+        99.65
+      ],
+      "many young professionals suffer from burnout.": [
+        101.37,
+        103.69
+      ],
+      "you need to ditch the noise and focus.": [
+        105.29,
+        107.34
+      ],
+      "this app is a game-changer for learning english.": [
+        109.03,
+        111.58
+      ]
+    },
+    "phraseSpriteUrl": "audio/day-5-phrases.mp3",
+    "phraseSpriteMap": {
+      "tethered to": [
+        0.0,
+        1.25
+      ],
+      "taking over": [
+        3.44,
+        4.33
+      ],
+      "completely unplugged": [
+        6.56,
+        8.02
+      ],
+      "feel a bit awkward": [
+        10.18,
+        11.31
+      ],
+      "fades away": [
+        13.43,
+        14.3
+      ],
+      "game-changer": [
+        16.39,
+        17.26
+      ],
+      "plugging in your headphones": [
+        19.24,
+        20.61
+      ],
+      "silent walking": [
+        22.45,
+        23.52
+      ],
+      "stepping out": [
+        25.33,
+        26.04
+      ],
+      "fresh air": [
+        27.87,
+        28.57
+      ],
+      "unwind": [
+        30.39,
+        31.19
+      ],
+      "passing phase": [
+        32.93,
+        33.92
+      ],
+      "burnout": [
+        35.65,
+        36.07
+      ],
+      "ditch the noise": [
+        37.84,
+        38.85
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-day-4",
     "dayNumber": 4,
     "date": "2026-12-27",
