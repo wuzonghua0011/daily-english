@@ -388,6 +388,7 @@ def main() -> None:
     recent_titles = [a.get("title", "") for a in articles[:10]]
 
     client = genai.Client(api_key=api_key)
+tts_client = genai.Client(api_key=api_key, http_options=types.HttpOptions(api_version="v1beta"))
 
     print(f"Generating Day {day_number} ({today_str}) | {next_category} | Voice: {voice_name}...")
     article = generate_article_json(client, day_number, today_str, next_category, recent_titles)
@@ -399,7 +400,7 @@ def main() -> None:
         art_wav = Path(td) / "article.wav"
         print("Synthesizing full article narration...")
         synthesize_tts_wav(
-            client,
+            tts_client,
             "Read the following short essay in a warm, lively, expressive American podcast host style, "
             "with natural intonation, conversational rhythm, and brief pauses between paragraphs. "
             "Read ONLY the exact text below without adding any intro or outro:\n\n"
@@ -424,7 +425,7 @@ def main() -> None:
     sent_mp3_rel = f"audio/day-{day_number}-sentences.mp3"
     print(f"Synthesizing sentence sprite ({len(sentences)} items)...")
     sent_map = build_sprite_mp3(
-        client,
+        tts_client,
         sentences,
         voice_name,
         ROOT / sent_mp3_rel,
@@ -443,7 +444,7 @@ def main() -> None:
     phrase_mp3_rel = f"audio/day-{day_number}-phrases.mp3"
     print(f"Synthesizing phrase sprite ({len(phrases)} items)...")
     phrase_map = build_sprite_mp3(
-        client,
+        tts_client,
         phrases,
         voice_name,
         ROOT / phrase_mp3_rel,
