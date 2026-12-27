@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="每日英语" />
+  <meta name="theme-color" content="#1e4035" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231e4035'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='bold' font-size='28'%3EEn%3C/text%3E%3C/svg%3E" />
+  <title>每日英语交互阅读器 · Daily English Reader</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --primary: #1e4035;
+      --primary-light: #e8f0ec;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+    .article-body {
+      font-size: 1.125rem;
+      line-height: 1.9;
+      color: #1f2937;
+    }
+    .tok-word {
+      cursor: pointer;
+      border-radius: 4px;
+      padding: 1px 2px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .tok-word:hover {
+      background-color: #e8f0ec;
+      color: #1e4035;
+    }
+    .tok-phrase {
+      cursor: pointer;
+      border-radius: 4px;
+      padding: 1px 3px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .highlight-phrases .tok-phrase {
+      border-bottom: 2px dashed #d97706;
+      background-color: rgba(254, 243, 199, 0.45);
+    }
+    .tok-phrase:hover,
+    .tok-word.active-tok,
+    .tok-phrase.active-tok {
+      background-color: #fef3c7 !important;
+      color: #92400e !important;
+    }
+    .sentence-span {
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+      padding: 1px 0;
+    }
+    .sentence-span.speaking {
+      background-color: #d1fae5;
+      box-shadow: 0 0 0 3px #d1fae5;
+    }
+    .ipa-font {
+      font-family: 'Lucida Sans Unicode', 'DejaVu Sans', 'Segoe UI', sans-serif;
+    }
+    #lookup-popover {
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24">
+  <!-- Top Navigation & Archive Bar -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-gray-200">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3 flex-wrap">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-[#1e4035] text-white flex items-center justify-center font-bold text-base shadow-sm">
+          En
+        </div>
+        <div>
+          <h1 class="text-base font-bold text-[#1e4035] leading-tight">每日英语交互阅读器</h1>
+          <p class="text-xs text-gray-500">点击单词/短语查释义 · 原声朗读 · 每日自动收录</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <label for="article-select" class="sr-only">选择文章</label>
+        <select id="article-select" class="text-sm bg-gray-50 border border-gray-300 rounded-lg px-2.5 py-1.5 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#1e4035] max-w-[200px] sm:max-w-[260px] truncate"></select>
+        <button id="vocab-drawer-btn" type="button" class="inline-flex items-center gap-1.5 text-sm font-medium px-3 py-1.5 rounded-lg border border-amber-200 bg-amber-50 text-amber-800 hover:bg-amber-100 transition">
+          <span>生词本</span>
+          <span id="saved-count-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold rounded-full bg-amber-600 text-white">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 pt-6 space-y-6">
+    <!-- Audio / TTS Control Bar -->
+    <section class="bg-white rounded-2xl border border-gray-200 shadow-sm p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 flex-wrap">
+          <button id="tts-play-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#1e4035] text-white text-sm font-semibold hover:bg-[#163128] transition shadow-sm">
+            <span id="tts-play-icon">▶</span>
+            <span id="tts-play-label">朗读全文</span>
+          </button>
+          <button id="audio-rewind-btn" type="button" class="px-2.5 py-2 rounded-xl border border-gray-200 text-gray-700 text-xs font-semibold hover:bg-gray-100 transition" title="后退 5 秒方便跟读">
+            ↺ -5秒
+          </button>
+          <button id="tts-stop-btn" type="button" class="px-3 py-2 rounded-xl border border-gray-200 text-gray-600 text-sm font-medium hover:bg-gray-100 transition">
+            停止
+          </button>
+          <span id="voice-badge" class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 hidden"></span>
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap">
+          <div class="inline-flex items-center bg-gray-100 rounded-lg p-0.5 text-xs font-medium" role="group" aria-label="语速调节">
+            <button type="button" data-rate="0.75" class="rate-btn px-2 py-1 rounded-md text-gray-600 hover:text-gray-900">0.75x</button>
+            <button type="button" data-rate="0.85" class="rate-btn px-2 py-1 rounded-md text-gray-600 hover:text-gray-900">0.85x</button>
+            <button type="button" data-rate="1.0" class="rate-btn px-2 py-1 rounded-md bg-white text-[#1e4035] shadow-sm font-semibold">1.0x</button>
+            <button type="button" data-rate="1.15" class="rate-btn px-2 py-1 rounded-md text-gray-600 hover:text-gray-900">1.15x</button>
+          </div>
+
+          <button id="toggle-phrases-btn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 transition">
+            高亮短语：开
+          </button>
+
+          <button id="toggle-zh-btn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-gray-200 bg-white text-gray-700 hover:bg-gray-50 transition">
+            译文：隐藏
+          </button>
+        </div>
+      </div>
+
+      <div id="audio-progress-wrap" class="hidden flex items-center gap-3 pt-1">
+        <span id="audio-current-time" class="text-xs font-mono text-gray-500 w-10 text-right">0:00</span>
+        <input id="audio-scrubber" type="range" min="0" max="100" value="0" step="0.1" class="flex-1 h-1.5 accent-[#1e4035] cursor-pointer" aria-label="朗读进度" />
+        <span id="audio-total-time" class="text-xs font-mono text-gray-500 w-10">0:00</span>
+      </div>
+      <div class="flex items-center justify-between">
+        <span id="tts-status" class="text-xs text-gray-500">点击任意单词或短语查看中文释义</span>
+      </div>
+      <audio id="narrator-audio" preload="metadata"></audio>
+      <audio id="clip-audio" preload="auto"></audio>
+    </section>
+
+    <!-- Main Interactive Article Card -->
+    <article class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 sm:p-8">
+      <div class="flex items-center gap-2 flex-wrap mb-3">
+        <span id="art-day-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#e8f0ec] text-[#1e4035]"></span>
+        <span id="art-date" class="text-xs text-gray-500"></span>
+        <span id="art-category" class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200"></span>
+        <span id="art-wordcount" class="text-xs text-gray-400 ml-auto"></span>
+      </div>
+
+      <h2 id="art-title" class="text-2xl sm:text-3xl font-extrabold text-[#1e4035] leading-snug mb-2"></h2>
+      <p id="art-subtitle" class="text-sm text-gray-500 mb-6 pb-4 border-b border-gray-100"></p>
+
+      <div id="article-content" class="article-body highlight-phrases space-y-5"></div>
+    </article>
+
+    <!-- Key Words & Phrases Section Below Article -->
+    <section class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 sm:p-8">
+      <div class="flex items-center justify-between gap-2 mb-5">
+        <div>
+          <h3 class="text-lg font-bold text-[#1e4035]">重点单词与短语精讲</h3>
+          <p class="text-xs text-gray-500 mt-0.5">点击喇叭图标可单独听美式读音，或一键收藏到生词本</p>
+        </div>
+      </div>
+      <div id="key-expressions-list" class="space-y-4"></div>
+    </section>
+
+    <!-- Shadowing & Speaking Practice Section -->
+    <section class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 sm:p-8 space-y-6">
+      <div>
+        <h3 class="text-lg font-bold text-[#1e4035] mb-1">影子跟读（Shadowing）训练</h3>
+        <p class="text-xs text-gray-500 mb-4">斜杠 <span class="text-amber-700 font-bold">/</span> 处短暂停顿，加粗词读得更饱满，建议调到 0.85x 跟读 2 遍再切 1.0x</p>
+        <div id="shadowing-list" class="space-y-3"></div>
+      </div>
+
+      <div class="pt-5 border-t border-gray-100">
+        <h3 class="text-lg font-bold text-[#1e4035] mb-1">今日口语输出话题</h3>
+        <p class="text-xs text-gray-500 mb-4">可以在下方草稿框试着写几句英文，点“复制答案”发回对话让我帮你润色</p>
+        <ol id="speaking-prompts-list" class="list-decimal list-inside space-y-2 text-sm text-gray-700 mb-4"></ol>
+        <textarea id="speaking-notes" rows="3" placeholder="在这里写下你的英文回答（自动保存在本地浏览器）..." class="w-full rounded-xl border border-gray-200 p-3 text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#1e4035] bg-gray-50/60"></textarea>
+        <div class="mt-2.5 flex items-center justify-between">
+          <span id="notes-save-hint" class="text-xs text-gray-400">输入后自动保存</span>
+          <button id="copy-notes-btn" type="button" class="px-3.5 py-1.5 rounded-lg bg-[#1e4035] text-white text-xs font-medium hover:bg-[#163128] transition">
+            复制回答去润色
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Word / Phrase Lookup Popover -->
+  <div id="lookup-popover" class="hidden fixed z-50 w-[310px] max-w-[92vw] bg-white rounded-2xl shadow-2xl border border-gray-200 p-4">
+    <div class="flex items-start justify-between gap-2 mb-1.5">
+      <div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <span id="pop-term" class="text-base font-bold text-[#1e4035]"></span>
+          <span id="pop-pos" class="text-[11px] font-semibold px-1.5 py-0.5 rounded bg-gray-100 text-gray-600"></span>
+        </div>
+        <div id="pop-ipa" class="ipa-font text-xs text-amber-700 mt-0.5"></div>
+      </div>
+      <button id="pop-close-btn" type="button" class="text-gray-400 hover:text-gray-700 text-lg leading-none px-1" aria-label="关闭">×</button>
+    </div>
+
+    <p id="pop-meaning" class="text-sm font-medium text-gray-800 mb-2"></p>
+    <p id="pop-tip" class="text-xs text-gray-600 bg-amber-50/80 border border-amber-100 rounded-lg p-2 mb-2 hidden"></p>
+    <div id="pop-example-wrap" class="mb-3 hidden flex items-start justify-between gap-2">
+      <p id="pop-example" class="text-xs text-gray-600 italic leading-relaxed flex-1"></p>
+      <button id="pop-example-speak" type="button" class="shrink-0 px-2 py-1 rounded-md bg-gray-100 hover:bg-gray-200 text-gray-700 text-[11px] font-medium transition" title="朗读例句">🔊 听例句</button>
+    </div>
+
+    <div class="flex items-center gap-2 pt-2 border-t border-gray-100">
+      <button id="pop-speak-btn" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 py-1.5 rounded-lg bg-[#e8f0ec] text-[#1e4035] text-xs font-semibold hover:bg-[#d7e6de] transition">
+        <span>🔊 朗读发音</span>
+      </button>
+      <button id="pop-save-btn" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 py-1.5 rounded-lg border border-amber-300 bg-amber-50 text-amber-800 text-xs font-semibold hover:bg-amber-100 transition">
+        <span>⭐ 加入生词本</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Saved Vocabulary Modal Drawer -->
+  <div id="vocab-modal" class="hidden fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[80vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-gray-200 flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-bold text-[#1e4035]">我的生词本</h3>
+          <p class="text-xs text-gray-500">点击词汇即可听发音，方便复习巩固</p>
+        </div>
+        <button id="vocab-close-btn" type="button" class="text-gray-400 hover:text-gray-700 text-xl leading-none px-1">×</button>
+      </div>
+      <div id="vocab-list-body" class="p-5 overflow-y-auto space-y-3 flex-1"></div>
+      <div class="px-5 py-3 border-t border-gray-100 bg-gray-50 flex items-center justify-between">
+        <button id="vocab-clear-btn" type="button" class="text-xs text-red-600 hover:text-red-700 font-medium">清空生词本</button>
+        <button id="vocab-done-btn" type="button" class="px-4 py-1.5 rounded-lg bg-[#1e4035] text-white text-xs font-semibold hover:bg-[#163128]">完成</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-gray-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg"></div>
+
+  <!-- Structured Articles Data (Auto-Updated Daily by Scheduled Action) -->
+<script>
+    (function () {
+      const STORAGE_VOCAB_KEY = 'daily_english_reader_saved_vocab_v1';
+      const STORAGE_NOTES_PREFIX = 'daily_english_reader_notes_';
+
+      // Common function words fallback dictionary
+      const COMMON_WORDS = {
+        'a': { ipa: '/ə/', pos: 'art.', meaning: '一个' },
+        'an': { ipa: '/æn/', pos: 'art.', meaning: '一个' },
+        'the': { ipa: '/ðə/', pos: 'art.', meaning: '这、那（定冠词）' },
+        'and': { ipa: '/ænd/', pos: 'conj.', meaning: '和、并且' },
+        'or': { ipa: '/ɔːr/', pos: 'conj.', meaning: '或者' },
+        'but': { ipa: '/bʌt/', pos: 'conj.', meaning: '但是' },
+        'to': { ipa: '/tuː/', pos: 'prep.', meaning: '到、去、为了' },
+        'of': { ipa: '/ʌv/', pos: 'prep.', meaning: '……的' },
+        'in': { ipa: '/ɪn/', pos: 'prep.', meaning: '在……里面' },
+        'on': { ipa: '/ɑːn/', pos: 'prep.', meaning: '在……上面' },
+        'at': { ipa: '/æt/', pos: 'prep.', meaning: '在（某处/某时）' },
+        'for': { ipa: '/fɔːr/', pos: 'prep.', meaning: '为了、持续（一段时间）' },
+        'with': { ipa: '/wɪð/', pos: 'prep.', meaning: '和、带有、用' },
+        'from': { ipa: '/frʌm/', pos: 'prep.', meaning: '从、距离' },
+        'by': { ipa: '/baɪ/', pos: 'prep.', meaning: '在……旁边、通过' },
+        'that': { ipa: '/ðæt/', pos: 'pron.', meaning: '那个、引导从句' },
+        'this': { ipa: '/ðɪs/', pos: 'pron.', meaning: '这个' },
+        'they': { ipa: '/ðeɪ/', pos: 'pron.', meaning: '他们' },
+        'their': { ipa: '/ðer/', pos: 'pron.', meaning: '他们的' },
+        'we': { ipa: '/wiː/', pos: 'pron.', meaning: '我们' },
+        'i': { ipa: '/aɪ/', pos: 'pron.', meaning: '我' },
+        'my': { ipa: '/maɪ/', pos: 'pron.', meaning: '我的' },
+        'me': { ipa: '/miː/', pos: 'pron.', meaning: '我（宾格）' },
+        'you': { ipa: '/juː/', pos: 'pron.', meaning: '你、你们' },
+        'your': { ipa: '/jʊr/', pos: 'pron.', meaning: '你的' },
+        'it': { ipa: '/ɪt/', pos: 'pron.', meaning: '它' },
+        'is': { ipa: '/ɪz/', pos: 'v.', meaning: '是' },
+        'are': { ipa: '/ɑːr/', pos: 'v.', meaning: '是' },
+        'was': { ipa: '/wʌz/', pos: 'v.', meaning: '是（过去式）' },
+        'were': { ipa: '/wɜːr/', pos: 'v.', meaning: '是（过去式）' },
+        'be': { ipa: '/biː/', pos: 'v.', meaning: '是、成为' },
+        'had': { ipa: '/hæd/', pos: 'v.', meaning: '有（过去式）' },
+        'have': { ipa: '/hæv/', pos: 'v.', meaning: '有' },
+        'would': { ipa: '/wʊd/', pos: 'modal', meaning: '（过去）常常会、将要' },
+        'can': { ipa: '/kæn/', pos: 'modal', meaning: '能够、可以' },
+        'no': { ipa: '/noʊ/', pos: 'det.', meaning: '没有' },
+        'any': { ipa: '/ˈeni/', pos: 'det.', meaning: '任何' },
+        'how': { ipa: '/haʊ/', pos: 'adv.', meaning: '如何、怎样' },
+        'when': { ipa: '/wen/', pos: 'conj.', meaning: '当……时候' },
+        'then': { ipa: '/ðen/', pos: 'adv.', meaning: '然后、后来' },
+        'two': { ipa: '/tuː/', pos: 'num.', meaning: '二、两个' },
+        'english': { ipa: '/ˈɪŋɡlɪʃ/', pos: 'n.', meaning: '英语' }
+      };
+
+      let articles = [];
+
+      const state = {
+        currentIdx: 0,
+        rate: 1.0,
+        highlightPhrases: true,
+        showZh: false,
+        isSpeaking: false,
+        isPaused: false,
+        sentences: [],
+        currentSentenceIdx: -1,
+        savedVocab: [],
+        activeLookup: null
+      };
+
+      // Safe localStorage helpers
+      function loadSavedVocab() {
+        try {
+          const raw = localStorage.getItem(STORAGE_VOCAB_KEY);
+          return raw ? JSON.parse(raw) : [];
+        } catch (e) {
+          return [];
+        }
+      }
+      function persistSavedVocab() {
+        try {
+          localStorage.setItem(STORAGE_VOCAB_KEY, JSON.stringify(state.savedVocab));
+        } catch (e) {}
+      }
+      function loadNotes(articleId) {
+        try {
+          return localStorage.getItem(STORAGE_NOTES_PREFIX + articleId) || '';
+        } catch (e) {
+          return '';
+        }
+      }
+      function persistNotes(articleId, text) {
+        try {
+          localStorage.setItem(STORAGE_NOTES_PREFIX + articleId, text);
+        } catch (e) {}
+      }
+
+      state.savedVocab = loadSavedVocab();
+
+      // DOM refs
+      const articleSelect = document.getElementById('article-select');
+      const savedCountBadge = document.getElementById('saved-count-badge');
+      const vocabDrawerBtn = document.getElementById('vocab-drawer-btn');
+      const vocabModal = document.getElementById('vocab-modal');
+      const vocabCloseBtn = document.getElementById('vocab-close-btn');
+      const vocabDoneBtn = document.getElementById('vocab-done-btn');
+      const vocabClearBtn = document.getElementById('vocab-clear-btn');
+      const vocabListBody = document.getElementById('vocab-list-body');
+
+      const ttsPlayBtn = document.getElementById('tts-play-btn');
+      const ttsPlayIcon = document.getElementById('tts-play-icon');
+      const ttsPlayLabel = document.getElementById('tts-play-label');
+      const ttsStopBtn = document.getElementById('tts-stop-btn');
+      const ttsStatus = document.getElementById('tts-status');
+      const audioRewindBtn = document.getElementById('audio-rewind-btn');
+      const voiceBadge = document.getElementById('voice-badge');
+      const audioProgressWrap = document.getElementById('audio-progress-wrap');
+      const audioCurrentTime = document.getElementById('audio-current-time');
+      const audioTotalTime = document.getElementById('audio-total-time');
+      const audioScrubber = document.getElementById('audio-scrubber');
+      const narratorAudio = document.getElementById('narrator-audio');
+      const clipAudio = document.getElementById('clip-audio');
+      const popExampleWrap = document.getElementById('pop-example-wrap');
+      const popExampleSpeakBtn = document.getElementById('pop-example-speak');
+      const blobUrlCache = new Map();
+      const decodedSpriteCache = new Map();
+      let audioCtx = null;
+      let activeBufferSource = null;
+      let clipPlaySeq = 0;
+
+      function base64DataUrlToArrayBuffer(dataUrl) {
+        const commaIdx = dataUrl.indexOf(',');
+        const b64 = commaIdx >= 0 ? dataUrl.slice(commaIdx + 1) : dataUrl;
+        const bin = atob(b64);
+        const len = bin.length;
+        const bytes = new Uint8Array(len);
+        for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+        return bytes.buffer;
+      }
+
+      function getBlobUrl(cacheKey, audioSrc) {
+        if (!audioSrc) return '';
+        if (!audioSrc.startsWith('data:')) return audioSrc;
+        if (blobUrlCache.has(cacheKey)) return blobUrlCache.get(cacheKey);
+        try {
+          const buf = base64DataUrlToArrayBuffer(audioSrc);
+          const blob = new Blob([buf], { type: 'audio/mpeg' });
+          const url = URL.createObjectURL(blob);
+          blobUrlCache.set(cacheKey, url);
+          return url;
+        } catch (e) {
+          return audioSrc;
+        }
+      }
+
+      function getAudioContext() {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+      const rateBtns = document.querySelectorAll('.rate-btn');
+      const togglePhrasesBtn = document.getElementById('toggle-phrases-btn');
+      const toggleZhBtn = document.getElementById('toggle-zh-btn');
+
+      const artDayBadge = document.getElementById('art-day-badge');
+      const artDate = document.getElementById('art-date');
+      const artCategory = document.getElementById('art-category');
+      const artWordcount = document.getElementById('art-wordcount');
+      const artTitle = document.getElementById('art-title');
+      const artSubtitle = document.getElementById('art-subtitle');
+      const articleContent = document.getElementById('article-content');
+      const keyExpressionsList = document.getElementById('key-expressions-list');
+      const shadowingList = document.getElementById('shadowing-list');
+      const speakingPromptsList = document.getElementById('speaking-prompts-list');
+      const speakingNotes = document.getElementById('speaking-notes');
+      const notesSaveHint = document.getElementById('notes-save-hint');
+      const copyNotesBtn = document.getElementById('copy-notes-btn');
+
+      const popover = document.getElementById('lookup-popover');
+      const popTerm = document.getElementById('pop-term');
+      const popPos = document.getElementById('pop-pos');
+      const popIpa = document.getElementById('pop-ipa');
+      const popMeaning = document.getElementById('pop-meaning');
+      const popTip = document.getElementById('pop-tip');
+      const popExample = document.getElementById('pop-example');
+      const popCloseBtn = document.getElementById('pop-close-btn');
+      const popSpeakBtn = document.getElementById('pop-speak-btn');
+      const popSaveBtn = document.getElementById('pop-save-btn');
+      const toastEl = document.getElementById('toast');
+
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.add('hidden'), 2200);
+      }
+
+      // Speech Synthesis helper
+      let preferredVoice = null;
+      function pickVoice() {
+        if (!('speechSynthesis' in window)) return null;
+        const voices = window.speechSynthesis.getVoices();
+        if (!voices.length) return null;
+        preferredVoice =
+          voices.find(v => v.lang === 'en-US' && /Ava|Allison|Zoe|Samantha.*Enhanced|Siri|Google US English|Natural/i.test(v.name)) ||
+          voices.find(v => v.lang === 'en-US' && /Samantha|Alex|Aaron|Nicky/i.test(v.name)) ||
+          voices.find(v => v.lang === 'en-US') ||
+          voices.find(v => v.lang.startsWith('en')) ||
+          voices[0];
+        return preferredVoice;
+      }
+      if ('speechSynthesis' in window) {
+        pickVoice();
+        window.speechSynthesis.onvoiceschanged = pickVoice;
+      }
+
+      function normalizeKey(str) {
+        return String(str || '').trim().toLowerCase().replace(/\s+/g, ' ');
+      }
+
+      function stopClipAudio() {
+        clipPlaySeq++;
+        if (activeBufferSource) {
+          try { activeBufferSource.onended = null; activeBufferSource.stop(); } catch (e) {}
+          try { activeBufferSource.disconnect(); } catch (e) {}
+          activeBufferSource = null;
+        }
+        if (clipAudio) {
+          clipAudio.pause();
+        }
+      }
+
+      function findSpriteClip(text) {
+        const key = normalizeKey(text);
+        if (!key) return null;
+        const order = [articles[state.currentIdx], ...articles.filter((_, idx) => idx !== state.currentIdx)];
+        for (const art of order) {
+          if (!art) continue;
+          if (art.sentenceSpriteUrl && art.sentenceSpriteMap && art.sentenceSpriteMap[key]) {
+            const [start, end] = art.sentenceSpriteMap[key];
+            return { cacheKey: art.id + ':sent', url: art.sentenceSpriteUrl, start, end };
+          }
+          if (art.phraseSpriteUrl && art.phraseSpriteMap && art.phraseSpriteMap[key]) {
+            const [start, end] = art.phraseSpriteMap[key];
+            return { cacheKey: art.id + ':phrase', url: art.phraseSpriteUrl, start, end };
+          }
+        }
+        return null;
+      }
+
+      function decodeSpriteBuffer(ctx, cacheKey, srcUrl) {
+        if (decodedSpriteCache.has(cacheKey)) {
+          return Promise.resolve(decodedSpriteCache.get(cacheKey));
+        }
+        const abPromise = srcUrl.startsWith('data:')
+          ? Promise.resolve(base64DataUrlToArrayBuffer(srcUrl))
+          : fetch(srcUrl).then(r => {
+              if (!r.ok) throw new Error('Audio fetch failed');
+              return r.arrayBuffer();
+            });
+        return abPromise.then(ab => new Promise((resolve, reject) => {
+          const p = ctx.decodeAudioData(ab, (buf) => {
+            decodedSpriteCache.set(cacheKey, buf);
+            resolve(buf);
+          }, reject);
+          if (p && typeof p.then === 'function') {
+            p.then((buf) => {
+              decodedSpriteCache.set(cacheKey, buf);
+              resolve(buf);
+            }).catch(reject);
+          }
+        }));
+      }
+
+      function playSpriteClip(clip, rateOverride, onEndCallback) {
+        stopClipAudio();
+        const mySeq = clipPlaySeq;
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        const rate = rateOverride || state.rate || 1.0;
+        const ctx = getAudioContext();
+        if (ctx) {
+          decodeSpriteBuffer(ctx, clip.cacheKey, clip.url).then((audioBuffer) => {
+            if (mySeq !== clipPlaySeq) return;
+            const offset = Math.max(0, Math.min(clip.start, audioBuffer.duration - 0.05));
+            const duration = Math.max(0.08, Math.min(clip.end - offset, audioBuffer.duration - offset));
+            const src = ctx.createBufferSource();
+            src.buffer = audioBuffer;
+            src.playbackRate.value = rate;
+            src.connect(ctx.destination);
+            src.onended = () => {
+              if (activeBufferSource === src) activeBufferSource = null;
+              if (mySeq === clipPlaySeq && onEndCallback) onEndCallback();
+            };
+            activeBufferSource = src;
+            src.start(0, offset, duration);
+          }).catch(() => {
+            showToast('音频解码失败，请重试');
+          });
+        }
+      }
+
+      function speakText(text, rateOverride, onEndCallback) {
+        const clip = findSpriteClip(text);
+        if (clip && clipAudio) {
+          playSpriteClip(clip, rateOverride, onEndCallback);
+          return;
+        }
+        stopClipAudio();
+        if (!('speechSynthesis' in window)) {
+          showToast('当前浏览器不支持语音朗读功能');
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'en-US';
+        utter.rate = rateOverride || state.rate;
+        const v = preferredVoice || pickVoice();
+        if (v) utter.voice = v;
+        if (onEndCallback) {
+          utter.onend = onEndCallback;
+          utter.onerror = onEndCallback;
+        }
+        window.speechSynthesis.speak(utter);
+      }
+
+      function formatTime(sec) {
+        if (!isFinite(sec) || sec < 0) return '0:00';
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return m + ':' + (s < 10 ? '0' : '') + s;
+      }
+
+      function hasNarratorAudio() {
+        const art = articles[state.currentIdx];
+        return Boolean(art && (art.audioUrl || art.audioDataUrl));
+      }
+
+      function stopReading() {
+        stopClipAudio();
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+        }
+        if (narratorAudio) {
+          narratorAudio.pause();
+          try { narratorAudio.currentTime = 0; } catch (e) {}
+        }
+        state.isSpeaking = false;
+        state.isPaused = false;
+        state.currentSentenceIdx = -1;
+        audioScrubber.value = '0';
+        audioCurrentTime.textContent = '0:00';
+        updateTtsUi();
+        clearSentenceHighlights();
+      }
+
+      function clearSentenceHighlights() {
+        document.querySelectorAll('.sentence-span.speaking').forEach(el => el.classList.remove('speaking'));
+      }
+
+      function updateTtsUi() {
+        if (state.isSpeaking && !state.isPaused) {
+          ttsPlayIcon.textContent = '⏸';
+          ttsPlayLabel.textContent = '暂停朗读';
+          ttsStatus.textContent = `正在朗读（${state.rate}x）...`;
+        } else if (state.isPaused) {
+          ttsPlayIcon.textContent = '▶';
+          ttsPlayLabel.textContent = '继续朗读';
+          ttsStatus.textContent = '已暂停';
+        } else {
+          ttsPlayIcon.textContent = '▶';
+          ttsPlayLabel.textContent = '朗读全文';
+          ttsStatus.textContent = '点击任意单词或短语查看中文释义';
+        }
+      }
+
+      function speakFromSentence(idx) {
+        if (!('speechSynthesis' in window)) {
+          showToast('当前浏览器不支持语音朗读功能');
+          return;
+        }
+        if (idx >= state.sentences.length) {
+          stopReading();
+          return;
+        }
+        state.isSpeaking = true;
+        state.isPaused = false;
+        state.currentSentenceIdx = idx;
+        updateTtsUi();
+        clearSentenceHighlights();
+        const span = document.querySelector(`.sentence-span[data-sidx="${idx}"]`);
+        if (span) {
+          span.classList.add('speaking');
+        }
+        const utter = new SpeechSynthesisUtterance(state.sentences[idx]);
+        utter.lang = 'en-US';
+        utter.rate = state.rate;
+        const v = preferredVoice || pickVoice();
+        if (v) utter.voice = v;
+        utter.onend = () => {
+          if (state.isSpeaking && !state.isPaused && state.currentSentenceIdx === idx) {
+            speakFromSentence(idx + 1);
+          }
+        };
+        utter.onerror = () => {
+          if (state.currentSentenceIdx === idx) {
+            stopReading();
+          }
+        };
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(utter);
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function escapeRegex(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      }
+
+      // Tokenize a sentence into clickable phrases and words
+      function tokenizeSentence(sentence, phrases) {
+        const sortedPhrases = (phrases || [])
+          .map((p, origIdx) => ({ p, origIdx }))
+          .sort((a, b) => b.p.text.length - a.p.text.length);
+        const phraseMap = new Map();
+        sortedPhrases.forEach(({ p, origIdx }) => phraseMap.set(p.text.toLowerCase(), origIdx));
+
+        let patternParts = [];
+        if (sortedPhrases.length > 0) {
+          const phraseRegexStr = sortedPhrases.map(({ p }) => '\\b' + escapeRegex(p.text) + '\\b').join('|');
+          patternParts.push(`(${phraseRegexStr})`);
+        }
+        patternParts.push(`([A-Za-z]+(?:['’-][A-Za-z]+)*)`);
+        const combinedRegex = new RegExp(patternParts.join('|'), 'gi');
+
+        let result = '';
+        let lastIndex = 0;
+        let match;
+        while ((match = combinedRegex.exec(sentence)) !== null) {
+          if (match.index > lastIndex) {
+            result += escapeHtml(sentence.slice(lastIndex, match.index));
+          }
+          const matchedText = match[0];
+          const lower = matchedText.toLowerCase();
+          if (sortedPhrases.length > 0 && match[1] !== undefined && phraseMap.has(lower)) {
+            const pIdx = phraseMap.get(lower);
+            result += `<span class="tok-phrase" data-type="phrase" data-pidx="${pIdx}" data-term="${escapeHtml(matchedText)}">${escapeHtml(matchedText)}</span>`;
+          } else {
+            result += `<span class="tok-word" data-type="word" data-term="${escapeHtml(matchedText)}">${escapeHtml(matchedText)}</span>`;
+          }
+          lastIndex = combinedRegex.lastIndex;
+        }
+        if (lastIndex < sentence.length) {
+          result += escapeHtml(sentence.slice(lastIndex));
+        }
+        return result;
+      }
+
+      function splitSentences(text) {
+        const src = String(text || '').trim();
+        if (!src) return [];
+        const matches = src.match(/[^.!?]*[.!?]+["'”’)\]]*\s*|[^.!?]+$/g);
+        if (!matches) return [src];
+        const joined = matches.join('');
+        if (joined.replace(/\s+/g, ' ').trim() !== src.replace(/\s+/g, ' ').trim()) {
+          return [src];
+        }
+        return matches.map(s => s.trim()).filter(Boolean);
+      }
+
+      function lookupWord(rawWord, article) {
+        const clean = rawWord.toLowerCase().replace(/^['’\-]+|['’\-]+$/g, '');
+        const dict = article.vocab || {};
+        if (dict[clean]) return { term: rawWord, ...dict[clean] };
+        if (COMMON_WORDS[clean]) return { term: rawWord, ...COMMON_WORDS[clean] };
+        // Simple stem fallbacks
+        const stems = [
+          clean.replace(/ies$/, 'y'),
+          clean.replace(/es$/, ''),
+          clean.replace(/s$/, ''),
+          clean.replace(/ied$/, 'y'),
+          clean.replace(/ed$/, ''),
+          clean.replace(/ing$/, ''),
+          clean.replace(/ing$/, 'e')
+        ];
+        for (const st of stems) {
+          if (st && dict[st]) return { term: rawWord, ...dict[st] };
+          if (st && COMMON_WORDS[st]) return { term: rawWord, ...COMMON_WORDS[st] };
+        }
+        return {
+          term: rawWord,
+          ipa: '',
+          pos: 'word',
+          meaning: '点击下方“朗读发音”可听美式读音（可结合上下文理解）'
+        };
+      }
+
+      function openPopover(targetEl, info) {
+        document.querySelectorAll('.active-tok').forEach(el => el.classList.remove('active-tok'));
+        targetEl.classList.add('active-tok');
+        state.activeLookup = info;
+
+        popTerm.textContent = info.term;
+        popPos.textContent = info.pos || '';
+        popPos.classList.toggle('hidden', !info.pos);
+        popIpa.textContent = info.ipa || '';
+        popIpa.classList.toggle('hidden', !info.ipa);
+        popMeaning.textContent = info.meaning || '';
+
+        if (info.tip) {
+          popTip.textContent = '发音提示：' + info.tip;
+          popTip.classList.remove('hidden');
+        } else {
+          popTip.classList.add('hidden');
+        }
+
+        if (info.example) {
+          popExample.textContent = '例句：' + info.example;
+          popExampleWrap.classList.remove('hidden');
+        } else {
+          popExampleWrap.classList.add('hidden');
+        }
+
+        const isSaved = state.savedVocab.some(v => v.term.toLowerCase() === info.term.toLowerCase());
+        popSaveBtn.innerHTML = isSaved ? '<span>✓ 已在生词本</span>' : '<span>⭐ 加入生词本</span>';
+
+        popover.classList.remove('hidden');
+
+        // Position near clicked element without overflowing viewport
+        const rect = targetEl.getBoundingClientRect();
+        const popRect = popover.getBoundingClientRect();
+        let top = rect.bottom + 8;
+        let left = rect.left + rect.width / 2 - popRect.width / 2;
+
+        if (left < 12) left = 12;
+        if (left + popRect.width > window.innerWidth - 12) {
+          left = window.innerWidth - popRect.width - 12;
+        }
+        if (top + popRect.height > window.innerHeight - 12) {
+          top = rect.top - popRect.height - 8;
+        }
+        if (top < 12) top = 12;
+
+        popover.style.top = top + 'px';
+        popover.style.left = left + 'px';
+      }
+
+      function closePopover() {
+        popover.classList.add('hidden');
+        document.querySelectorAll('.active-tok').forEach(el => el.classList.remove('active-tok'));
+        state.activeLookup = null;
+      }
+
+      function updateSavedBadge() {
+        savedCountBadge.textContent = String(state.savedVocab.length);
+      }
+
+      function toggleSaveVocab(item) {
+        const idx = state.savedVocab.findIndex(v => v.term.toLowerCase() === item.term.toLowerCase());
+        if (idx >= 0) {
+          state.savedVocab.splice(idx, 1);
+          showToast(`已移出生词本：${item.term}`);
+        } else {
+          state.savedVocab.unshift({
+            term: item.term,
+            ipa: item.ipa || '',
+            meaning: item.meaning || ''
+          });
+          showToast(`已加入生词本：${item.term}`);
+        }
+        persistSavedVocab();
+        updateSavedBadge();
+        if (state.activeLookup && state.activeLookup.term.toLowerCase() === item.term.toLowerCase()) {
+          const isSaved = state.savedVocab.some(v => v.term.toLowerCase() === item.term.toLowerCase());
+          popSaveBtn.innerHTML = isSaved ? '<span>✓ 已在生词本</span>' : '<span>⭐ 加入生词本</span>';
+        }
+      }
+
+      function renderVocabModal() {
+        if (!state.savedVocab.length) {
+          vocabListBody.innerHTML = '<div class="text-center py-10 text-sm text-gray-400">生词本还是空的，点击文章里的任意单词或短语即可收藏！</div>';
+          return;
+        }
+        vocabListBody.innerHTML = state.savedVocab.map((v, i) => `
+          <div class="flex items-start justify-between gap-3 p-3 rounded-xl bg-gray-50 border border-gray-100">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-bold text-sm text-[#1e4035]">${escapeHtml(v.term)}</span>
+                ${v.ipa ? `<span class="ipa-font text-xs text-amber-700">${escapeHtml(v.ipa)}</span>` : ''}
+              </div>
+              <p class="text-xs text-gray-600 mt-1">${escapeHtml(v.meaning)}</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-vocab-speak="${escapeHtml(v.term)}" class="px-2 py-1 rounded-lg bg-[#e8f0ec] text-[#1e4035] text-xs font-medium hover:bg-[#d7e6de]">🔊</button>
+              <button type="button" data-vocab-remove="${i}" class="px-2 py-1 rounded-lg text-gray-400 hover:text-red-600 text-xs">移除</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function renderArticleSelect() {
+        articleSelect.innerHTML = articles.map((a, i) =>
+          `<option value="${i}">Day ${a.dayNumber} · ${a.date} · ${escapeHtml(a.title)}</option>`
+        ).join('');
+        articleSelect.value = String(state.currentIdx);
+      }
+
+      function renderCurrentArticle() {
+        stopReading();
+        closePopover();
+        const art = articles[state.currentIdx];
+        if (!art) return;
+
+        artDayBadge.textContent = `Day ${art.dayNumber}`;
+        artDate.textContent = art.date;
+        artCategory.textContent = art.category;
+        artWordcount.textContent = `约 ${art.wordCount} 词`;
+        artTitle.textContent = art.title;
+        artSubtitle.textContent = art.subtitle;
+
+        state.sentences = [];
+        let sCounter = 0;
+
+        articleContent.innerHTML = art.paragraphs.map((p) => {
+          const sents = splitSentences(p.en);
+          const enHtml = sents.map(sent => {
+            const idx = sCounter++;
+            state.sentences.push(sent);
+            return `<span class="sentence-span" data-sidx="${idx}">${tokenizeSentence(sent, art.phrases)}</span>`;
+          }).join(' ');
+          return `
+            <div class="space-y-2">
+              <p>${enHtml}</p>
+              <p class="zh-para text-sm leading-relaxed text-gray-500 bg-gray-50 border-l-2 border-gray-300 pl-3 py-1.5 rounded-r-lg ${state.showZh ? '' : 'hidden'}">${escapeHtml(p.zh)}</p>
+            </div>
+          `;
+        }).join('');
+
+        // Key expressions below article
+        keyExpressionsList.innerHTML = (art.keyExpressions || []).map((ex, i) => `
+          <div class="p-4 rounded-xl bg-[#fafaf8] border border-gray-100 hover:border-[#1e4035]/30 transition">
+            <div class="flex items-start justify-between gap-2 flex-wrap">
+              <div class="flex items-baseline gap-2 flex-wrap">
+                <span class="font-bold text-base text-[#1e4035]">${i + 1}. ${escapeHtml(ex.term)}</span>
+                <span class="ipa-font text-xs text-amber-700">${escapeHtml(ex.ipa)}</span>
+                <span class="text-sm font-semibold text-gray-800">${escapeHtml(ex.meaning)}</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button type="button" data-speak-text="${escapeHtml(ex.term)}" class="px-2.5 py-1 rounded-lg bg-[#e8f0ec] text-[#1e4035] text-xs font-medium hover:bg-[#d7e6de] transition">🔊 读短语</button>
+                <button type="button" data-save-expr="${i}" class="px-2.5 py-1 rounded-lg border border-amber-200 bg-amber-50 text-amber-800 text-xs font-medium hover:bg-amber-100 transition">⭐ 收藏</button>
+              </div>
+            </div>
+            <p class="text-xs text-gray-600 mt-2"><strong class="text-gray-700">发音要点：</strong>${escapeHtml(ex.tip)}</p>
+            <div class="mt-2 pt-2 border-t border-gray-100 flex items-start justify-between gap-2">
+              <div class="text-xs text-gray-700 leading-relaxed">
+                <span class="italic font-medium text-gray-900">${escapeHtml(ex.exampleEn)}</span>
+                <span class="block text-gray-500 mt-0.5">${escapeHtml(ex.exampleZh)}</span>
+              </div>
+              <button type="button" data-speak-text="${escapeHtml(ex.exampleEn)}" class="shrink-0 px-2 py-1 rounded-lg bg-white border border-gray-200 text-gray-600 text-xs hover:bg-gray-50 transition" title="朗读例句">🔊 例句</button>
+            </div>
+          </div>
+        `).join('');
+
+        // Shadowing sentences
+        shadowingList.innerHTML = (art.shadowing || []).map((sh) => `
+          <div class="p-3.5 rounded-xl bg-[#f4f7f5] border border-[#dce6e0] flex items-start justify-between gap-3">
+            <p class="text-sm leading-relaxed text-gray-800">${sh.marked}</p>
+            <button type="button" data-speak-text="${escapeHtml(sh.plain)}" class="shrink-0 px-2.5 py-1.5 rounded-lg bg-white border border-[#1e4035]/20 text-[#1e4035] text-xs font-semibold hover:bg-[#e8f0ec] transition">
+              🔊 跟读
+            </button>
+          </div>
+        `).join('');
+
+        // Speaking prompts
+        speakingPromptsList.innerHTML = (art.speakingPrompts || []).map(q =>
+          `<li class="leading-relaxed">${escapeHtml(q)}</li>`
+        ).join('');
+
+        speakingNotes.value = loadNotes(art.id);
+        notesSaveHint.textContent = speakingNotes.value ? '已加载本地草稿' : '输入后自动保存';
+
+        // Load expressive narrator audio via Blob URL + explicit .load() for iOS Safari reliability
+        const audioSrc = art.audioUrl || art.audioDataUrl;
+        if (audioSrc) {
+          narratorAudio.pause();
+          narratorAudio.src = getBlobUrl(art.id + ':article', audioSrc);
+          narratorAudio.dataset.articleId = art.id;
+          narratorAudio.load();
+          narratorAudio.playbackRate = state.rate;
+          narratorAudio.preservesPitch = true;
+          audioScrubber.value = '0';
+          audioCurrentTime.textContent = '0:00';
+          audioTotalTime.textContent = '0:00';
+          audioProgressWrap.classList.remove('hidden');
+          audioRewindBtn.classList.remove('hidden');
+          voiceBadge.textContent = '🎙️ ' + (art.voiceLabel || '真人感美式播客朗读');
+          voiceBadge.classList.remove('hidden');
+        } else {
+          narratorAudio.pause();
+          narratorAudio.removeAttribute('src');
+          narratorAudio.dataset.articleId = '';
+          narratorAudio.load();
+          audioProgressWrap.classList.add('hidden');
+          audioRewindBtn.classList.add('hidden');
+          voiceBadge.classList.add('hidden');
+        }
+      }
+
+      // Event Listeners
+      articleSelect.addEventListener('change', () => {
+        state.currentIdx = Number(articleSelect.value);
+        renderCurrentArticle();
+      });
+
+      narratorAudio.addEventListener('loadedmetadata', () => {
+        audioTotalTime.textContent = formatTime(narratorAudio.duration);
+        audioScrubber.max = String(narratorAudio.duration || 100);
+      });
+
+      narratorAudio.addEventListener('timeupdate', () => {
+        if (narratorAudio.duration) {
+          audioCurrentTime.textContent = formatTime(narratorAudio.currentTime);
+          audioScrubber.value = String(narratorAudio.currentTime);
+        }
+      });
+
+      narratorAudio.addEventListener('ended', () => {
+        state.isSpeaking = false;
+        state.isPaused = false;
+        updateTtsUi();
+      });
+
+      audioScrubber.addEventListener('input', () => {
+        if (hasNarratorAudio() && narratorAudio.duration) {
+          narratorAudio.currentTime = Number(audioScrubber.value);
+          audioCurrentTime.textContent = formatTime(narratorAudio.currentTime);
+        }
+      });
+
+      audioRewindBtn.addEventListener('click', () => {
+        if (hasNarratorAudio()) {
+          narratorAudio.currentTime = Math.max(0, narratorAudio.currentTime - 5);
+          audioCurrentTime.textContent = formatTime(narratorAudio.currentTime);
+          audioScrubber.value = String(narratorAudio.currentTime);
+          if (narratorAudio.paused && state.isSpeaking) {
+            narratorAudio.play().catch(() => {});
+          }
+        }
+      });
+
+      ttsPlayBtn.addEventListener('click', () => {
+        if (hasNarratorAudio()) {
+          stopClipAudio();
+          if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+          if (!narratorAudio.paused) {
+            narratorAudio.pause();
+            state.isSpeaking = true;
+            state.isPaused = true;
+            updateTtsUi();
+          } else {
+            const curArt = articles[state.currentIdx];
+            if (curArt && narratorAudio.dataset.articleId !== curArt.id) {
+              narratorAudio.src = getBlobUrl(curArt.id + ':article', curArt.audioUrl || curArt.audioDataUrl);
+              narratorAudio.dataset.articleId = curArt.id;
+              narratorAudio.load();
+            }
+            narratorAudio.playbackRate = state.rate;
+            narratorAudio.preservesPitch = true;
+            narratorAudio.play().then(() => {
+              state.isSpeaking = true;
+              state.isPaused = false;
+              updateTtsUi();
+            }).catch(() => {
+              showToast('音频播放受阻，请再点一次播放按钮');
+            });
+          }
+          return;
+        }
+        if (!('speechSynthesis' in window)) {
+          showToast('当前浏览器不支持语音朗读功能');
+          return;
+        }
+        if (state.isSpeaking && !state.isPaused) {
+          window.speechSynthesis.pause();
+          state.isPaused = true;
+          updateTtsUi();
+        } else if (state.isPaused) {
+          window.speechSynthesis.resume();
+          state.isPaused = false;
+          updateTtsUi();
+        } else {
+          speakFromSentence(0);
+        }
+      });
+
+      ttsStopBtn.addEventListener('click', stopReading);
+
+      rateBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.rate = Number(btn.dataset.rate);
+          rateBtns.forEach(b => {
+            b.classList.remove('bg-white', 'text-[#1e4035]', 'shadow-sm', 'font-semibold');
+            b.classList.add('text-gray-600');
+          });
+          btn.classList.add('bg-white', 'text-[#1e4035]', 'shadow-sm', 'font-semibold');
+          btn.classList.remove('text-gray-600');
+          if (hasNarratorAudio()) {
+            narratorAudio.playbackRate = state.rate;
+            narratorAudio.preservesPitch = true;
+            if (state.isSpeaking && !state.isPaused) {
+              updateTtsUi();
+            } else {
+              showToast(`朗读语速已设为 ${state.rate}x`);
+            }
+          } else if (state.isSpeaking && state.currentSentenceIdx >= 0) {
+            speakFromSentence(state.currentSentenceIdx);
+          } else {
+            showToast(`朗读语速已设为 ${state.rate}x`);
+          }
+        });
+      });
+
+      togglePhrasesBtn.addEventListener('click', () => {
+        state.highlightPhrases = !state.highlightPhrases;
+        articleContent.classList.toggle('highlight-phrases', state.highlightPhrases);
+        togglePhrasesBtn.textContent = state.highlightPhrases ? '高亮短语：开' : '高亮短语：关';
+        togglePhrasesBtn.classList.toggle('bg-amber-50', state.highlightPhrases);
+        togglePhrasesBtn.classList.toggle('border-amber-300', state.highlightPhrases);
+        togglePhrasesBtn.classList.toggle('text-amber-800', state.highlightPhrases);
+      });
+
+      toggleZhBtn.addEventListener('click', () => {
+        state.showZh = !state.showZh;
+        toggleZhBtn.textContent = state.showZh ? '译文：显示' : '译文：隐藏';
+        document.querySelectorAll('.zh-para').forEach(el => {
+          el.classList.toggle('hidden', !state.showZh);
+        });
+      });
+
+      // Delegated click for words & phrases inside article
+      articleContent.addEventListener('click', (e) => {
+        const tok = e.target.closest('.tok-word, .tok-phrase');
+        if (!tok) return;
+        e.stopPropagation();
+        const art = articles[state.currentIdx];
+        if (tok.dataset.type === 'phrase') {
+          const p = art.phrases[Number(tok.dataset.pidx)];
+          if (p) {
+            openPopover(tok, {
+              term: p.text,
+              ipa: p.ipa,
+              pos: p.pos,
+              meaning: p.meaning,
+              tip: p.tip,
+              example: p.example
+            });
+          }
+        } else {
+          const info = lookupWord(tok.dataset.term, art);
+          openPopover(tok, info);
+        }
+      });
+
+      // Delegated clicks for key expressions & shadowing speak/save buttons
+      document.addEventListener('click', (e) => {
+        const speakBtn = e.target.closest('[data-speak-text]');
+        if (speakBtn) {
+          stopReading();
+          speakText(speakBtn.dataset.speakText, state.rate);
+          return;
+        }
+        const saveExprBtn = e.target.closest('[data-save-expr]');
+        if (saveExprBtn) {
+          const art = articles[state.currentIdx];
+          const ex = art.keyExpressions[Number(saveExprBtn.dataset.saveExpr)];
+          if (ex) {
+            toggleSaveVocab({ term: ex.term, ipa: ex.ipa, meaning: ex.meaning });
+          }
+          return;
+        }
+        const vocabSpeakBtn = e.target.closest('[data-vocab-speak]');
+        if (vocabSpeakBtn) {
+          speakText(vocabSpeakBtn.dataset.vocabSpeak, 0.9);
+          return;
+        }
+        const vocabRemoveBtn = e.target.closest('[data-vocab-remove]');
+        if (vocabRemoveBtn) {
+          state.savedVocab.splice(Number(vocabRemoveBtn.dataset.vocabRemove), 1);
+          persistSavedVocab();
+          updateSavedBadge();
+          renderVocabModal();
+          return;
+        }
+        if (!popover.classList.contains('hidden') && !popover.contains(e.target) && !e.target.closest('.tok-word, .tok-phrase')) {
+          closePopover();
+        }
+      });
+
+      popCloseBtn.addEventListener('click', closePopover);
+      popSpeakBtn.addEventListener('click', () => {
+        if (state.activeLookup) {
+          stopReading();
+          speakText(state.activeLookup.term, state.rate);
+        }
+      });
+      popExampleSpeakBtn.addEventListener('click', () => {
+        if (state.activeLookup && state.activeLookup.example) {
+          stopReading();
+          speakText(state.activeLookup.example, state.rate);
+        }
+      });
+      popSaveBtn.addEventListener('click', () => {
+        if (state.activeLookup) {
+          toggleSaveVocab(state.activeLookup);
+        }
+      });
+
+      vocabDrawerBtn.addEventListener('click', () => {
+        renderVocabModal();
+        vocabModal.classList.remove('hidden');
+      });
+      vocabCloseBtn.addEventListener('click', () => vocabModal.classList.add('hidden'));
+      vocabDoneBtn.addEventListener('click', () => vocabModal.classList.add('hidden'));
+      vocabClearBtn.addEventListener('click', () => {
+        state.savedVocab = [];
+        persistSavedVocab();
+        updateSavedBadge();
+        renderVocabModal();
+        showToast('生词本已清空');
+      });
+
+      speakingNotes.addEventListener('input', () => {
+        const art = articles[state.currentIdx];
+        if (art) {
+          persistNotes(art.id, speakingNotes.value);
+          notesSaveHint.textContent = '已自动保存';
+        }
+      });
+
+      copyNotesBtn.addEventListener('click', () => {
+        const text = speakingNotes.value.trim();
+        if (!text) {
+          showToast('请先写几句英文回答再复制');
+          return;
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast('已复制！可以粘贴回对话让我帮你润色');
+          }).catch(() => {
+            speakingNotes.select();
+            document.execCommand('copy');
+            showToast('已复制！可以粘贴回对话让我帮你润色');
+          });
+        } else {
+          speakingNotes.select();
+          document.execCommand('copy');
+          showToast('已复制！可以粘贴回对话让我帮你润色');
+        }
+      });
+
+      // Init: load latest articles.json (cache-busted so daily updates show immediately)
+      updateSavedBadge();
+      artTitle.textContent = '正在加载今日文章...';
+      fetch('./data/articles.json?v=' + Date.now(), { cache: 'no-store' })
+        .then(res => {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(data => {
+          articles = Array.isArray(data) ? data : [];
+          if (!articles.length) {
+            artTitle.textContent = '暂无文章数据';
+            return;
+          }
+          renderArticleSelect();
+          renderCurrentArticle();
+        })
+        .catch(() => {
+          artTitle.textContent = '文章加载失败';
+          artSubtitle.textContent = '请通过 GitHub Pages 网址或本地 HTTP 服务器打开（直接双击本地 HTML 会被浏览器拦截读取 JSON）';
+        });
+    })();
+  </script>
+</body>
+</html>
