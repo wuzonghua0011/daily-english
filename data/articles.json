@@ -1,5 +1,572 @@
 [
   {
+    "id": "2026-12-29-day-6",
+    "dayNumber": 6,
+    "date": "2026-12-29",
+    "category": "轻松对话故事 · Casual Conversations",
+    "title": "Navigating the Dreaded Coffee Shop Order",
+    "subtitle": "搞定美国咖啡店点单：告别繁琐细节带来的日常社交焦虑",
+    "wordCount": 283,
+    "paragraphs": [
+      {
+        "en": "Walking into a bustling American coffee shop can honestly feel a bit overwhelming, especially when you are trying to catch up with a friend over the noise. You step up to the counter, and the barista fires off a quick greeting while looking at the register. At that exact moment, your mind goes completely blank because you realize you have to make about five distinct choices just for a simple cup of coffee.",
+        "zh": "走进一家熙熙攘攘的美式咖啡店有时确实让人有点不知所措，尤其是当你试图在嘈杂声中和朋友叙旧时。你走到柜台前，咖啡师一边看着收银机一边迅速打招呼。就在那一瞬间，你的大脑一片空白，因为你意识到仅仅为了买一杯简单的咖啡，就得做出大约五个不同的决定。"
+      },
+      {
+        "en": "First, you need to figure out the size, which always feels a little tricky because a medium is somehow called a grande or just regular, depending on the spot. Then comes the milk debate: whole milk, skim, oat, or almond. Before you even have a second to breathe, they ask if you want it hot or iced, followed by whether you need any extra pumps of vanilla syrup. It is no wonder so many travelers just point at the menu and smile.",
+        "zh": "首先，你需要确定尺寸，这总是让人觉得有点棘手，因为中杯根据店的不同，有时被称为大杯（grande）或是常规杯。接着是牛奶的选择：全脂奶、脱脂奶、燕麦奶还是杏仁奶。你甚至还没喘口气，他们就会问你要热的还是冰的，接着问你是否需要额外加几泵香草糖浆。难怪许多游客干脆指着菜单笑一笑完事。"
+      },
+      {
+        "en": "The secret to playing it cool is to keep your order simple and not sweat the small stuff. Baristas are totally used to people stumbling over their words, and they appreciate it when you speak up clearly. You do not need to sound like a fancy food critic; just state what you want with confidence. Even if you mess up the order slightly, nobody is going to judge you.",
+        "zh": "装酷的秘诀在于保持订单简单，不要为小事纠结。咖啡师完全习惯了人们结结巴巴，如果你能大声清晰地说话，他们会很感激。你不需要听起来像个挑剔的美食评论家；只要自信地说出你想要什么就行。即使你把订单稍微弄错了，也没人会评判你。"
+      },
+      {
+        "en": "At the end of the day, grabbing coffee is supposed to be a cozy, relaxing part of your morning routine rather than a high-stakes pop quiz. So the next time you step up to order, take a deep breath and remember that everyone is just trying to get their caffeine fix and start the day on the right foot.",
+        "zh": "归根结底，买咖啡本该是你晨间生活中温馨轻松的一部分，而不是一场高风险的突击测验。所以下次你走上前去点单时，深吸一口气，记住每个人都只是想摄入咖啡因，然后高高兴兴地开始新的一天。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "catch up with a friend",
+        "ipa": "/kætʃ ʌp wɪð ə frɛnd/",
+        "pos": "动词短语",
+        "meaning": "和朋友叙旧",
+        "tip": "catch与up连读，with弱读",
+        "example": "I really need to catch up with a friend this weekend."
+      },
+      {
+        "text": "fires off",
+        "ipa": "/ˈfaɪərz ɔf/",
+        "pos": "动词短语",
+        "meaning": "迅速说出；发射",
+        "tip": "fires和off连读",
+        "example": "She fires off questions one after another."
+      },
+      {
+        "text": "goes completely blank",
+        "ipa": "/ɡoʊz kəmˈpliːtli blæŋk/",
+        "pos": "动词短语",
+        "meaning": "大脑一片空白",
+        "tip": "completely重音在pli",
+        "example": "My mind goes completely blank during interviews."
+      },
+      {
+        "text": "figure out",
+        "ipa": "/ˈfɪɡjər aʊt/",
+        "pos": "动词短语",
+        "meaning": "弄清楚；想出",
+        "tip": "figure的er与out连读",
+        "example": "Let's figure out what to eat for dinner."
+      },
+      {
+        "text": "the milk debate",
+        "ipa": "/ðə mɪlk dɪˈbeɪt/",
+        "pos": "名词短语",
+        "meaning": "牛奶的选择之争",
+        "tip": "milk和debate浊化",
+        "example": "The milk debate in our office gets intense."
+      },
+      {
+        "text": "point at",
+        "ipa": "/pɔɪnt æt/",
+        "pos": "动词短语",
+        "meaning": "指向",
+        "tip": "t与æ连读",
+        "example": "Just point at whatever you like."
+      },
+      {
+        "text": "play it cool",
+        "ipa": "/pleɪ ɪt kuːl/",
+        "pos": "动词短语",
+        "meaning": "装酷；表现镇定",
+        "tip": "play与it连读",
+        "example": "Try to play it cool when you meet them."
+      },
+      {
+        "text": "not sweat the small stuff",
+        "ipa": "/nɑt swɛt ðə smɔl stʌf/",
+        "pos": "动词短语",
+        "meaning": "别为小事纠结",
+        "tip": "not重读，sweat重读",
+        "example": "Relax and do not sweat the small stuff."
+      },
+      {
+        "text": "stumble over their words",
+        "ipa": "/ˈstʌmbəl ˈoʊvər ðɛr wɜrdz/",
+        "pos": "动词短语",
+        "meaning": "说话结巴",
+        "tip": "stumble重音在stum",
+        "example": "It is normal to stumble over your words."
+      },
+      {
+        "text": "At the end of the day",
+        "ipa": "/æt ði ɛnd ʌv ðə deɪ/",
+        "pos": "介词短语",
+        "meaning": "归根结底；总而言之",
+        "tip": "of和the弱读",
+        "example": "At the end of the day, health is what matters."
+      },
+      {
+        "text": "morning routine",
+        "ipa": "/ˈmɔrnɪŋ ruːˈtiːn/",
+        "pos": "名词短语",
+        "meaning": "晨间习惯/流程",
+        "tip": "routine重音在tine",
+        "example": "My morning routine includes a long walk."
+      },
+      {
+        "text": "high-stakes pop quiz",
+        "ipa": "/haɪ steɪks pɑp kwɪz/",
+        "pos": "名词短语",
+        "meaning": "高风险的突击测验",
+        "tip": "high与stakes连读",
+        "example": "This meeting felt like a high-stakes pop quiz."
+      }
+    ],
+    "vocab": {
+      "bustling": {
+        "ipa": "/ˈbʌslɪŋ/",
+        "pos": "adj.",
+        "meaning": "熙熙攘攘的"
+      },
+      "overwhelming": {
+        "ipa": "/ˌoʊvərˈwɛlmɪŋ/",
+        "pos": "adj.",
+        "meaning": "势不可挡的；令人不知所措的"
+      },
+      "counter": {
+        "ipa": "/ˈkaʊntər/",
+        "pos": "n.",
+        "meaning": "柜台"
+      },
+      "barista": {
+        "ipa": "/bəˈrɪstə/",
+        "pos": "n.",
+        "meaning": "咖啡师"
+      },
+      "register": {
+        "ipa": "/ˈrɛdʒɪstər/",
+        "pos": "n.",
+        "meaning": "收银机"
+      },
+      "distinct": {
+        "ipa": "/dɪˈstɪŋkt/",
+        "pos": "adj.",
+        "meaning": "不同的；清晰的"
+      },
+      "tricky": {
+        "ipa": "/ˈtrɪki/",
+        "pos": "adj.",
+        "meaning": "棘手的"
+      },
+      "skim": {
+        "ipa": "/skɪm/",
+        "pos": "adj.",
+        "meaning": "脱脂的"
+      },
+      "oat": {
+        "ipa": "/oʊt/",
+        "pos": "n.",
+        "meaning": "燕麦"
+      },
+      "almond": {
+        "ipa": "/ˈɑːlmənd/",
+        "pos": "n.",
+        "meaning": "杏仁"
+      },
+      "syrup": {
+        "ipa": "/ˈsɪrəp/",
+        "pos": "n.",
+        "meaning": "糖浆"
+      },
+      "stumble": {
+        "ipa": "/ˈstʌmbəl/",
+        "pos": "v.",
+        "meaning": "结巴；绊倒"
+      },
+      "critic": {
+        "ipa": "/ˈkrɪtɪk/",
+        "pos": "n.",
+        "meaning": "评论家"
+      },
+      "confidence": {
+        "ipa": "/ˈkɑːnfɪdəns/",
+        "pos": "n.",
+        "meaning": "信心"
+      },
+      "caffeine": {
+        "ipa": "/ˈkæfiːn/",
+        "pos": "n.",
+        "meaning": "咖啡因"
+      },
+      "routine": {
+        "ipa": "/ruːˈtiːn/",
+        "pos": "n.",
+        "meaning": "常规；惯例"
+      },
+      "relaxing": {
+        "ipa": "/rɪˈlæksɪŋ/",
+        "pos": "adj.",
+        "meaning": "放松的"
+      },
+      "cozy": {
+        "ipa": "/ˈkoʊzi/",
+        "pos": "adj.",
+        "meaning": "舒适的"
+      },
+      "greet": {
+        "ipa": "/ɡriːt/",
+        "pos": "v.",
+        "meaning": "问候"
+      },
+      "order": {
+        "ipa": "/ˈɔːrdər/",
+        "pos": "n./v.",
+        "meaning": "点单；订单"
+      },
+      "size": {
+        "ipa": "/saɪz/",
+        "pos": "n.",
+        "meaning": "尺寸"
+      },
+      "milk": {
+        "ipa": "/mɪlk/",
+        "pos": "n.",
+        "meaning": "牛奶"
+      },
+      "vanilla": {
+        "ipa": "/vəˈnɪlə/",
+        "pos": "n.",
+        "meaning": "香草"
+      },
+      "menu": {
+        "ipa": "/ˈmɛnjuː/",
+        "pos": "n.",
+        "meaning": "菜单"
+      },
+      "smile": {
+        "ipa": "/smaɪl/",
+        "pos": "v.",
+        "meaning": "微笑"
+      },
+      "secret": {
+        "ipa": "/ˈsiːkrət/",
+        "pos": "n.",
+        "meaning": "秘密"
+      },
+      "cool": {
+        "ipa": "/kuːl/",
+        "pos": "adj.",
+        "meaning": "冷静的；酷的"
+      },
+      "stuff": {
+        "ipa": "/stʌf/",
+        "pos": "n.",
+        "meaning": "东西；事情"
+      },
+      "judge": {
+        "ipa": "/dʒʌdʒ/",
+        "pos": "v.",
+        "meaning": "评价；审判"
+      },
+      "day": {
+        "ipa": "/deɪ/",
+        "pos": "n.",
+        "meaning": "日子"
+      },
+      "morning": {
+        "ipa": "/ˈmɔːrnɪŋ/",
+        "pos": "n.",
+        "meaning": "早晨"
+      },
+      "quiz": {
+        "ipa": "/kwɪz/",
+        "pos": "n.",
+        "meaning": "测验"
+      },
+      "breath": {
+        "ipa": "/brɛθ/",
+        "pos": "n.",
+        "meaning": "呼吸"
+      },
+      "foot": {
+        "ipa": "/fʊt/",
+        "pos": "n.",
+        "meaning": "脚"
+      },
+      "noise": {
+        "ipa": "/nɔɪz/",
+        "pos": "n.",
+        "meaning": "噪音"
+      },
+      "moment": {
+        "ipa": "/ˈmoʊmənt/",
+        "pos": "n.",
+        "meaning": "时刻"
+      },
+      "blank": {
+        "ipa": "/blæŋk/",
+        "pos": "adj.",
+        "meaning": "空白的"
+      },
+      "choice": {
+        "ipa": "/tʃɔɪs/",
+        "pos": "n.",
+        "meaning": "选择"
+      },
+      "cup": {
+        "ipa": "/kʌp/",
+        "pos": "n.",
+        "meaning": "杯"
+      },
+      "coffee": {
+        "ipa": "/ˈkɔːfi/",
+        "pos": "n.",
+        "meaning": "咖啡"
+      },
+      "grande": {
+        "ipa": "/ˈɡrɑːndeɪ/",
+        "pos": "n.",
+        "meaning": "大杯"
+      },
+      "regular": {
+        "ipa": "/ˈrɛɡjələr/",
+        "pos": "adj.",
+        "meaning": "常规的"
+      },
+      "hot": {
+        "ipa": "/hɑːt/",
+        "pos": "adj.",
+        "meaning": "热的"
+      },
+      "iced": {
+        "ipa": "/aɪst/",
+        "pos": "adj.",
+        "meaning": "冰镇的"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "fire off",
+        "ipa": "/ˈfaɪər ɔf/",
+        "meaning": "迅速发出（问题、邮件等）",
+        "tip": "fire的r与off连读为r-off",
+        "exampleEn": "The manager fired off three emails before breakfast.",
+        "exampleZh": "经理在吃早饭前连发了三封电子邮件。"
+      },
+      {
+        "term": "go completely blank",
+        "ipa": "/ɡoʊ kəmˈpliːtli blæŋk/",
+        "meaning": "大脑一片空白",
+        "tip": "completely重音在pli，blank弱化尾音",
+        "exampleEn": "My mind always goes completely blank when I speak in public.",
+        "exampleZh": "我当众讲话时脑子总是完全一片空白。"
+      },
+      {
+        "term": "figure out",
+        "ipa": "/ˈfɪɡjər aʊt/",
+        "meaning": "想通，搞明白",
+        "tip": "er与out连读成raʊt",
+        "exampleEn": "It took me an hour to figure out this new coffee machine.",
+        "exampleZh": "我花了一个小时才弄懂这台新咖啡机。"
+      },
+      {
+        "term": "play it cool",
+        "ipa": "/pleɪ ɪt kuːl/",
+        "meaning": "表现得镇定、若无其事",
+        "tip": "play与it连读为play-it",
+        "exampleEn": "Just play it cool and nobody will notice your mistake.",
+        "exampleZh": "保持镇定，没人会注意到你的错误。"
+      },
+      {
+        "term": "not sweat the small stuff",
+        "ipa": "/nɑt swɛt ðə smɔl stʌf/",
+        "meaning": "别为鸡毛蒜皮的小事焦虑",
+        "tip": "sweat和small重读",
+        "exampleEn": "Life is too short to not sweat the small stuff sometimes, but try to relax.",
+        "exampleZh": "生活有时太短，不必为小事过分焦虑，尽量放松吧。"
+      },
+      {
+        "term": "on the right foot",
+        "ipa": "/ɑːn ðə raɪt fʊt/",
+        "meaning": "有一个好的开端",
+        "tip": "right与foot之间t略微停顿",
+        "exampleEn": "I always like to start my Monday morning on the right foot with a nice walk.",
+        "exampleZh": "我总是喜欢通过散步来让周一的早晨有个美好的开端。"
+      }
+    ],
+    "shadowing": [
+      {
+        "marked": "Walking into a bustling American coffee shop <span class=\"slash\">/</span> can honestly feel a bit overwhelming, <span class=\"slash\">/</span> especially when you are trying to catch up with a friend <span class=\"slash\">/</span> over the noise.",
+        "plain": "Walking into a bustling American coffee shop can honestly feel a bit overwhelming, especially when you are trying to catch up with a friend over the noise."
+      },
+      {
+        "marked": "The secret to playing it cool <span class=\"slash\">/</span> is to keep your order simple <span class=\"slash\">/</span> and not sweat the small stuff.",
+        "plain": "The secret to playing it cool is to keep your order simple and not sweat the small stuff."
+      },
+      {
+        "marked": "So the next time you step up to order, <span class=\"slash\">/</span> take a deep breath and remember <span class=\"slash\">/</span> that everyone is just trying to get their caffeine fix.",
+        "plain": "So the next time you step up to order, take a deep breath and remember that everyone is just trying to get their caffeine fix."
+      }
+    ],
+    "speakingPrompts": [
+      "What is your go-to order when you visit a coffee shop, and do you prefer hot or iced drinks? (分享你常点的咖啡种类以及你更喜欢热饮还是冷饮)",
+      "Have you ever felt nervous or overwhelmed when ordering food or drinks in a foreign language? How did you handle it? (你曾在用外语点餐时感到紧张或不知所措吗？当时是如何应对的？)"
+    ],
+    "voiceLabel": "美式播客女声 · Aoede",
+    "audioUrl": "audio/day-6-article.mp3",
+    "sentenceSpriteUrl": "audio/day-6-sentences.mp3",
+    "sentenceSpriteMap": {
+      "the manager fired off three emails before breakfast.": [
+        0.0,
+        3.39
+      ],
+      "my mind always goes completely blank when i speak in public.": [
+        4.54,
+        7.82
+      ],
+      "it took me an hour to figure out this new coffee machine.": [
+        8.87,
+        11.57
+      ],
+      "just play it cool and nobody will notice your mistake.": [
+        12.49,
+        15.33
+      ],
+      "life is too short to not sweat the small stuff sometimes, but try to relax.": [
+        16.21,
+        20.81
+      ],
+      "i always like to start my monday morning on the right foot with a nice walk.": [
+        21.8,
+        25.36
+      ],
+      "walking into a bustling american coffee shop can honestly feel a bit overwhelming, especially when you are trying to catch up with a friend over the noise.": [
+        26.28,
+        33.87
+      ],
+      "the secret to playing it cool is to keep your order simple and not sweat the small stuff.": [
+        34.82,
+        39.48
+      ],
+      "so the next time you step up to order, take a deep breath and remember that everyone is just trying to get their caffeine fix.": [
+        40.42,
+        47.08
+      ],
+      "i really need to catch up with a friend this weekend.": [
+        47.98,
+        50.27
+      ],
+      "she fires off questions one after another.": [
+        51.24,
+        53.67
+      ],
+      "my mind goes completely blank during interviews.": [
+        54.56,
+        57.03
+      ],
+      "let's figure out what to eat for dinner.": [
+        57.92,
+        59.59
+      ],
+      "the milk debate in our office gets intense.": [
+        60.47,
+        63.04
+      ],
+      "just point at whatever you like.": [
+        63.84,
+        65.43
+      ],
+      "try to play it cool when you meet them.": [
+        66.28,
+        67.92
+      ],
+      "relax and do not sweat the small stuff.": [
+        68.83,
+        71.15
+      ],
+      "it is normal to stumble over your words.": [
+        71.91,
+        73.99
+      ],
+      "at the end of the day, health is what matters.": [
+        74.82,
+        77.27
+      ],
+      "my morning routine includes a long walk.": [
+        78.05,
+        80.18
+      ],
+      "this meeting felt like a high-stakes pop quiz.": [
+        80.96,
+        83.93
+      ]
+    },
+    "phraseSpriteUrl": "audio/day-6-phrases.mp3",
+    "phraseSpriteMap": {
+      "fire off": [
+        0.0,
+        1.12
+      ],
+      "go completely blank": [
+        2.01,
+        3.56
+      ],
+      "figure out": [
+        4.51,
+        5.29
+      ],
+      "play it cool": [
+        6.21,
+        7.0
+      ],
+      "not sweat the small stuff": [
+        7.93,
+        9.46
+      ],
+      "on the right foot": [
+        10.41,
+        11.33
+      ],
+      "catch up with a friend": [
+        12.26,
+        13.39
+      ],
+      "fires off": [
+        14.34,
+        15.16
+      ],
+      "goes completely blank": [
+        16.12,
+        17.65
+      ],
+      "the milk debate": [
+        18.59,
+        19.52
+      ],
+      "point at": [
+        20.42,
+        21.1
+      ],
+      "stumble over their words": [
+        21.99,
+        23.49
+      ],
+      "at the end of the day": [
+        24.36,
+        25.42
+      ],
+      "morning routine": [
+        26.24,
+        27.18
+      ],
+      "high-stakes pop quiz": [
+        27.99,
+        29.65
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-day-5",
     "dayNumber": 5,
     "date": "2026-12-27",
