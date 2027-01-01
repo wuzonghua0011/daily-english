@@ -1,5 +1,579 @@
 [
   {
+    "id": "2027-01-01-day-7",
+    "dayNumber": 7,
+    "date": "2027-01-01",
+    "category": "旅行见闻 · Travel Stories",
+    "title": "Surviving Your First Long-Haul Flight Like a Pro",
+    "subtitle": "告别十几个小时跨国长途飞机的疲惫，掌握资深旅行达人的舒适飞行秘诀。",
+    "wordCount": 260,
+    "paragraphs": [
+      {
+        "en": "Let's be honest, stepping onto a long-haul flight can feel a bit overwhelming at first. You look down the endless aisle, realizing you are going to be trapped in a metal tube for the next fourteen hours. But seasoned travelers know that surviving a massive time-zone jump is all about preparation and mindset. Instead of dreading the journey, you can actually turn it into a surprisingly cozy part of your overseas vacation.",
+        "zh": "老实说，踏上长途飞机的瞬间最初总让人觉得有些压力山大。看着一眼望不到头的机舱过道，你意识到自己接下来的十四个小时都要被困在一个金属管里。但经验丰富的旅行者知道，应对巨大的时差跨越全靠准备和心态。与其对旅程感到恐惧，不如把它变成你海外假期中出奇舒适的一部分。"
+      },
+      {
+        "en": "First things first, your carry-on bag is your absolute best friend. Never check in your essential comfort items like noise-canceling headphones, a plush eye mask, and a refillable water bottle. Cabin air is notoriously dry, so staying hydrated is an absolute game-changer. Also, dressing in loose, breathable layers helps you adapt quickly as the cabin temperature shifts wildly from freezing to stuffy.",
+        "zh": "首先，随身行李绝对是你的最佳拍档。千万不要把必备的舒适物品托运，比如降噪耳机、毛绒眼罩和可循环使用的水壶。客舱空气出了名的干燥，因此保持水分绝对是改变局面的关键。此外，穿着宽松透气的多层衣物能帮你迅速适应客舱温度从极冷到闷热的剧烈变化。"
+      },
+      {
+        "en": "When it comes to entertainment, don't rely solely on the seatback screen. Sure, catching up on the latest Hollywood blockbusters is great, but downloading your favorite American podcasts or a comedy special ahead of time gives you total control. When you want to disconnect, pop in those earplugs, lean your neck pillow against the window, and just let the drone of the jet engines lull you to sleep.",
+        "zh": "说到娱乐，不要完全依赖座椅靠背的屏幕。当然，追几部最新的好莱坞大片很棒，但提前下载你最喜欢的美国播客或喜剧专场能让你拥有完全的自主权。当你想要与世隔绝时，戴上耳塞，把颈枕靠在窗户上，让喷气式发动机的轰鸣声哄你入睡。"
+      },
+      {
+        "en": "Finally, remember to stretch your legs every now and then. Taking a quick walk down the aisle keeps the blood flowing and prevents that groggy stiffness upon landing. By the time the pilot announces your final descent, you won't just be surviving—you will step off the plane feeling surprisingly refreshed and ready to conquer your brand new destination.",
+        "zh": "最后，记得时不时伸展一下双腿。在过道里快步走一走能促进血液循环，防止着陆时那种昏昏沉沉的僵硬感。等到机长广播宣布最后降落时，你不仅能轻松应对——而且走下飞机时会感到意外的清爽，随时准备好征服你的全新目的地。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "Let's be honest",
+        "ipa": "/ˈlets bi ˈɑːnɪst/",
+        "pos": "习惯用语",
+        "meaning": "说实话 / 老实说",
+        "tip": "Let's与be连读，honest弱读。",
+        "example": "Let's be honest, nobody likes waking up at 5 AM."
+      },
+      {
+        "text": "a bit overwhelming",
+        "ipa": "/ə bɪt ˌoʊvərˈwelmɪŋ/",
+        "pos": "形容词短语",
+        "meaning": "有点令人应接不暇",
+        "tip": "bit与overwhelming连读。",
+        "example": "The big city can feel a bit overwhelming at first."
+      },
+      {
+        "text": "metal tube",
+        "ipa": "/ˈmetl tuːb/",
+        "pos": "名词短语",
+        "meaning": "金属管（常指飞机机身）",
+        "tip": "metal中的t作闪音处理。",
+        "example": "I can't believe we travel across oceans inside a metal tube."
+      },
+      {
+        "text": "time-zone jump",
+        "ipa": "/ˈtaɪm zoʊn dʒʌmp/",
+        "pos": "名词短语",
+        "meaning": "时区跨越",
+        "tip": "time和zone之间略作停顿。",
+        "example": "A major time-zone jump always messes up my sleep."
+      },
+      {
+        "text": "First things first",
+        "ipa": "/ˈfɜːrst θɪŋz fɜːrst/",
+        "pos": "习惯用语",
+        "meaning": "首先 / 首要的事情",
+        "tip": "注意th的咬舌发音与连读。",
+        "example": "First things first, let's grab a cup of coffee."
+      },
+      {
+        "text": "noise-canceling headphones",
+        "ipa": "/nɔɪz ˈkænsəlɪŋ ˈhedfoʊnz/",
+        "pos": "名词短语",
+        "meaning": "降噪耳机",
+        "tip": "canceling重音在第一音节。",
+        "example": "Noise-canceling headphones are essential for long flights."
+      },
+      {
+        "text": "game-changer",
+        "ipa": "/ˈɡeɪm tʃeɪndʒər/",
+        "pos": "名词短语",
+        "meaning": "改变游戏规则的事物 / 关键要素",
+        "tip": "game和changer重音相当。",
+        "example": "Buying a good travel pillow was a total game-changer."
+      },
+      {
+        "text": "seatback screen",
+        "ipa": "/ˈsiːtbæk skriːn/",
+        "pos": "名词短语",
+        "meaning": "座椅靠背屏幕",
+        "tip": "seatback的t爆破音弱化。",
+        "example": "The seatback screen had a great selection of movies."
+      },
+      {
+        "text": "earplugs",
+        "ipa": "/ˈɪrplʌɡz/",
+        "pos": "名词",
+        "meaning": "耳塞",
+        "tip": "ear与plugs合成一个复合词重音在前。",
+        "example": "Put in your earplugs to block out crying babies."
+      },
+      {
+        "text": "neck pillow",
+        "ipa": "/ˈnek ˌpɪloʊ/",
+        "pos": "名词短语",
+        "meaning": "颈枕",
+        "tip": "neck与pillow自然连读。",
+        "example": "My neck pillow saved me from severe neck pain."
+      },
+      {
+        "text": "final descent",
+        "ipa": "/ˈfaɪnl dɪˈsent/",
+        "pos": "名词短语",
+        "meaning": "最后降落阶段",
+        "tip": "final的l音清晰。",
+        "example": "The flight attendant told us we were on final descent."
+      }
+    ],
+    "vocab": {
+      "honest": {
+        "ipa": "/ˈɑːnɪst/",
+        "pos": "adj.",
+        "meaning": "诚实的"
+      },
+      "stepping": {
+        "ipa": "/ˈstepɪŋ/",
+        "pos": "v.",
+        "meaning": "跨入，踩"
+      },
+      "overwhelming": {
+        "ipa": "/ˌoʊvərˈwelmɪŋ/",
+        "pos": "adj.",
+        "meaning": "压倒性的"
+      },
+      "endless": {
+        "ipa": "/ˈendləs/",
+        "pos": "adj.",
+        "meaning": "无休止的"
+      },
+      "aisle": {
+        "ipa": "/aɪl/",
+        "pos": "n.",
+        "meaning": "过道，通道"
+      },
+      "trapped": {
+        "ipa": "/træpt/",
+        "pos": "adj.",
+        "meaning": "被困住的"
+      },
+      "seasoned": {
+        "ipa": "/ˈsiːznd/",
+        "pos": "adj.",
+        "meaning": "经验丰富的"
+      },
+      "mindset": {
+        "ipa": "/ˈmaɪndset/",
+        "pos": "n.",
+        "meaning": "心态，思维模式"
+      },
+      "dreading": {
+        "ipa": "/ˈdredɪŋ/",
+        "pos": "v.",
+        "meaning": "害怕，担忧"
+      },
+      "surprisingly": {
+        "ipa": "/sərˈpraɪzɪŋli/",
+        "pos": "adv.",
+        "meaning": "出人意料地"
+      },
+      "cozy": {
+        "ipa": "/ˈkoʊzi/",
+        "pos": "adj.",
+        "meaning": "舒适的，温暖的"
+      },
+      "vacation": {
+        "ipa": "/veɪˈkeɪʃn/",
+        "pos": "n.",
+        "meaning": "假期"
+      },
+      "essential": {
+        "ipa": "/ɪˈsenʃl/",
+        "pos": "adj.",
+        "meaning": "必不可少的"
+      },
+      "plush": {
+        "ipa": "/plʌʃ/",
+        "pos": "adj.",
+        "meaning": "毛绒的，奢华的"
+      },
+      "refillable": {
+        "ipa": "/ˌriːˈfɪləbl/",
+        "pos": "adj.",
+        "meaning": "可重新加满的"
+      },
+      "cabin": {
+        "ipa": "/ˈkæbɪn/",
+        "pos": "n.",
+        "meaning": "机舱，客舱"
+      },
+      "notoriously": {
+        "ipa": "/noʊˈtɔːriəsli/",
+        "pos": "adv.",
+        "meaning": "臭名昭著地，众所周知地"
+      },
+      "hydrated": {
+        "ipa": "/ˈhaɪdreɪtɪd/",
+        "pos": "adj.",
+        "meaning": "保持水分的"
+      },
+      "breathable": {
+        "ipa": "/ˈbriːðəbl/",
+        "pos": "adj.",
+        "meaning": "透气的"
+      },
+      "shifts": {
+        "ipa": "/ʃɪfts/",
+        "pos": "v.",
+        "meaning": "转移，改变"
+      },
+      "freezing": {
+        "ipa": "/ˈfriːzɪŋ/",
+        "pos": "adj.",
+        "meaning": "极冷的"
+      },
+      "stuffy": {
+        "ipa": "/ˈstʌfi/",
+        "pos": "adj.",
+        "meaning": "闷热的，不透气的"
+      },
+      "solely": {
+        "ipa": "/ˈsoʊli/",
+        "pos": "adv.",
+        "meaning": "仅仅，唯独"
+      },
+      "blockbusters": {
+        "ipa": "/ˈblɑːkbʌstərz/",
+        "pos": "n.",
+        "meaning": "卖座大片"
+      },
+      "podcasts": {
+        "ipa": "/ˈpɑːdkæsts/",
+        "pos": "n.",
+        "meaning": "播客"
+      },
+      "comedy": {
+        "ipa": "/ˈkɑːmədi/",
+        "pos": "n.",
+        "meaning": "喜剧"
+      },
+      "disconnect": {
+        "ipa": "/ˌdɪskəˈnekt/",
+        "pos": "v.",
+        "meaning": "断开连接，与外界隔离"
+      },
+      "drone": {
+        "ipa": "/droʊn/",
+        "pos": "n.",
+        "meaning": "单调的嗡嗡声"
+      },
+      "engines": {
+        "ipa": "/ˈendʒɪnz/",
+        "pos": "n.",
+        "meaning": "发动机，引擎"
+      },
+      "lull": {
+        "ipa": "/lʌl/",
+        "pos": "v.",
+        "meaning": "使平静，哄睡"
+      },
+      "stretch": {
+        "ipa": "/stretʃ/",
+        "pos": "v.",
+        "meaning": "伸展，舒展"
+      },
+      "groggy": {
+        "ipa": "/ˈɡrɑːɡi/",
+        "pos": "adj.",
+        "meaning": "头脑昏沉的"
+      },
+      "stiffness": {
+        "ipa": "/ˈstɪfnəs/",
+        "pos": "n.",
+        "meaning": "僵硬"
+      },
+      "landing": {
+        "ipa": "/ˈlændɪŋ/",
+        "pos": "n.",
+        "meaning": "着陆，落地"
+      },
+      "announces": {
+        "ipa": "/əˈnaʊnsɪz/",
+        "pos": "v.",
+        "meaning": "宣布，广播"
+      },
+      "refreshed": {
+        "ipa": "/rɪˈfreʃt/",
+        "pos": "adj.",
+        "meaning": "精神焕发的"
+      },
+      "conquer": {
+        "ipa": "/ˈkɑːŋkər/",
+        "pos": "v.",
+        "meaning": "征服，克服"
+      },
+      "destination": {
+        "ipa": "/ˌdestɪˈneɪʃn/",
+        "pos": "n.",
+        "meaning": "目的地"
+      },
+      "journey": {
+        "ipa": "/ˈdʒɜːrni/",
+        "pos": "n.",
+        "meaning": "旅程"
+      },
+      "mind": {
+        "ipa": "/maɪnd/",
+        "pos": "n.",
+        "meaning": "心智，思维"
+      },
+      "water": {
+        "ipa": "/ˈwɔːtər/",
+        "pos": "n.",
+        "meaning": "水"
+      },
+      "bottle": {
+        "ipa": "/ˈbɑːtl/",
+        "pos": "n.",
+        "meaning": "瓶子"
+      },
+      "layers": {
+        "ipa": "/ˈleɪərz/",
+        "pos": "n.",
+        "meaning": "层，衣物层"
+      },
+      "screen": {
+        "ipa": "/skriːn/",
+        "pos": "n.",
+        "meaning": "屏幕"
+      },
+      "window": {
+        "ipa": "/ˈwɪndoʊ/",
+        "pos": "n.",
+        "meaning": "窗户"
+      },
+      "sleep": {
+        "ipa": "/sliːp/",
+        "pos": "n./v.",
+        "meaning": "睡眠"
+      },
+      "plane": {
+        "ipa": "/pleɪn/",
+        "pos": "n.",
+        "meaning": "飞机"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "step onto",
+        "ipa": "/step ˈɑːntu/",
+        "meaning": "跨入 / 踏上",
+        "tip": "step与onto连读，onto弱读为/ɑːntə/。",
+        "exampleEn": "Stepping onto a long-haul flight can feel overwhelming.",
+        "exampleZh": "踏上长途航班有时会让人觉得应接不暇。"
+      },
+      {
+        "term": "all about",
+        "ipa": "/ɔːl əˈbaʊt/",
+        "meaning": "全在于 / 核心是",
+        "tip": "all和about连读为/ɔːləˈbaʊt/。",
+        "exampleEn": "Surviving long flights is all about preparation.",
+        "exampleZh": "熬过长途飞行全在于做好准备。"
+      },
+      {
+        "term": "First things first",
+        "ipa": "/ˈfɜːrst θɪŋz fɜːrst/",
+        "meaning": "首要任务是 / 首先",
+        "tip": "注意th的发音，保持语调轻快。",
+        "exampleEn": "First things first, keep your carry-on organized.",
+        "exampleZh": "首先，要把随身行李收拾好。"
+      },
+      {
+        "term": "stay hydrated",
+        "ipa": "/steɪ ˈhaɪdreɪtɪd/",
+        "meaning": "保持水分",
+        "tip": "stay后稍作停顿，emphasize hydrated。",
+        "exampleEn": "Drinking water helps you stay hydrated in the air.",
+        "exampleZh": "在空中多喝水能帮你保持身体水分。"
+      },
+      {
+        "term": "catch up on",
+        "ipa": "/kætʃ ʌp ɑːn/",
+        "meaning": "补上 / 补做（落下的功课或娱乐）",
+        "tip": "catch与up连读，up与on连读。",
+        "exampleEn": "You can catch up on your favorite movies during the flight.",
+        "exampleZh": "你可以在飞行期间补看你最喜欢的电影。"
+      },
+      {
+        "term": "every now and then",
+        "ipa": "/ˈevri naʊ ænd ðen/",
+        "meaning": "偶尔 / 有时",
+        "tip": "and弱读为/ən/，连读自然。",
+        "exampleEn": "Remember to walk around the cabin every now and then.",
+        "exampleZh": "记得偶尔在客舱里四处走动一下。"
+      }
+    ],
+    "shadowing": [
+      {
+        "marked": "Seasoned travelers <span class=\"slash\">/</span> know that surviving a massive time-zone jump <span class=\"slash\">/</span> is all about preparation <span class=\"slash\">/</span> and mindset.",
+        "plain": "Seasoned travelers know that surviving a massive time-zone jump is all about preparation and mindset."
+      },
+      {
+        "marked": "Cabin air is <span class=\"slash\">/</span> notoriously dry, <span class=\"slash\">/</span> so staying hydrated <span class=\"slash\">/</span> is an absolute game-changer.",
+        "plain": "Cabin air is notoriously dry, so staying hydrated is an absolute game-changer."
+      },
+      {
+        "marked": "By the time the pilot announces <span class=\"slash\">/</span> your final descent, <span class=\"slash\">/</span> you won't just be surviving— <span class=\"slash\">/</span> you will step off the plane feeling surprisingly refreshed.",
+        "plain": "By the time the pilot announces your final descent, you won't just be surviving—you will step off the plane feeling surprisingly refreshed."
+      }
+    ],
+    "speakingPrompts": [
+      "What is your biggest fear or challenge when taking a very long flight, and how do you usually cope with it? (分享你坐长途飞机时最怕遇到什么，平时怎么应对)",
+      "If you could pack only three absolute must-have items in your carry-on bag for a 14-hour flight, what would they be and why? (如果在14小时的飞行中随身只能带三样必备物品，你会选什么？为什么？)"
+    ],
+    "voiceLabel": "美式播客男声 · Puck",
+    "audioUrl": "audio/day-7-article.mp3",
+    "sentenceSpriteUrl": "audio/day-7-sentences.mp3",
+    "sentenceSpriteMap": {
+      "stepping onto a long-haul flight can feel overwhelming.": [
+        0.0,
+        3.77
+      ],
+      "surviving long flights is all about preparation.": [
+        4.65,
+        7.98
+      ],
+      "first things first, keep your carry-on organized.": [
+        8.89,
+        11.69
+      ],
+      "drinking water helps you stay hydrated in the air.": [
+        12.52,
+        15.16
+      ],
+      "you can catch up on your favorite movies during the flight.": [
+        15.95,
+        18.41
+      ],
+      "remember to walk around the cabin every now and then.": [
+        19.32,
+        22.17
+      ],
+      "seasoned travelers know that surviving a massive time-zone jump is all about preparation and mindset.": [
+        23.11,
+        28.91
+      ],
+      "cabin air is notoriously dry, so staying hydrated is an absolute game-changer.": [
+        29.79,
+        34.79
+      ],
+      "by the time the pilot announces your final descent, you won't just be surviving—you will step off the plane feeling surprisingly refreshed.": [
+        35.68,
+        42.89
+      ],
+      "let's be honest, nobody likes waking up at 5 am.": [
+        43.8,
+        46.75
+      ],
+      "the big city can feel a bit overwhelming at first.": [
+        47.57,
+        50.32
+      ],
+      "i can't believe we travel across oceans inside a metal tube.": [
+        51.04,
+        54.39
+      ],
+      "a major time-zone jump always messes up my sleep.": [
+        55.2,
+        58.07
+      ],
+      "first things first, let's grab a cup of coffee.": [
+        58.95,
+        61.18
+      ],
+      "noise-canceling headphones are essential for long flights.": [
+        62.0,
+        65.0
+      ],
+      "buying a good travel pillow was a total game-changer.": [
+        65.59,
+        68.31
+      ],
+      "the seatback screen had a great selection of movies.": [
+        69.0,
+        71.59
+      ],
+      "put in your earplugs to block out crying babies.": [
+        72.21,
+        74.66
+      ],
+      "my neck pillow saved me from severe neck pain.": [
+        75.36,
+        77.88
+      ],
+      "the flight attendant told us we were on final descent.": [
+        78.51,
+        81.21
+      ]
+    },
+    "phraseSpriteUrl": "audio/day-7-phrases.mp3",
+    "phraseSpriteMap": {
+      "step onto": [
+        0.0,
+        1.47
+      ],
+      "all about": [
+        2.77,
+        3.74
+      ],
+      "first things first": [
+        5.13,
+        6.58
+      ],
+      "stay hydrated": [
+        7.8,
+        9.03
+      ],
+      "catch up on": [
+        10.27,
+        11.33
+      ],
+      "every now and then": [
+        12.57,
+        13.72
+      ],
+      "let's be honest": [
+        14.95,
+        16.1
+      ],
+      "a bit overwhelming": [
+        17.22,
+        18.55
+      ],
+      "metal tube": [
+        19.72,
+        20.74
+      ],
+      "time-zone jump": [
+        21.95,
+        23.1
+      ],
+      "noise-canceling headphones": [
+        24.27,
+        26.07
+      ],
+      "game-changer": [
+        27.27,
+        28.2
+      ],
+      "seatback screen": [
+        29.33,
+        30.56
+      ],
+      "earplugs": [
+        31.81,
+        32.61
+      ],
+      "neck pillow": [
+        33.78,
+        34.59
+      ],
+      "final descent": [
+        35.68,
+        36.77
+      ]
+    }
+  },
+  {
     "id": "2026-12-29-day-6",
     "dayNumber": 6,
     "date": "2026-12-29",
