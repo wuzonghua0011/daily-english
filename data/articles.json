@@ -1,5 +1,476 @@
 [
   {
+    "id": "2027-01-02-day-8",
+    "dayNumber": 8,
+    "date": "2027-01-02",
+    "category": "美剧与流行文化 · Pop Culture",
+    "title": "Decoding the Unspoken Language of American Sitcoms",
+    "subtitle": "听懂美式情景喜剧的潜台词，彻底摆脱字幕束缚",
+    "wordCount": 315,
+    "paragraphs": [
+      {
+        "en": "Have you ever wondered why jokes in your favorite American sitcoms sometimes fly right over your head even when you understand every single word? The secret usually lies not in the vocabulary, but in the rhythm of the delivery and the cultural references hidden in plain sight. American comedy relies heavily on ironic understatement and deadpan delivery, which means characters often say the exact opposite of what they actually feel. If you only focus on the literal meaning, you are bound to miss the punchline entirely.",
+        "zh": "你有没有想过，为什么你最喜欢的美剧里的笑话，有时即使每个单词都听懂了，你还是get不到笑点？秘密通常不在于词汇量，而在于说话的节奏以及隐藏在显眼处的文化梗。美式喜剧极度依赖讽刺性的含蓄表达和面无表情的冷幽默，这意味着角色经常说出与他们真实感受完全相反的话。如果你只关注字面意思，注定会完全错过包袱。"
+      },
+      {
+        "en": "To start watching without subtitles, you need to tune your ear to the way native speakers throw away throwaway lines. These are quick, mumbled comments tossed off at the end of a sentence that carry most of the situational humor. Screenwriters use them to flesh out character quirks without slowing down the pacing of the scene. When you catch these subtle throwaway lines, you start experiencing the show the way local audiences do, feeling the comedic timing rather than just translating words in your head.",
+        "zh": "要想开始不带字幕观看，你需要把耳朵调谐到母语者一带而过随口抛出台词的方式。这些是句子末尾快速咕哝、随性抛出的评论，承载了大部分的情境幽默。编剧用它们来丰满角色的怪癖，而不会拖慢场景的节奏。当你捕捉到这些微妙的随性台词时，你开始以当地观众的方式体验节目，去感受喜剧的时机，而不是在脑海里单纯地翻译单词。"
+      },
+      {
+        "en": "Another major hurdle for learners is getting used to the rapid-fire banter and overlapping dialogue typical of workplace comedies or family shows. Characters interrupt each other, finish each other's sentences, and drop pop culture references at lightning speed. Instead of panicking and pausing the video, try to lean into the chaos. Focus on the emotional tone of the argument or the playful teasing rather than trying to decode every single syllable.",
+        "zh": "学习者的另一个主要障碍是适应职场喜剧或家庭剧中典型的疾风骤雨般的俏皮话和重叠对话。角色们互相打断、帮对方把话说完，并以闪电般的速度抛出流行文化梗。与其惊慌失措地暂停视频，不如试着去顺应这种混乱。关注争论的情感基调或好玩的调侃，而不是试图解码每一个音节。"
+      },
+      {
+        "en": "Ultimately, bridging the gap between classroom English and authentic TV dialogue takes consistent, active listening. Pick one short clip from a show you love and rewatch it three times. The first time, just enjoy the vibe. The second time, listen for the comedic beats. By the third time, you will be amazed at how much more naturally the language flows into your brain. Soon enough, those subtitles will become completely unnecessary training wheels.",
+        "zh": "归根结底，弥合课堂英语与地道电视对话之间的鸿沟需要持续、积极的倾听。从你喜爱的节目中挑选一个简短的片段并重看三遍。第一遍，尽情享受氛围。第二遍，听听喜剧的节奏。到了第三遍，你会惊讶于语言流入大脑的自然程度。很快，那些字幕就会成为完全多余的辅助轮。"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "fly right over your head",
+        "ipa": "/flaɪ raɪt ˈoʊvər jʊər hɛd/",
+        "pos": "动词短语",
+        "meaning": "完全没听懂，没理解",
+        "tip": "right与over连读，head弱读",
+        "example": "The joke completely flew right over my head."
+      },
+      {
+        "text": "in plain sight",
+        "ipa": "/ɪn pleɪn saɪt/",
+        "pos": "介词短语",
+        "meaning": "在显眼处，藏在眼皮底下",
+        "tip": "plain与sight重读",
+        "example": "The answer was hidden in plain sight."
+      },
+      {
+        "text": "say the exact opposite",
+        "ipa": "/seɪ ði ɪɡˈzækt ˈɑpəzɪt/",
+        "pos": "动词短语",
+        "meaning": "说出完全相反的话",
+        "tip": "the与exact连读",
+        "example": "He tends to say the exact opposite of what he means."
+      },
+      {
+        "text": "tune your ear",
+        "ipa": "/tun jʊər ɪr/",
+        "pos": "动词短语",
+        "meaning": "训练你的耳朵（适应声音）",
+        "tip": "tune与your连读成 /tʃun jər/",
+        "example": "It takes time to tune your ear to fast native speech."
+      },
+      {
+        "text": "tossed off",
+        "ipa": "/tɔst ɔf/",
+        "pos": "动词短语",
+        "meaning": "随口说出，草草完成",
+        "tip": "tossed与off连读",
+        "example": "That was just a casual comment tossed off in the middle of the chat."
+      },
+      {
+        "text": "flesh out",
+        "ipa": "/flɛʃ aʊt/",
+        "pos": "动词短语",
+        "meaning": "充实，使丰满",
+        "tip": "sh与ou连读",
+        "example": "We need to flesh out the main character's backstory."
+      },
+      {
+        "text": "rapid-fire banter",
+        "ipa": "/ˈræpɪd ˈfaɪər ˈbæntər/",
+        "pos": "名词短语",
+        "meaning": "疾风骤雨般的俏皮对话",
+        "tip": "fire与banter之间注意连读",
+        "example": "The sitcom is famous for its rapid-fire banter."
+      },
+      {
+        "text": "overlapping dialogue",
+        "ipa": "/ˌoʊvərˈlæpɪŋ ˈdaɪəˌlɔɡ/",
+        "pos": "名词短语",
+        "meaning": "重叠对话，插话",
+        "tip": "overlapping重音在第二个音节",
+        "example": "Real conversations often feature a lot of overlapping dialogue."
+      },
+      {
+        "text": "lightning speed",
+        "ipa": "/ˈlaɪtnɪŋ spid/",
+        "pos": "名词短语",
+        "meaning": "闪电般的速度",
+        "tip": "lightning重音在前",
+        "example": "Information travels at lightning speed nowadays."
+      },
+      {
+        "text": "lean into",
+        "ipa": "/lin ˈɪntu/",
+        "pos": "动词短语",
+        "meaning": "顺应，积极面对（困难或混乱）",
+        "tip": "lean与into连读",
+        "example": "When things get chaotic, just lean into it."
+      },
+      {
+        "text": "bridging the gap",
+        "ipa": "/ˈbrɪdʒɪŋ ðə ɡæp/",
+        "pos": "动词短语",
+        "meaning": "弥合差距",
+        "tip": "the弱读为 /ðə/",
+        "example": "This podcast is great for bridging the gap between textbook and real English."
+      },
+      {
+        "text": "training wheels",
+        "ipa": "/ˈtreɪnɪŋ wilz/",
+        "pos": "名词短语",
+        "meaning": "（自行车的）辅助轮，比喻过渡工具",
+        "tip": "training与wheels重读",
+        "example": "It's time to take off the training wheels and try speaking freely."
+      }
+    ],
+    "vocab": {
+      "sitcom": {
+        "ipa": "/ˈsɪtˌkɑm/",
+        "pos": "n.",
+        "meaning": "情景喜剧"
+      },
+      "vocabulary": {
+        "ipa": "/voʊˈkæbjəˌlɛri/",
+        "pos": "n.",
+        "meaning": "词汇"
+      },
+      "rhythm": {
+        "ipa": "/ˈrɪðəm/",
+        "pos": "n.",
+        "meaning": "节奏"
+      },
+      "delivery": {
+        "ipa": "/dɪˈlɪvəri/",
+        "pos": "n.",
+        "meaning": "表达方式，抛包袱的方式"
+      },
+      "ironic": {
+        "ipa": "/aɪˈrɑnɪk/",
+        "pos": "adj.",
+        "meaning": "讽刺的"
+      },
+      "understatement": {
+        "ipa": "/ˈʌndərˌsteɪtmənt/",
+        "pos": "n.",
+        "meaning": "含蓄陈述，保守说法"
+      },
+      "deadpan": {
+        "ipa": "/ˈdɛdˌpæn/",
+        "pos": "adj.",
+        "meaning": "面无表情的，冷幽默的"
+      },
+      "literal": {
+        "ipa": "/ˈlɪtərəl/",
+        "pos": "adj.",
+        "meaning": "字面的，逐字的"
+      },
+      "punchline": {
+        "ipa": "/ˈpʌntʃˌlaɪn/",
+        "pos": "n.",
+        "meaning": "笑话的包袱，笑点"
+      },
+      "subtitles": {
+        "ipa": "/ˈsʌbˌtaɪtəlz/",
+        "pos": "n.",
+        "meaning": "字幕"
+      },
+      "mumbled": {
+        "ipa": "/ˈmʌmbəld/",
+        "pos": "adj.",
+        "meaning": "含糊不清的，咕哝的"
+      },
+      "situational": {
+        "ipa": "/ˌsɪtʃuˈeɪʃənəl/",
+        "pos": "adj.",
+        "meaning": "情境的"
+      },
+      "screenwriter": {
+        "ipa": "/ˈskrinˌraɪtər/",
+        "pos": "n.",
+        "meaning": "编剧，电影剧作家"
+      },
+      "quirk": {
+        "ipa": "/kwɜrk/",
+        "pos": "n.",
+        "meaning": "怪癖，奇特之处"
+      },
+      "pacing": {
+        "ipa": "/ˈpeɪsɪŋ/",
+        "pos": "n.",
+        "meaning": "节奏，步伐"
+      },
+      "subtle": {
+        "ipa": "/ˈsʌtəl/",
+        "pos": "adj.",
+        "meaning": "微妙的，精妙的"
+      },
+      "comedic": {
+        "ipa": "/kəˈmɛdɪk/",
+        "pos": "adj.",
+        "meaning": "喜剧的"
+      },
+      "hurdle": {
+        "ipa": "/ˈhɜrdəl/",
+        "pos": "n.",
+        "meaning": "障碍，栏"
+      },
+      "banter": {
+        "ipa": "/ˈbæntər/",
+        "pos": "n.",
+        "meaning": "戏谑，俏皮逗趣"
+      },
+      "interrupt": {
+        "ipa": "/ˌɪntəˈrʌpt/",
+        "pos": "v.",
+        "meaning": "打断，插话"
+      },
+      "syllable": {
+        "ipa": "/ˈsɪləbəl/",
+        "pos": "n.",
+        "meaning": "音节"
+      },
+      "authentic": {
+        "ipa": "/ɔˈθɛntɪk/",
+        "pos": "adj.",
+        "meaning": "地道的，真实的"
+      },
+      "vibe": {
+        "ipa": "/vaɪb/",
+        "pos": "n.",
+        "meaning": "氛围，气场"
+      },
+      "unnecessary": {
+        "ipa": "/ʌnˈnɛsəˌsɛri/",
+        "pos": "adj.",
+        "meaning": "不必要的"
+      }
+    },
+    "keyExpressions": [
+      {
+        "term": "fly over someone's head",
+        "ipa": "/flaɪ ˈoʊvər ˈsʌmwʌnz hɛd/",
+        "meaning": "完全听不懂，理解不了",
+        "tip": "someone's可用具体代词替换，over与head重读",
+        "exampleEn": "Most of the political jokes in the show flew right over my head.",
+        "exampleZh": "剧中大部分政治笑话我完全没听懂。"
+      },
+      {
+        "term": "in plain sight",
+        "ipa": "/ɪn pleɪn saɪt/",
+        "meaning": "显而易见，藏在眼皮底下",
+        "tip": "in弱读，plain和sight清晰发音",
+        "exampleEn": "The clues were right there in plain sight the whole time.",
+        "exampleZh": "线索一直都在眼皮底下显眼处放着。"
+      },
+      {
+        "term": "throw away a line",
+        "ipa": "/θroʊ əˈweɪ ə laɪn/",
+        "meaning": "随口带过一句台词（常带幽默效果）",
+        "tip": "away与a连读，line声调微降",
+        "exampleEn": "He loves to throw away funny lines at the end of every scene.",
+        "exampleZh": "他喜欢在每个场景结尾随口抛出一句搞笑台词。"
+      },
+      {
+        "term": "flesh out",
+        "ipa": "/flɛʃ aʊt/",
+        "meaning": "充实，使具体化",
+        "tip": "sh与ou连读为 /ʃaʊt/",
+        "exampleEn": "We need another scene to flesh out this character's motivation.",
+        "exampleZh": "我们需要另一个场景来充实这个角色的动机。"
+      },
+      {
+        "term": "lean into something",
+        "ipa": "/lin ˈɪntu ˈsʌmθɪŋ/",
+        "meaning": "顺应、坦然接受并投入某种情境",
+        "tip": "lean into连读，into弱读",
+        "exampleEn": "Instead of fighting the awkward silence, she decided to lean into it.",
+        "exampleZh": "她没有去打破尴尬的沉默，而是决定顺其自然。"
+      },
+      {
+        "term": "bridge the gap",
+        "ipa": "/brɪdʒ ðə ɡæp/",
+        "meaning": "弥合差距，搭起桥梁",
+        "tip": "the弱读，gap爆破音清晰",
+        "exampleEn": "This advanced listening course helps bridge the gap to native speed.",
+        "exampleZh": "这门高级听力课有助于缩小与母语语速的差距。"
+      }
+    ],
+    "shadowing": [
+      {
+        "marked": "American comedy <span class=\"slash\">/</span> relies heavily on ironic understatement <span class=\"slash\">/</span> and deadpan delivery, <span class=\"slash\">/</span> which means characters often say <span class=\"slash\">/</span> the exact opposite <span class=\"slash\">/</span> of what they actually feel.",
+        "plain": "American comedy relies heavily on ironic understatement and deadpan delivery, which means characters often say the exact opposite of what they actually feel."
+      },
+      {
+        "marked": "When you catch <span class=\"slash\">/</span> these subtle throwaway lines, <span class=\"slash\">/</span> you start experiencing the show <span class=\"slash\">/</span> the way local audiences do, <span class=\"slash\">/</span> feeling the comedic timing <span class=\"slash\">/</span> rather than just translating words <span class=\"slash\">/</span> in your head.",
+        "plain": "When you catch these subtle throwaway lines, you start experiencing the show the way local audiences do, feeling the comedic timing rather than just translating words in your head."
+      },
+      {
+        "marked": "Soon enough, <span class=\"slash\">/</span> those subtitles <span class=\"slash\">/</span> will become completely unnecessary <span class=\"slash\">/</span> training wheels.",
+        "plain": "Soon enough, those subtitles will become completely unnecessary training wheels."
+      }
+    ],
+    "speakingPrompts": [
+      "What is your favorite American sitcom or TV show, and do you usually watch it with or without subtitles? (分享一部你最爱的美剧，并说说你看剧时习惯开字幕还是关字幕)",
+      "Have you ever experienced a joke in English that completely flew over your head? How did you figure it out? (有没有哪个英文笑话或梗曾经完全把你难住？你是怎么理解的？)"
+    ],
+    "voiceLabel": "美式播客女声 · Aoede",
+    "audioUrl": "audio/day-8-article.mp3",
+    "sentenceSpriteUrl": "audio/day-8-sentences.mp3",
+    "sentenceSpriteMap": {
+      "most of the political jokes in the show flew right over my head.": [
+        0.0,
+        3.55
+      ],
+      "the clues were right there in plain sight the whole time.": [
+        4.41,
+        7.05
+      ],
+      "he loves to throw away funny lines at the end of every scene.": [
+        7.95,
+        10.93
+      ],
+      "we need another scene to flesh out this character's motivation.": [
+        11.8,
+        14.81
+      ],
+      "instead of fighting the awkward silence, she decided to lean into it.": [
+        15.7,
+        19.13
+      ],
+      "this advanced listening course helps bridge the gap to native speed.": [
+        20.05,
+        23.22
+      ],
+      "american comedy relies heavily on ironic understatement and deadpan delivery, which means characters often say the exact opposite of what they actually feel.": [
+        24.11,
+        32.27
+      ],
+      "when you catch these subtle throwaway lines, you start experiencing the show the way local audiences do, feeling the comedic timing rather than just translating words in your head.": [
+        32.9,
+        42.06
+      ],
+      "soon enough, those subtitles will become completely unnecessary training wheels.": [
+        42.92,
+        46.86
+      ],
+      "the joke completely flew right over my head.": [
+        47.72,
+        49.81
+      ],
+      "the answer was hidden in plain sight.": [
+        50.64,
+        52.31
+      ],
+      "he tends to say the exact opposite of what he means.": [
+        52.92,
+        55.8
+      ],
+      "it takes time to tune your ear to fast native speech.": [
+        56.44,
+        59.42
+      ],
+      "that was just a casual comment tossed off in the middle of the chat.": [
+        60.05,
+        63.14
+      ],
+      "we need to flesh out the main character's backstory.": [
+        63.99,
+        66.25
+      ],
+      "the sitcom is famous for its rapid-fire banter.": [
+        66.87,
+        69.5
+      ],
+      "real conversations often feature a lot of overlapping dialogue.": [
+        70.04,
+        73.55
+      ],
+      "information travels at lightning speed nowadays.": [
+        74.27,
+        76.7
+      ],
+      "when things get chaotic, just lean into it.": [
+        77.28,
+        79.65
+      ],
+      "this podcast is great for bridging the gap between textbook and real english.": [
+        80.49,
+        84.32
+      ],
+      "it's time to take off the training wheels and try speaking freely.": [
+        84.88,
+        88.21
+      ]
+    },
+    "phraseSpriteUrl": "audio/day-8-phrases.mp3",
+    "phraseSpriteMap": {
+      "fly over someone's head": [
+        0.0,
+        1.88
+      ],
+      "in plain sight": [
+        4.92,
+        6.04
+      ],
+      "throw away a line": [
+        9.07,
+        10.28
+      ],
+      "flesh out": [
+        13.25,
+        14.14
+      ],
+      "lean into something": [
+        17.15,
+        18.28
+      ],
+      "bridge the gap": [
+        21.28,
+        22.16
+      ],
+      "fly right over your head": [
+        25.19,
+        26.65
+      ],
+      "say the exact opposite": [
+        29.72,
+        31.35
+      ],
+      "tune your ear": [
+        34.34,
+        35.21
+      ],
+      "tossed off": [
+        38.2,
+        38.98
+      ],
+      "rapid-fire banter": [
+        42.0,
+        43.3
+      ],
+      "overlapping dialogue": [
+        46.29,
+        47.62
+      ],
+      "lightning speed": [
+        50.59,
+        51.55
+      ],
+      "lean into": [
+        54.53,
+        55.3
+      ],
+      "bridging the gap": [
+        58.32,
+        59.2
+      ],
+      "training wheels": [
+        62.22,
+        63.15
+      ]
+    }
+  },
+  {
     "id": "2027-01-01-day-7",
     "dayNumber": 7,
     "date": "2027-01-01",
